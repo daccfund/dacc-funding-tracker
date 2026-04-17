@@ -1,0 +1,2042 @@
+{
+  "investments": [
+    {
+      "id": "multispec-bio-a4b5c6d7",
+      "name": "Multispec Bio",
+      "description": "Portable cell-free protein synthesis platform producing nanoparticle vaccines on-demand in four hours. Enables local vaccine manufacturing without cold-chain logistics, targeting under $1 per dose for global accessibility.",
+      "website": null,
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 12,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 3,
+        "defensive_justification": "On-demand portable vaccine manufacturing directly addresses the core bottleneck in pandemic response \u2014 the weeks-to-months delay between pathogen identification and mass vaccination. Vaccines are prototypically defensive with no offensive dual-use.",
+        "decentralized_justification": "Portable local production eliminates dependency on centralized pharmaceutical supply chains; any region can produce vaccines independently without cold-chain infrastructure or access to global distribution networks.",
+        "democratic_justification": "Sub-$1 per dose cost with no cold-chain requirement dramatically expands access in low-resource settings \u2014 directly addresses the global equity gap in pandemic response.",
+        "differential_justification": "Local on-demand production strongly favors defenders by collapsing the vaccine response window from months to hours; infectious agents cannot exploit centralized manufacturing bottlenecks against a distributed capability.",
+        "total": 12
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 39000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonant-health-c6d7e8f9",
+      "name": "Resonant Health",
+      "description": "Open-source wearable devices using low-power radio-frequency signals to inactivate respiratory viruses. Releases hardware design as open-source to enable distributed manufacturing and broad accessibility.",
+      "website": null,
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health",
+        "open_source_hardware"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 12,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 3,
+        "defensive_justification": "RF-based viral inactivation is a purely defensive technology \u2014 wearables that reduce viral load have no offensive applications, making this one of the cleanest defensive scores possible.",
+        "decentralized_justification": "Open-source hardware design enables distributed manufacturing without dependency on any single manufacturer or supply chain \u2014 anyone can build and deploy these devices.",
+        "democratic_justification": "Wearable format combined with open-source design maximizes individual accessibility; the technology can be produced locally at low cost without specialized supply chains.",
+        "differential_justification": "Individual-level viral protection that can be manufactured anywhere without cold-chain or specialized infrastructure strongly favors civilian defenders against pandemic threats.",
+        "total": 12
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 20000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biosecurity-project-liberia-d7e8f9a0",
+      "name": "Biosecurity Project - Liberia",
+      "description": "Distributed pathogen detection system for Liberia connecting community health workers and clinics via offline-first, cryptographically secure data pipelines. Designed for epidemic resilience in low-resource settings without centralized infrastructure.",
+      "website": null,
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 12,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 3,
+        "defensive_justification": "Epidemic detection is a purely defensive capability \u2014 early detection of pathogens reduces outbreak size and transmission without any dual-use offensive application.",
+        "decentralized_justification": "Explicitly distributed architecture designed to function without centralized infrastructure; offline-first design ensures operation even when central connectivity is unavailable.",
+        "democratic_justification": "Designed specifically for community health workers in low-resource settings \u2014 extends epidemic surveillance capability to populations historically excluded from global health infrastructure.",
+        "differential_justification": "Early distributed detection reduces the critical window between outbreak start and response; cryptographic security of data pipelines protects surveillance data from manipulation or suppression.",
+        "total": 12
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 14500,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "off-the-record-messaging-version-4-c639afbd",
+      "name": "Off-the-Record messaging version 4",
+      "description": "Advanced protocol for secure messaging enabling remote communication with privacy protection.",
+      "website": "http://otr.im",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 11,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "OTRv4 provides end-to-end encryption with forward secrecy, deniability, and message authentication \u2014 all properties that structurally benefit the defender (communicators protecting their privacy) far more than any attacker; the protocol cannot be repurposed to surveil or harm others.",
+        "decentralized_justification": "OTR is an open protocol specification with multiple independent implementations; it requires no central server, trusted third party, or certificate authority \u2014 any two parties can negotiate a session peer-to-peer, and no single entity can shut it down or capture it.",
+        "democratic_justification": "As an open-source, freely implementable protocol, anyone can deploy OTRv4 without gatekeepers, expanding communication sovereignty broadly; however, it is a communication primitive rather than a governance tool, so it doesn't actively expand participatory decision-making, and usability barriers remain for non-technical users.",
+        "differential_justification": "Improvements in cryptographic primitives and protocol design (double ratchet, deniability, post-quantum transitions) compound defensive advantages for communicators while offering no corresponding offensive benefit; breaking encryption remains computationally harder than encrypting, a structural asymmetry that grows over time.",
+        "total": 11
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "identikey-dcypher-7e2b4c5d",
+      "name": "IdentiKey",
+      "description": "Open-source re-encryption proxy (dCypher) enabling temporary, revocable encrypted file sharing using post-quantum cryptography. Allows granting and revoking access to encrypted data without re-encrypting the underlying files.",
+      "website": null,
+      "quadrant": "digital_defense",
+      "sectors": [
+        "privacy_computation"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 11,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Post-quantum proxy re-encryption directly addresses the 'harvest now, decrypt later' threat vector \u2014 one of the most urgent near-term cryptographic defense challenges.",
+        "decentralized_justification": "Open-source proxy with no central authority controlling access grants/revocations; the architecture is inherently decentralized with no single point of failure or control.",
+        "democratic_justification": "Open-source lowers adoption barriers, but post-quantum cryptography requires technical sophistication that limits immediate broad accessibility.",
+        "differential_justification": "Post-quantum cryptography strongly favors defenders: transitioning to quantum-resistant schemes protects encrypted data permanently, while attackers who harvested data under classical schemes lose their advantage.",
+        "total": 11
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bloodlink-4c6e8a0b",
+      "name": "BloodLink",
+      "description": "Decentralized emergency blood donation case management system for rural Bangladesh using AI urgency scoring and open-source platforms to connect donors and recipients without central coordination infrastructure.",
+      "website": null,
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 11,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Direct life-saving infrastructure for underserved rural communities \u2014 emergency blood access is a foundational health defense need that this project addresses with minimal resources.",
+        "decentralized_justification": "Designed to work without central coordination infrastructure in areas where such infrastructure doesn't exist or is unreliable \u2014 decentralization is a functional requirement, not just a design choice.",
+        "democratic_justification": "Explicitly designed for rural communities with limited access to formal health systems; democratizes access to emergency medical coordination.",
+        "differential_justification": "Decentralized health infrastructure benefits communities that would otherwise be completely unserved \u2014 the differential versus no-system is high, though the technology itself is not directly adversarial.",
+        "total": 11
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beacon-technology-solutions-87b73c36",
+      "name": "Beacon Technology Solutions",
+      "description": "Beacon Technology Solutions develops a wall-mounted smart disinfection device using Far-UVC 222nm light technology that disinfects up to 99.99% of viruses, bacteria, and mold for use in healthcare facilities and indoor settings.",
+      "website": "https://www.iit.edu/news/beacon-technology-solutions-illinois-tech-awarded-grant-advance-far-uvc-disinfection-research",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [
+        "far_uvc"
+      ],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Far-UVC 222nm light is purely defensive \u2014 it inactivates pathogens universally without any offensive application; there is no way to weaponize pathogen elimination.",
+        "decentralized_justification": "The device is commercially available hardware that any facility can deploy independently without a central operator, but it is a proprietary product from a single company controlling manufacturing, pricing, and design \u2014 not open-source or community-produced.",
+        "democratic_justification": "Once installed, Far-UVC protects everyone in the space equally regardless of individual behavior or status, but as a proprietary commercial product targeted at healthcare facilities, access depends on purchasing power and institutional procurement decisions.",
+        "differential_justification": "As Far-UVC manufacturing scales and costs drop, defensive protection improves monotonically; there is no parallel offensive application that benefits from the same improvements.",
+        "total": 10
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Illinois Innovation Voucher Program"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyl\u00e9-64fbda34",
+      "name": "Hyl\u00e9",
+      "description": "A Web3 infrastructure platform that allows applications to leverage flexible zk-proof verification for decentralized systems.",
+      "website": "https://blog.hyli.org/hyle-raises-3-4m-to-build-the-future-of-zk-proof-verification/",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "ZK-proof verification is fundamentally defensive: it enables verification of computation and claims without exposing underlying data, allowing trust-minimized interactions where defenders can prove correctness without revealing exploitable information.",
+        "decentralized_justification": "As a ZK verification layer, Hyl\u00e9 is designed to be proof-system agnostic and support decentralized applications, but as an early-stage infrastructure project the team likely retains significant control over protocol development, upgrades, and governance with a credible path toward decentralization.",
+        "democratic_justification": "By offering flexible, proof-system-agnostic ZK verification, Hyl\u00e9 lowers the barrier for developers to build privacy-preserving and verifiable applications, broadening participation \u2014 though governance structures and access dynamics at this stage are unclear.",
+        "differential_justification": "ZK proof verification costs decrease faster for honest provers than for attackers as hardware and cryptographic techniques improve; a flexible verification layer compounds this advantage across multiple proof systems, widening the defensive gap over time.",
+        "total": 10
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 3400000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Framework Ventures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opacity-network-e32878cc",
+      "name": "Opacity Network",
+      "description": "A ZK-based data verification platform for secure and private data handling.",
+      "website": "https://www.theblock.co/post/321160/opacity-network-funding-zk-data-verification",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "ZK-based data verification enables proving data authenticity and integrity without exposing the underlying data, which is a fundamentally defensive capability \u2014 it allows verification without creating new attack surfaces or exposure risks.",
+        "decentralized_justification": "The ZK proof primitive is inherently decentralizable and users can verify proofs independently, but Opacity Network as a specific platform likely has centralized elements in its infrastructure, API integrations, and governance that create dependencies on the team.",
+        "democratic_justification": "Enables individuals to prove claims about their data (e.g., credentials, financial records) without intermediaries, broadening access to verification services previously gatekept by institutions, though platform access and supported data sources may be limited.",
+        "differential_justification": "ZK proof improvements compound defensively \u2014 as the technology matures, honest provers gain cheaper and faster verification while adversaries cannot forge proofs; the asymmetry between proving truth and fabricating it grows over time.",
+        "total": 10
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 12000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        },
+        {
+          "round_type": "seed",
+          "amount_usd": 20000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        },
+        {
+          "round_type": "series_b_plus",
+          "amount_usd": 36000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Jump Crypto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nakamamesh-35501888",
+      "name": "NakamaMesh",
+      "description": "A decentralized mesh network enabling unstoppable communication without internet, servers, or censorship. Works as a backup communication system during disasters.",
+      "website": "https://nakamamesh.network/",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "communication_messaging"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Mesh networking for censorship-resistant and disaster-resilient communication is fundamentally defensive \u2014 it enables people to coordinate and share information when centralized infrastructure is disrupted or deliberately shut down, with no meaningful offensive application.",
+        "decentralized_justification": "By design, a mesh network operates peer-to-peer without servers, ISPs, or any central authority; no single actor can shut it down or censor traffic, and it continues functioning even if nodes are removed.",
+        "democratic_justification": "Anyone with compatible hardware can join and participate, enabling broad communication access especially for marginalized or disaster-affected populations; however, coverage depends on device density and there's no explicit governance mechanism described.",
+        "differential_justification": "Improvements to mesh networking (range, reliability, encryption, device availability) primarily benefit defenders trying to maintain communication during censorship or disasters; attackers gain little from improvements to resilient peer-to-peer comms, though jamming/disruption remains an ongoing arms race.",
+        "total": 10
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "solana"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "token_raise",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "unitary-foundation-9a1c3e5f",
+      "name": "Unitary Foundation",
+      "description": "Non-profit organization building an open-source quantum computing ecosystem (unitaryDESIGN) \u2014 tools, standards, and infrastructure to make quantum computing accessible and collaborative.",
+      "website": "https://unitary.fund",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "formal_verification"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Open-source quantum computing infrastructure is defensive in the sense of preventing quantum advantage from being monopolized by a small number of nation-states or corporations, but the technology is inherently dual-use.",
+        "decentralized_justification": "Explicitly open-source, non-profit mission with no proprietary control over outputs \u2014 tools and standards are freely available to all.",
+        "democratic_justification": "Open-source ecosystem with public tooling lowers barriers to quantum computing research globally; non-profit structure with community-oriented governance.",
+        "differential_justification": "Broad access to quantum computing tools democratizes the field but also reduces the differential advantage that might exist if only defenders had access.",
+        "total": 10
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinitezero-foundation-f3a2b1c0",
+      "name": "InfiniteZero Foundation",
+      "description": "Open protocol for federated AI model training across personal devices without sharing raw data. Contributors earn stablecoin rewards; governance managed by DAO. Designed to democratize AI training while preserving user privacy.",
+      "website": null,
+      "quadrant": "digital_defense",
+      "sectors": [
+        "privacy_computation"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Privacy-preserving federated learning reduces AI data centralization risks and single points of failure in model training, but does not directly counter a specific threat.",
+        "decentralized_justification": "Fully distributed training across personal devices with DAO governance and no central data aggregator \u2014 the architecture is explicitly designed around decentralization as a core property.",
+        "democratic_justification": "Open participation with stablecoin contributor rewards and DAO governance lowers barriers to participating in AI development, enabling broad contributors rather than a small set of institutions.",
+        "differential_justification": "Federated learning improves privacy and resilience for ordinary users, but also enables model training that bypasses conventional oversight mechanisms \u2014 the differential advantage depends heavily on governance quality.",
+        "total": 10
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 40000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rover-diagnostics-a1b2c301",
+      "name": "Rover Diagnostics",
+      "description": "Startup developing an affordable, adaptable nucleic acid amplification testing (NAAT) platform for rapid diagnostic development and biodefense surveillance, featuring low-cost consumable cartridges for swab collection and processing.",
+      "website": null,
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Nucleic acid amplification testing for rapid biodefense diagnostics is purely defensive \u2014 detects pathogens without enabling offensive applications.",
+        "decentralized_justification": "Low-cost cartridge-based platform could enable distributed point-of-care deployment, but IP is proprietary to a startup with no open-source path indicated.",
+        "democratic_justification": "Affordable cartridge design broadens access to diagnostic testing beyond centralized labs, but commercial distribution decisions will determine actual reach.",
+        "differential_justification": "Rapid, distributed diagnostic capacity strongly favors defenders \u2014 early outbreak detection reduces response lag with no parallel offensive benefit.",
+        "total": 10
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 1800000,
+          "amount_disclosed": true,
+          "date": "2024-07-15",
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "columbia-university-biodefense-a1b2c303",
+      "name": "Columbia University (Ian Lipkin Lab)",
+      "description": "Academic research team combining two diagnostic assays (VirCapSeq-VERT and BacCapSeq) into a comprehensive platform for detecting viruses, bacterial pathogens, and antimicrobial resistance elements across clinical, blood screening, and wastewater applications.",
+      "website": "https://columbia.edu",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "strong",
+      "dacc_score": 10,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Combining broad-spectrum viral and bacterial pathogen detection into a unified platform is purely defensive surveillance infrastructure with no offensive application.",
+        "decentralized_justification": "Wastewater and clinical surveillance tools developed at an academic institution often become open methods and published protocols, enabling broader adoption beyond the originating lab.",
+        "democratic_justification": "Wastewater surveillance component in particular enables population-level monitoring without individual patient consent or clinical access, broadening public health reach.",
+        "differential_justification": "Broad-spectrum pathogen detection across clinical, blood screening, and wastewater domains strengthens layered surveillance \u2014 each application reinforces others in a network effect that favors defenders.",
+        "total": 10
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 500000,
+          "amount_disclosed": true,
+          "date": "2024-07-15",
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uviquity-4d7655e3",
+      "name": "Uviquity",
+      "description": "A company developing solid-state far-UVC disinfection technology using photonic integrated circuits (PICs) that convert blue laser light into far-UVC wavelengths for human-safe disinfection applications.",
+      "website": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [
+        "far_uvc"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Far-UVC disinfection is purely defensive \u2014 it inactivates airborne and surface pathogens universally with no offensive application; this is a core d/acc defense technology.",
+        "decentralized_justification": "Uviquity is a proprietary company developing novel PIC-based hardware; while the end devices could eventually be deployed independently, the core IP, manufacturing process, and product roadmap are controlled by a single entity with no open-source or community-governed path indicated.",
+        "democratic_justification": "If successfully commercialized, solid-state far-UVC devices could be lower-cost and more compact than existing excimer lamp solutions, broadening access to pathogen-free air \u2014 but access depends on the company's pricing, distribution, and licensing decisions.",
+        "differential_justification": "Far-UVC improvements compound monotonically for defense \u2014 as manufacturing scales and costs drop, protection improves for everyone in treated spaces with no parallel offensive application that benefits from the same improvements.",
+        "total": 9
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 6600000,
+          "amount_disclosed": true,
+          "date": "2025-05-07",
+          "lead_investors": [
+            "Emerald Development Managers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zkp2p-203c912f",
+      "name": "ZKP2P",
+      "description": "Privacy-preserving trustless P2P fiat onramp interoperable with web2 payment rails like Venmo, powered by ZK proofs of DKIM signatures in payment confirmation emails.",
+      "website": "https://hackmd.io/R0QW7X4UQCSsZ4X8pFergg",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems",
+        "decentralized_monetary"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "ZKP2P enables users to prove payment occurred without revealing sensitive personal data from emails, using ZK proofs of DKIM signatures to achieve trustless verification \u2014 this is a privacy-preserving defense mechanism that protects users from counterparty risk and data exposure with no meaningful offensive application.",
+        "decentralized_justification": "The protocol is trustless and permissionless on-chain, removing the need for a centralized escrow or intermediary, but it still depends on centralized web2 payment rails (Venmo) and DKIM infrastructure controlled by those providers \u2014 if Venmo changed email formats or DKIM keys, the system would break.",
+        "democratic_justification": "Dramatically lowers the barrier to fiat on/off-ramping without KYC gatekeepers or accredited investor requirements, enabling global participation in crypto economies; however, access still requires a Venmo (or similar) account, which has its own geographic and identity restrictions.",
+        "differential_justification": "As ZK proof technology improves, honest users benefit from cheaper and faster privacy-preserving verification while fraudulent actors cannot forge DKIM signatures; however, the differential advantage is bounded by dependence on web2 payment rail integrity rather than compounding purely in the cryptographic domain.",
+        "total": 9
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "ethereum-attestation-service-eas-37466cf3",
+      "name": "Ethereum Attestation Service (EAS)",
+      "description": "An open-source, permissionless service for creating onchain/offchain attestations, aiding in trust verification with smart contracts, development tools, and community use cases like Gitcoin Passport.",
+      "website": "https://attest.sh",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "democratic_funding"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 3,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Attestations are primarily defensive infrastructure \u2014 enabling trust verification, reputation, and proof of claims without exposing underlying data \u2014 but the attestation primitive itself is neutral and could be used to create exclusionary or harmful credentialing systems.",
+        "decentralized_justification": "EAS is open-source, permissionless, deployed as immutable smart contracts on Ethereum with no admin keys or upgrade authority; anyone can create schemas and make attestations without gating by a central party.",
+        "democratic_justification": "Permissionless schema creation and attestation issuance enable broad participation and community-driven trust networks; however, the value of attestations depends on who issues them, which can reproduce existing power asymmetries rather than actively resist plutocratic capture.",
+        "differential_justification": "As the attestation ecosystem grows, defenders benefit from richer trust graphs and Sybil resistance (e.g., Gitcoin Passport), while attackers face compounding difficulty in fabricating credible cross-referenced attestation histories \u2014 though sufficiently resourced adversaries can still game the system.",
+        "total": 9
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": 13196.66,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "ethstorage-4c9201f0",
+      "name": "EthStorage",
+      "description": "EthStorage is a project focused on zero-knowledge fraud proof research and development, collaborating with QuarkChain on multi-section dispute games and alternative Op Stack zero-knowledge fault proofs using WASM.",
+      "website": "https://blog.ethstorage.io",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 1,
+        "differential": 3,
+        "defensive_justification": "ZK fraud proofs are fundamentally defensive: they enable trustless verification of computation, allowing anyone to detect and prove invalid state transitions without exposing underlying data, shifting the balance firmly toward defenders who can cheaply verify correctness.",
+        "decentralized_justification": "The research contributes to the Op Stack ecosystem and Ethereum L2 infrastructure which inherits Ethereum's decentralization, but EthStorage itself is a specific team driving development, and current L2 sequencers remain centralized with credible decentralization roadmaps.",
+        "democratic_justification": "ZK fraud proof R&D is technical infrastructure that indirectly benefits broad participation by securing L2s that lower transaction costs, but the research itself doesn't directly expand governance participation or resist plutocratic capture.",
+        "differential_justification": "ZK proof improvements compound toward defenders: as hardware and proving systems improve, honest provers benefit disproportionately over attackers since generating valid proofs becomes cheaper while forging invalid ones remains computationally infeasible.",
+        "total": 9
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "optimism"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Optimism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precog-prediction-markets-1a3c5e7f",
+      "name": "Precog",
+      "description": "Blockchain-based open-source prediction market platform enabling communities to access trustworthy forecasts and coordinate decision-making through decentralized information aggregation.",
+      "website": null,
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "governance_tooling"
+      ],
+      "primitives": [
+        "prediction_markets"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Prediction markets improve collective epistemic resilience and information quality, which supports better defensive decision-making, but the direct defensive application is indirect.",
+        "decentralized_justification": "Blockchain-based, open-source architecture with no central authority controlling forecast outcomes or access.",
+        "democratic_justification": "Designed to give communities access to trustworthy forecasts regardless of institutional affiliation \u2014 broad participation is a core design goal.",
+        "differential_justification": "Better information aggregation generally benefits coordinating communities (defenders) more than individual attackers, though prediction markets can be gamed by well-resourced adversaries.",
+        "total": 9
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robonomics-2b4d6f8a",
+      "name": "Robonomics",
+      "description": "Peer-to-peer robotics middleware replacing centralized ROS 2 communication infrastructure, enabling cross-vendor robot coordination without cloud dependency or single points of failure.",
+      "website": "https://robonomics.network",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "open_source_hardware"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 3,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Eliminating cloud dependency in robotics removes critical single points of failure and reduces attack surface for infrastructure compromise.",
+        "decentralized_justification": "Pure P2P architecture with no cloud dependency by design \u2014 cross-vendor coordination without any central coordinator is the core value proposition.",
+        "democratic_justification": "Open-source and cross-vendor compatibility lowers barriers to deploying robots without proprietary cloud lock-in, though robotics infrastructure is still a specialized domain.",
+        "differential_justification": "Decentralized robotics infrastructure is harder to disrupt than cloud-dependent alternatives, improving resilience for legitimate operators. Dual-use concerns exist but are secondary to the defensive infrastructure benefits.",
+        "total": 9
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gainforest-earth-8f0b2d4e",
+      "name": "GainForest.Earth",
+      "description": "AI-assisted governance system for emerging cities (DeepGov) combining community input, configurable AI representatives, and quadratic voting to support democratic decision-making in edge cities and charter cities.",
+      "website": "https://gainforest.earth",
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "governance_tooling"
+      ],
+      "primitives": [
+        "quadratic_mechanisms"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Good democratic governance protects communities from capture by concentrated interests, but the application to edge cities is indirect as a defensive measure.",
+        "decentralized_justification": "Combines AI representatives with community input \u2014 introduces AI intermediaries that could centralize influence if not carefully designed; quadratic voting element is decentralized.",
+        "democratic_justification": "Quadratic voting and community input are explicitly democratic mechanisms; designed to surface genuine community preferences over plutocratic outcomes.",
+        "differential_justification": "Better governance tools benefit coordinating democratic communities more than autocratic actors, but AI-assisted governance could also be captured or gamed.",
+        "total": 9
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icahn-school-of-medicine-mount-sinai-a1b2c302",
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "description": "Academic medical institution developing a novel surveillance tool for detecting antibiotic resistance with high sensitivity and specificity, initially focusing on urinary tract infection monitoring.",
+      "website": "https://icahn.mssm.edu",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Antibiotic resistance surveillance is defensive infrastructure \u2014 detecting resistance patterns before they become untreatable outbreaks with no offensive application.",
+        "decentralized_justification": "Academic research outputs may include publications and open methods, but the project is conducted by a single institution with no distributed governance or open-source tooling indicated.",
+        "democratic_justification": "Academic surveillance tools often become publicly available standards, but initial deployment may be limited to institutional settings.",
+        "differential_justification": "Better AMR surveillance directly improves public health response to drug-resistant pathogens; improvements compound defensively with no parallel offensive benefit.",
+        "total": 9
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 498365,
+          "amount_disclosed": true,
+          "date": "2024-07-15",
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niagara-university-biodefense-a1b2c304",
+      "name": "Niagara University",
+      "description": "Academic institution developing Cholestosome carrier technology to deliver zinc intracellularly for a general antiviral therapeutic response across viral infections.",
+      "website": "https://niagara.edu",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 9,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Broad-spectrum antiviral therapeutics based on zinc intracellular delivery are defensive countermeasures with no plausible offensive application.",
+        "decentralized_justification": "Single academic institution developing proprietary Cholestosome platform technology; no open-source or distributed governance path indicated.",
+        "democratic_justification": "A broad-spectrum antiviral that works across viral infections could be highly democratizing if made widely available at low cost, but academic-to-commercial path may limit accessibility.",
+        "differential_justification": "General antiviral countermeasures compound defensively \u2014 each improvement in broad-spectrum antivirals benefits all potential future outbreak responses simultaneously.",
+        "total": 9
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 261488,
+          "amount_disclosed": true,
+          "date": "2024-07-15",
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open-source-eda-tools-development-64525aa3",
+      "name": "Open-source EDA tools development",
+      "description": "A Horizon Europe program managed by the Chips Joint Undertaking that drives the development of open-source Electronic Design Automation (EDA) tools to foster innovation in digital and analogue chip design and enhance Europe's semiconductor ecosystem.",
+      "website": "https://www.grantbite.com/en/funding/open-source-eda-tools-development-horizon-chips",
+      "quadrant": "physical_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Open-source EDA tools reduce dependence on proprietary vendor lock-in and enable independent verification of chip designs, strengthening supply chain resilience and reducing hidden backdoor risks \u2014 primarily defensive but chips themselves are dual-use.",
+        "decentralized_justification": "The tools are open-source and can be used by anyone independently, but the program is managed by a centralized EU body (Chips Joint Undertaking) that controls funding, priorities, and roadmap \u2014 once released, the tools themselves are decentralized but governance of the program is not.",
+        "democratic_justification": "Open-source EDA tools dramatically lower barriers to chip design, enabling universities, startups, and Global South participants who cannot afford multi-million-dollar proprietary licenses, though the program's governance and funding decisions remain within EU institutional structures.",
+        "differential_justification": "As open-source EDA tools improve, the ability to audit and verify chip designs grows faster than the ability to insert covert backdoors, since open review compounds defensively \u2014 but improved chip design capability is also broadly useful for offensive applications.",
+        "total": 8
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "ethereum-attestation-service-29b2a41e",
+      "name": "Ethereum Attestation Service",
+      "description": "Core OP Stack infrastructure for making attestations onchain or offchain. EAS has been natively integrated into the OP Stack codebase with predeploy addresses for registering schemas and making attestations, unlocking opportunities for identity, reputation, governance, and voting applications.",
+      "website": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "governance_tooling"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Attestations enable verification of claims (identity, reputation, credentials) without exposing unnecessary data, shifting the balance toward defenders who need to verify trust; however, attestations can also be used to build reputation systems that exclude or surveil, making it dual-use with a defensive lean.",
+        "decentralized_justification": "EAS is open-source, permissionless (anyone can register schemas and make attestations), and natively deployed on Ethereum/OP Stack with no central gatekeeper; however, its deep integration into the OP Stack means it inherits OP's current centralization (sequencer, upgrade authority), and schema adoption patterns could concentrate around a few dominant registrars.",
+        "democratic_justification": "Anyone can create schemas and make attestations without permission, enabling broad participation in identity and reputation systems; but the protocol itself is neutral infrastructure without built-in mechanisms to resist plutocratic capture in how attestations are weighted or governed by downstream applications.",
+        "differential_justification": "As attestation infrastructure improves, legitimate identity verification and trust networks compound defensively \u2014 making sybil attacks harder and honest coordination easier \u2014 but adversarial actors can also create false attestation networks, so the differential advantage is moderate rather than overwhelming.",
+        "total": 8
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "optimism"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_retro",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "opensolar-713352ba",
+      "name": "OpenSolar",
+      "description": "An integrated system of robust and affordable public financing for solar infrastructure using blockchain and hardware engineering. The project aims to transform Puerto Rico's public schools into solar-power emergency shelters through an open source platform leveraging decentralization technology.",
+      "website": "https://www.openearth.org/projects/open-solar",
+      "quadrant": "physical_coordination",
+      "sectors": [
+        "decentralized_energy"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Solar-powered emergency shelters are inherently defensive infrastructure \u2014 they provide resilience against grid failures and natural disasters \u2014 but the primary function is energy generation, which is neutral, not purely defensive.",
+        "decentralized_justification": "Open-source platform using blockchain for financing and distributed solar generation reduces reliance on centralized utilities and financial intermediaries, but the project itself appears to have a centralized coordinating team and depends on specific institutional partnerships (public schools, local government).",
+        "democratic_justification": "Targets underserved communities (Puerto Rico public schools) and uses open-source tooling to enable broader participation in solar financing, but governance of the platform and project decisions likely remain with the founding team rather than community-driven mechanisms.",
+        "differential_justification": "Distributed solar and resilient infrastructure improvements compound toward community resilience and energy independence; as solar costs fall and the platform matures, defensive benefits (disaster preparedness, grid independence) grow faster than any offensive misuse potential.",
+        "total": 8
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "unknown",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "attestation-registry-trust-federation-40bf6d56",
+      "name": "Attestation Registry & Trust Federation",
+      "description": "A decentralized attestation registry on Ethereum designed to improve privacy and compliance systems by enhancing interoperability and reducing fragmentation among existing protocols.",
+      "website": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Attestation registries enable verification of claims without exposing underlying personal data, shifting the balance toward defenders (users protecting their identity and privacy), though the compliance use case can also serve surveillance-adjacent purposes.",
+        "decentralized_justification": "Built on Ethereum as an open registry with federation across protocols, reducing single points of failure, but the trust federation model likely involves governance by a founding consortium or foundation that controls schema standards and federation rules.",
+        "democratic_justification": "Interoperability reduces lock-in and lowers barriers for new attestation issuers and verifiers to participate, broadening access, but governance of the registry standards and federation membership may not yet have robust community participation mechanisms.",
+        "differential_justification": "As the registry matures, defenders benefit from a growing network of interoperable trust signals that compound in value, while attackers face increasing difficulty forging or spoofing attestations across a federated ecosystem; however, the same infrastructure could be co-opted for exclusionary compliance regimes.",
+        "total": 8
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "veridise-6284e643",
+      "name": "Veridise",
+      "description": "A startup that uses formal methods to improve blockchain security and conduct smart contract audits.",
+      "website": "https://veridise.com",
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 3,
+        "defensive_justification": "Formal verification of smart contracts is pure defense \u2014 it finds and eliminates bugs before attackers can exploit them, shifting the balance decisively toward defenders by removing entire classes of vulnerabilities.",
+        "decentralized_justification": "Veridise is a centralized startup offering proprietary audit services; while their tools serve decentralized ecosystems, the verification capability itself depends on a single company's expertise, tooling, and availability.",
+        "democratic_justification": "Smart contract audits are expensive and access is gated by ability to pay; while the results benefit all users of the audited protocol, the verification tooling and expertise remain concentrated rather than broadly accessible.",
+        "differential_justification": "Formal verification improvements compound for defenders \u2014 each advance eliminates entire bug classes permanently, while attackers must find new vulnerabilities; the asymmetry grows over time as more code is formally verified.",
+        "total": 8
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "polygon",
+        "solana",
+        "cosmos"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 4700000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Polychain Capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pi-squared-cc842695",
+      "name": "Pi Squared",
+      "description": "Pi Squared builds a universal ZK (zero-knowledge) circuit powered by Proof of Proof technology for cryptographic applications.",
+      "website": "https://www.finsmes.com/2024/07/pi-squared-raises-12-5-million-in-seed-funding-led-by-polychain-capital-to-build-a-universal-zk-circuit-powered-by-proof-of-proof.html",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 3,
+        "defensive_justification": "A universal ZK circuit enables verification without exposing underlying data or computation details, which is a fundamentally defensive primitive \u2014 it allows trust-minimized proofs where defenders (verifiers) benefit structurally more than attackers.",
+        "decentralized_justification": "While the ZK primitive itself is decentralization-enabling, Pi Squared appears to be a proprietary project with a centralized team controlling the 'Proof of Proof' technology; there is no clear evidence of open-source release, community governance, or permissionless participation in the protocol.",
+        "democratic_justification": "As infrastructure-level ZK tooling, it could broaden access to ZK proving capabilities, but there is no indication of democratic governance, open participation mechanisms, or anti-plutocratic design in the project itself.",
+        "differential_justification": "ZK proof technology has a strong differential advantage for defense: as hardware and algorithms improve, honest provers benefit more than adversarial actors, and the 'Proof of Proof' composability approach compounds this advantage by enabling verification of arbitrary computations universally.",
+        "total": 8
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 12500000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Polychain Capital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "certora-db45854c",
+      "name": "Certora",
+      "description": "Certora develops unique technology which supplements your programming experts and manual auditors by automatically detecting security vulnerabilities",
+      "website": "https://www.cbinsights.com/company/certora/financials",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 3,
+        "defensive_justification": "Certora provides formal verification tools for smart contracts, which is a purely defensive technology \u2014 it eliminates entire classes of bugs and vulnerabilities before deployment, with no meaningful offensive application.",
+        "decentralized_justification": "Certora is a centralized, venture-backed company with proprietary verification tools; while it serves the decentralized ecosystem and its outputs (verified contracts) benefit decentralized protocols, the tooling itself is controlled by a single entity and is not open-source or community-governed.",
+        "democratic_justification": "The tool is available to developers who can afford it or receive grants, but it is a specialized professional tool with significant expertise barriers and is not broadly participatory; it neither concentrates nor distributes governance power meaningfully.",
+        "differential_justification": "Formal verification improvements compound toward security \u2014 each improvement eliminates entire classes of vulnerabilities permanently, and attackers cannot use verification tools to find new attack vectors faster than defenders can close them; the structural advantage accrues to defenders.",
+        "total": 8
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": "2026-02-05",
+          "lead_investors": [
+            "Ethereum Foundation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institute-for-security-and-technology-3f8a1b2c",
+      "name": "Institute for Security and Technology",
+      "description": "Non-profit research organization developing Security Level 5 (SL5) model-weight security prototypes for AI labs, including hardware and software fixes to protect AI model weights from theft or misuse.",
+      "website": "https://securityandtechnology.org",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "formal_verification"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 8,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 3,
+        "defensive_justification": "Protecting AI model weights directly prevents catastrophic misuse of frontier AI \u2014 this is one of the most critical defensive infrastructure challenges of the current moment.",
+        "decentralized_justification": "A cross-disciplinary task force led by an established non-profit institution; governance is institutionally centralized, though outputs (prototypes, standards) may be publicly available.",
+        "democratic_justification": "Targeted at AI labs and security researchers rather than broad public participation; access is gated by institutional relationships.",
+        "differential_justification": "Hardware and software protections for model weights compound in favor of defenders \u2014 once deployed, they raise the cost of theft significantly without enabling new offensive capabilities.",
+        "total": 8
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleantech-adsorbi-2bd46d95",
+      "name": "CleanTech Adsorbi",
+      "description": "A cleantech company that develops air purification technology, with origins in art conservation applications. The company is building a pilot plant for scaling their adsorption-based air purification solution.",
+      "website": "https://www.eu-startups.com/2025/01/from-art-conservation-to-air-purification-cleantech-adsorbi-secures-e1-million-to-build-pilot-plant/",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [
+        "air_filtration"
+      ],
+      "dacc_flag": "adjacent",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Air purification is pure defense \u2014 it removes harmful airborne contaminants (pathogens, pollutants, VOCs) with no offensive application; adsorption-based filtration protects occupants universally.",
+        "decentralized_justification": "As a proprietary cleantech company building a centralized pilot plant, the technology and manufacturing are controlled by a single entity; however, once deployed, individual units could operate independently without a central operator.",
+        "democratic_justification": "Air purification benefits everyone in a space equally once deployed, but as a proprietary commercial product from a single company, access is gated by pricing and availability decisions made by that company; no community governance or open participation.",
+        "differential_justification": "Improvements in adsorption-based air purification compound toward better protection \u2014 scaling manufacturing and improving filter efficiency benefits defenders monotonically with no corresponding offensive improvement \u2014 though proprietary constraints limit the rate at which the differential advantage spreads.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 1190000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "retropgf-round-3-8076b187",
+      "name": "RetroPGF Round 3",
+      "description": "Optimism's retroactive public goods funding program that allocated 30M OP tokens to 501 builders, writers, creators, educators, and contributors across the Optimism ecosystem for impact provided in four categories: OP Stack, Collective Governance, Developer Ecosystem, and End User Experience.",
+      "website": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "democratic_funding",
+        "governance_tooling"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Retroactive public goods funding strengthens the ecosystem's defensive infrastructure (open-source tooling, education, governance) but is itself a coordination/funding mechanism rather than a direct defense technology.",
+        "decentralized_justification": "While built on Optimism and involving community badgeholders as voters, the Optimism Foundation controls round design, eligibility criteria, token allocation, and category definitions \u2014 meaningful centralized dependencies remain.",
+        "democratic_justification": "RetroPGF uses badgeholder-based voting to distribute funds based on demonstrated impact rather than capital, expanding participation beyond traditional grant-making, but badgeholder selection is curated by the Foundation and the set is relatively small (~150), limiting broad democratic participation.",
+        "differential_justification": "Retroactive funding for public goods creates compounding defensive value \u2014 rewarding builders of open-source infrastructure and governance tooling disproportionately benefits the ecosystem's resilience over time \u2014 though sybil gaming and metric manipulation remain ongoing challenges.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_retro",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "intelligent-5d3163be",
+      "name": "INTELLIGENT",
+      "description": "A collaborative EU project providing open source technology for peer-to-peer energy trading and flexibility management using blockchain technology for grid-aware, secure, and automated exchange.",
+      "website": "https://intelligent-project.eu/",
+      "quadrant": "physical_coordination",
+      "sectors": [
+        "decentralized_energy"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Peer-to-peer energy trading strengthens grid resilience by enabling distributed generation and local energy balancing, reducing dependence on centralized infrastructure that is vulnerable to attack or failure; however, it is primarily coordination infrastructure rather than a pure defense technology.",
+        "decentralized_justification": "Uses blockchain for peer-to-peer exchange and is open source, enabling independent deployment; however, as an EU-funded consortium project it likely has centralized governance over protocol design, and grid-awareness implies integration with centralized grid operators and regulatory frameworks.",
+        "democratic_justification": "Enables prosumers (households with solar panels, batteries, EVs) to participate directly in energy markets rather than being passive consumers, broadening economic participation; but access depends on owning distributed energy resources and grid connection, creating resource-based barriers.",
+        "differential_justification": "Improvements to P2P energy trading improve grid resilience incrementally, but the technology is primarily a coordination/efficiency tool; it does not create a compounding structural advantage for defense over offense in the way that encryption or pathogen-agnostic sterilization does.",
+        "total": 7
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "daylight-0295e1d0",
+      "name": "Daylight",
+      "description": "A company building a decentralized solar energy network across the United States that offers solar power as a subscription service.",
+      "website": "https://www.mexc.co/news/132885",
+      "quadrant": "physical_coordination",
+      "sectors": [
+        "decentralized_energy"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Distributed solar energy increases energy resilience and reduces dependence on centralized grids vulnerable to attack or disruption, though solar itself is neutral infrastructure rather than a core defensive technology.",
+        "decentralized_justification": "Solar panels are physically distributed across homes, but Daylight operates as a centralized company controlling the subscription service, financing, installation, and network management \u2014 if the company becomes adversarial or fails, subscribers likely lose access to the service layer.",
+        "democratic_justification": "Subscription model lowers the upfront cost barrier to solar adoption, enabling broader participation in clean energy; however, the company controls pricing, terms, and availability, and there is no community governance over the network.",
+        "differential_justification": "Distributed energy generation makes grids more resilient over time \u2014 taking out one node doesn't collapse the system \u2014 and as solar costs drop, defensive resilience compounds; however, the improvement is gradual infrastructure hardening rather than a sharp asymmetric defensive advantage.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "strategic",
+          "amount_usd": 75000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Framework Ventures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shift-grants-53b0a12f",
+      "name": "Shift Grants",
+      "description": "A funding program designed to support scientific and technology initiatives advancing d/acc (decentralized acceleration) through multiple cohorts and funding rounds.",
+      "website": "https://www.edgecity.live/shift",
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "democratic_funding"
+      ],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "As a funding program explicitly targeting d/acc initiatives, its primary intent is to fund defensive technologies and public goods, though the program itself is a coordination mechanism rather than a defense technology directly.",
+        "decentralized_justification": "Grant programs inherently require centralized curation\u2014someone decides which projects receive funding, sets cohort themes, and controls fund allocation; without clear community governance or on-chain mechanisms, this depends on the benevolence of the administering entity.",
+        "democratic_justification": "Open application processes with multiple cohorts broaden participation beyond traditional funding gatekeepers, but ultimate funding decisions rest with a small review committee rather than a community-driven mechanism like quadratic funding.",
+        "differential_justification": "By explicitly targeting d/acc-aligned projects, the program channels resources toward technologies where defense grows faster than offense, though the differential impact depends entirely on the quality and alignment of funded projects.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        },
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Vitalik Buterin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "novanet-bd9b962f",
+      "name": "NovaNet",
+      "description": "A collaborative ZKP prover network for zkML and verifiable compute that enables cryptographically verifiable commercial agents with privacy-preserving and verifiable agentic workflows.",
+      "website": "https://www.novanet.xyz/",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "ZK proofs enable verification without exposing underlying data, providing strong privacy and integrity guarantees for agentic workflows; however, the 'commercial agents' framing is dual-use \u2014 verifiable compute can serve both defensive (trust-minimized AI) and offensive (opaque autonomous agents) purposes.",
+        "decentralized_justification": "A collaborative prover network distributes proving across multiple participants rather than relying on a single prover, but details on governance, sequencer control, and whether the founding team retains centralized authority over the network protocol are unclear \u2014 credible decentralization path but not yet fully trustless.",
+        "democratic_justification": "Running a prover node requires specialized hardware/compute resources, creating barriers to participation; while the network is open to contributors, meaningful participation is gated by computational capacity rather than being broadly accessible.",
+        "differential_justification": "ZK proof generation costs fall faster for honest provers than for attackers trying to forge proofs, and verifiable compute makes it harder to deploy deceptive AI agents; however, the zkML primitive is still early and the differential advantage for defense over offense in agentic AI contexts is not yet fully established.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 3000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Finality Capital Partners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zero-network-99516a83",
+      "name": "Zero Network",
+      "description": "A parachain specializing in privacy that supports confidential transfers and privacy preserving smart contracts.",
+      "website": "https://github.com/w3f/Grants-Program/blob/master/applications/zero-network.md",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "zk_systems"
+      ],
+      "primitives": [
+        "zk_proofs"
+      ],
+      "dacc_flag": "partial",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Privacy-preserving transfers and smart contracts are fundamentally defensive \u2014 they protect users from surveillance and data exposure \u2014 but confidential transactions can also be used to obscure illicit financial flows, creating meaningful dual-use concerns.",
+        "decentralized_justification": "As a parachain it inherits some decentralization from its relay chain (e.g., Polkadot's validator set), but parachain governance, slot leasing, and development are typically controlled by a core team with centralized upgrade authority; a credible path to fuller decentralization likely exists.",
+        "democratic_justification": "Privacy infrastructure is broadly useful and permissionless in principle, but Zero Network doesn't specifically incorporate novel democratic governance mechanisms; token-weighted governance likely applies, which doesn't resist plutocratic capture.",
+        "differential_justification": "Improvements to ZK-based privacy and confidential computation benefit defenders (users protecting their data) more than attackers over time, since the cryptographic guarantees compound; however, privacy improvements also help adversarial actors hide illicit activity, partially offsetting the differential.",
+        "total": 7
+      },
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [
+        "polkadot"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        },
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        },
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": [
+            "Web3 Foundation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "race-resilient-anonymous-communication-for-everyone-1470e537",
+      "name": "RACE: Resilient Anonymous Communication for Everyone",
+      "description": "A DARPA program researching technologies for a distributed messaging system that provides confidentiality, integrity, availability, and privacy preservation for participants within a given network.",
+      "website": "https://www.darpa.mil/research/programs/resilient-anonymous-communication",
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Anonymous, resilient communication is fundamentally defensive \u2014 it protects participants against surveillance, censorship, and traffic analysis, shifting the balance toward defenders (communicators) over attackers (state or corporate surveillance actors).",
+        "decentralized_justification": "The system is designed as a distributed messaging architecture with no single point of failure, which is technically decentralized, but it is a DARPA-funded research program meaning the IP, direction, and deployment are controlled by the US government and its contractors \u2014 a significant centralized dependency with no clear community governance path.",
+        "democratic_justification": "While the technology could enable broader participation in secure communication, as a government defense research program it is not designed for open civilian deployment or community governance; access and participation are mediated by institutional gatekeepers.",
+        "differential_justification": "Improvements in anonymous communication and metadata-resistant protocols compound in favor of defenders (private communicators) over attackers (surveillance actors), since breaking anonymity generally scales poorly while providing anonymity improves with network size \u2014 though adversarial actors also benefit from the same anonymity.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "filecoin-propgf-batch-2-general-track-28315106",
+      "name": "Filecoin ProPGF Batch 2 (General Track)",
+      "description": "A grant program allocating $3.22M toward Filecoin core infrastructure, developer tooling, and ecosystem builders. Selected 16 of 102 applicants.",
+      "website": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Filecoin's decentralized storage is fundamentally defensive infrastructure\u2014it protects data against censorship, single-point-of-failure loss, and centralized platform risk\u2014though the grant program itself is a funding mechanism rather than a direct defense technology.",
+        "decentralized_justification": "Filecoin's underlying protocol is decentralized with permissionless storage providers, but this grant program is administered by a centralized foundation that selects projects (16 of 102), controls fund allocation, and defines eligibility criteria.",
+        "democratic_justification": "The ProPGF (Protocol Public Goods Funding) framing and open application process broaden participation beyond insiders, but selection by a committee rather than quadratic or community-driven mechanisms limits the democratic depth.",
+        "differential_justification": "Improvements to decentralized storage infrastructure benefit defenders (data availability, censorship resistance) but also benefit all users roughly equally; there is no strong structural compounding advantage for defense over offense from a general ecosystem grant program.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "filecoin"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 3220000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "symmetry-institute-b5c6d7e8",
+      "name": "Symmetry Institute",
+      "description": "Research organization investigating the vascular basis of brain computation \u2014 studying how vascular dynamics influence memory and cognition using non-invasive ultrasound mapping. Aims to advance the science of consciousness and cognitive augmentation.",
+      "website": null,
+      "quadrant": "physical_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "partial",
+      "dacc_score": 7,
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Basic research into vascular computation and consciousness is not directly defensive, but improved understanding of brain function enables better treatment of cognitive decline and potentially non-invasive cognitive augmentation.",
+        "decentralized_justification": "Independent research institute conducting open science \u2014 findings are likely published and accessible rather than kept proprietary, but the institutional structure is centralized.",
+        "democratic_justification": "Non-invasive ultrasound methods significantly lower barriers compared to invasive brain monitoring, making the technology accessible without surgical intervention.",
+        "differential_justification": "Advances in non-invasive brain mapping compound in favor of individuals over institutions \u2014 this technology democratizes access to understanding one's own cognition rather than requiring institutional resources.",
+        "total": 7
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 39000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Shift Grants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3-rna-readiness-response-5d91b39b",
+      "name": "R3 (RNA Readiness + Response)",
+      "description": "A $60M program jointly funded by Wellcome Leap focused on RNA readiness and response initiatives.",
+      "website": "https://wellcomeleap.org/r3/program/",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [
+        "mrna_platform"
+      ],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 0,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "RNA-based therapeutics and vaccines are inherently defensive \u2014 they enable rapid response to pathogens and pandemics with no meaningful offensive application.",
+        "decentralized_justification": "Wellcome Leap is a centralized funder that controls program design, grantee selection, IP terms, and milestones; there is no community governance or permissionless participation in the platform.",
+        "democratic_justification": "The program aims to benefit broad populations through pandemic preparedness, but participation is gated by institutional affiliation and funder selection; no mechanism for community input on priorities.",
+        "differential_justification": "Improvements in RNA readiness compound defensively \u2014 faster design-to-deployment cycles for vaccines help defenders more than attackers \u2014 but centralized IP and access constraints reduce the rate at which these advantages diffuse globally.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": 60000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Wellcome Leap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineered-healthspan-21c1e5ba",
+      "name": "Engineered Healthspan",
+      "description": "A dependency-gated framework for systemic age reversal using a six-phase state transition protocol (E\u2192C\u2192S\u2192R\u2192P) grounded in control theory, where sequence and phase ordering matter more than individual compounds.",
+      "website": "https://engineeredhealthspan.com/",
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Healthspan extension is fundamentally defensive \u2014 protecting humans against biological aging \u2014 with no meaningful offensive application, though it doesn't directly shift offense/defense balance in the traditional d/acc threat model (bio, cyber, AI).",
+        "decentralized_justification": "The description suggests a specific engineered protocol framework, but it's unclear whether this is open-source or proprietary; a 'six-phase state transition protocol' implies structured IP that could be centrally controlled, though compound-based interventions can potentially be independently replicated.",
+        "democratic_justification": "Longevity interventions could benefit everyone in principle, but a complex multi-phase protocol likely requires expert guidance and significant resources, creating access barriers; no mention of open access, community governance, or mechanisms to prevent plutocratic capture.",
+        "differential_justification": "Improvements in healthspan technology compound defensively \u2014 healthier populations are more resilient to biological threats and pandemics \u2014 and there's no meaningful offensive scaling from age-reversal protocols, giving a mild differential advantage to defense.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "series_a",
+          "amount_usd": 20000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "creative-3d-technologies-056afe57",
+      "name": "Creative 3D Technologies",
+      "description": "An advanced manufacturing company that develops a modular 'Factory in a Box' platform to bring factory-scale manufacturing into a single modular system.",
+      "website": "https://www.einpresswire.com/article_pdf/892103075/creative-3d-technologies-raises-5m-to-bring-factory-scale-manufacturing-into-a-single-modular-system",
+      "quadrant": "physical_defense",
+      "sectors": [],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 1,
+        "differential": 1,
+        "defensive_justification": "Distributed manufacturing capability strengthens supply chain resilience and reduces dependence on centralized factories \u2014 a defensive posture against disruption, sanctions, or supply chain attacks \u2014 though the technology itself is dual-use and can produce offensive as well as defensive goods.",
+        "decentralized_justification": "The modular 'Factory in a Box' concept enables geographically distributed manufacturing without reliance on a single mega-factory, but the platform itself appears to be proprietary and controlled by a single company, so operators depend on Creative 3D Technologies for the system.",
+        "democratic_justification": "Lowering the barrier to factory-scale manufacturing could broaden access to production capability, but the system likely requires significant capital investment and technical expertise, and there is no evident governance or community-ownership mechanism.",
+        "differential_justification": "Distributed manufacturing improves resilience (defensive) but equally enables any actor \u2014 including adversarial ones \u2014 to produce goods locally; there is no structural reason defense benefits more than offense from improvements to this technology.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 5000000,
+          "amount_disclosed": true,
+          "date": "2026-02-16",
+          "lead_investors": [
+            "NJP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glow-adde09bf",
+      "name": "Glow",
+      "description": "A platform that uses game theory and crypto to increase solar farm profitability and efficiency, enabling millions of solar farms to reinvest earnings into building more clean energy infrastructure.",
+      "website": "http://glowlabs.org/",
+      "quadrant": "physical_coordination",
+      "sectors": [
+        "decentralized_energy"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Clean energy infrastructure is broadly beneficial and reduces dependence on centralized fossil fuel systems, but it doesn't directly shift the offense/defense balance \u2014 it's primarily an energy production mechanism, not a defense technology.",
+        "decentralized_justification": "Uses crypto incentives and game theory to coordinate distributed solar farms without a traditional centralized utility, but the Glow protocol itself has a founding team and governance structure that retains meaningful control over protocol parameters and token economics.",
+        "democratic_justification": "Enables broader participation in energy production by making solar farming more profitable for smaller operators, reducing barriers to entry, though token-based governance may still skew toward larger holders.",
+        "differential_justification": "More solar energy is generally positive but improvements benefit energy production broadly rather than creating a compounding defensive advantage; clean energy doesn't structurally favor defenders over attackers in any meaningful security sense.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "unknown",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "flexa-27ad585a",
+      "name": "flexa",
+      "description": "A virtual power plant platform that combines millions of homes into an optimized grid network to unlock sustainable energy potential. flexa builds technology to optimize household energy consumption and grid usage in real-time.",
+      "website": "https://www.flexa.energy/",
+      "quadrant": "physical_coordination",
+      "sectors": [
+        "decentralized_energy"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Grid resilience is defensive \u2014 distributed energy optimization protects against grid failures, blackouts, and supply shocks \u2014 but the platform itself is primarily an efficiency/coordination tool rather than a pure defense technology.",
+        "decentralized_justification": "While the concept leverages millions of distributed homes (physically decentralized), flexa operates as a centralized platform controlling the optimization algorithms, aggregation logic, and grid interactions; if flexa becomes adversarial or shuts down, the network loses its coordination layer.",
+        "democratic_justification": "Homeowners can participate and potentially benefit from energy cost savings, but meaningful governance over how the virtual power plant operates, how value is distributed, and grid strategy decisions rests with the company, not the participants.",
+        "differential_justification": "Improvements to distributed energy optimization compound toward grid resilience and reduced dependence on centralized fossil fuel infrastructure, benefiting defenders (communities, households) more than any offensive actor, though this is infrastructure optimization rather than a security technology with clear offense/defense asymmetry.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "unknown",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "vpp4islands-2109b7b3",
+      "name": "VPP4ISLANDS",
+      "description": "Virtual Power Plant for Interoperable and Smart Islands - a project that exploits renewable energy sources like sun and wind through virtual power plants that remotely aggregate distributed energy resources to ensure stability of smart grids and enable decarbonization of islands.",
+      "website": "https://cordis.europa.eu/project/id/957852",
+      "quadrant": "physical_coordination",
+      "sectors": [
+        "decentralized_energy"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Virtual power plants aggregating distributed renewables enhance grid resilience and energy security for islands, which is primarily defensive infrastructure against energy supply disruptions, though the technology itself is neutral energy management rather than purely defensive.",
+        "decentralized_justification": "While it aggregates 'distributed' energy resources, a virtual power plant inherently requires a central orchestration layer that controls dispatch, optimization, and grid balancing \u2014 if that operator becomes adversarial or fails, the system doesn't function; this is a centralized coordination platform over distributed assets.",
+        "democratic_justification": "Island communities may benefit from local renewable energy, but VPP governance, participation rules, and operational decisions are typically controlled by the project consortium or utility operator rather than by community members through participatory mechanisms.",
+        "differential_justification": "As renewable energy and grid management technologies improve, defenders (island communities seeking energy independence and resilience) benefit more than potential attackers; distributed generation inherently reduces single points of failure over time.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "rfg-7-tooling-for-6551---tokenbound-accounts-f52a6b21",
+      "name": "RFG-7: Tooling for 6551 - Tokenbound accounts",
+      "description": "A request for grant proposal to build tooling for ERC-6551 tokenbound accounts, which gives ERC-721 NFTs smart contract wallet functionality enabling them to own assets, make attestations, and participate in governance.",
+      "website": "https://app.charmverse.io/op-grants/page-19222850954688742",
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "governance_tooling"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Tokenbound accounts are general-purpose infrastructure; they enable NFTs to hold assets and interact with protocols, which is neutral \u2014 useful for identity composition and governance but equally usable for speculative or adversarial purposes.",
+        "decentralized_justification": "ERC-6551 is an open standard on Ethereum with permissionless deployment, but tooling built around it may introduce centralized dependencies (specific SDK providers, hosted services); the standard itself is credibly decentralized.",
+        "democratic_justification": "Enabling NFTs to participate in governance and own assets expands what on-chain entities can do, potentially broadening participation, but access still requires owning an NFT \u2014 no sybil resistance or anti-plutocratic mechanism is inherent.",
+        "differential_justification": "Improvements to tokenbound account tooling benefit all users roughly equally \u2014 there is no structural reason defenders benefit more than attackers from better composable account abstractions.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "optimism"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "localism-fund-434ce216",
+      "name": "Localism Fund",
+      "description": "A funding initiative to empower local hubs, networks, and place-based groups around the world using Ethereum and Web3 technologies.",
+      "website": "https://localism.fund",
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "governance_tooling",
+        "democratic_funding"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Funding local communities builds social resilience which has some defensive value against centralized capture and fragility, but it is fundamentally a coordination/funding mechanism rather than a defense technology.",
+        "decentralized_justification": "The explicit goal is empowering local, place-based groups rather than a central authority, and using Ethereum/Web3 infrastructure, but the fund itself likely has centralized curation of which hubs receive funding and how criteria are set.",
+        "democratic_justification": "Empowering local hubs and place-based groups broadens participation in decision-making and resource allocation beyond traditional centralized grant-making, though the specific governance mechanisms for fund allocation are unclear and may not resist plutocratic capture.",
+        "differential_justification": "Strengthening local communities provides incremental resilience benefits, but there is no structural mechanism by which improvements compound defensively faster than potential misuse or rent-seeking grows.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "celo"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": 155000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "partisia-blockchain-foundation-grants-program-86fd296d",
+      "name": "Partisia Blockchain Foundation Grants Program",
+      "description": "A grants program offering up to 3 million $MPC tokens to blockchain builders creating unique applications using secure multiparty computation technology not possible on other chains.",
+      "website": "https://partisiablockchain.com/lets-build-something-different",
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [
+        "mpc"
+      ],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Secure multiparty computation (MPC) is a fundamentally defensive primitive \u2014 it enables computation on private data without exposing it \u2014 but this is a grants program funding diverse applications, some of which may not be purely defensive.",
+        "decentralized_justification": "While MPC as a primitive distributes trust across multiple parties, the Partisia Blockchain Foundation centrally controls grant allocation, the $MPC token, chain governance, and which projects get funded; the chain itself is a specific permissioned/semi-permissioned network, not a fully decentralized ecosystem.",
+        "democratic_justification": "The grants program is open to builders broadly, but the Foundation unilaterally decides funding allocation; there's no quadratic funding, community governance, or mechanisms to resist plutocratic capture \u2014 it's a standard foundation-directed grants program.",
+        "differential_justification": "MPC improvements compound defensively \u2014 as the technology matures, privacy-preserving computation becomes cheaper for honest users while not meaningfully improving offensive capabilities \u2014 though the grants program itself funds a mix of applications with varying differential properties.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "partisia"
+      ],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "amount_usd": 1200000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": []
+        }
+      ]
+    },
+    {
+      "id": "transcrypts-8fad2821",
+      "name": "TransCrypts",
+      "description": "A Canadian blockchain self-sovereign identity (SSI) startup focusing on digital identity and credential verification.",
+      "website": "https://www.biometricupdate.com/202510/ssi-startup-transcrypts-raises-15m-to-expand-digital-identity-credential-verification-platform",
+      "quadrant": "digital_defense",
+      "sectors": [
+        "decentralized_identity"
+      ],
+      "primitives": [],
+      "dacc_flag": "adjacent",
+      "dacc_score": 6,
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 2,
+        "defensive_justification": "Self-sovereign identity is fundamentally defensive \u2014 it enables individuals to prove claims without exposing unnecessary data, reducing identity theft and credential fraud \u2014 but identity systems can also be used for gatekeeping or exclusion.",
+        "decentralized_justification": "SSI principles aim for user-controlled identity without central registries, but TransCrypts as a Canadian startup likely controls the platform, credential schemas, and issuer relationships, creating meaningful centralized dependencies with no clear evidence of community governance or permissionless operation.",
+        "democratic_justification": "SSI can empower individuals over institutions in principle, but a startup-controlled credential verification platform doesn't inherently expand governance participation or resist plutocratic capture \u2014 access and utility depend on the company's business decisions and partnerships.",
+        "differential_justification": "Improvements to credential verification and ZK-based selective disclosure benefit legitimate credential holders more than forgers over time, as cryptographic verification makes forgery progressively harder while verification becomes cheaper.",
+        "total": 6
+      },
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "founded_year": null,
+      "rounds": [
+        {
+          "round_type": "seed",
+          "amount_usd": 15000000,
+          "amount_disclosed": true,
+          "date": null,
+          "lead_investors": [
+            "Pantera Capital"
+          ]
+        }
+      ]
+    }
+  ],
+  "count": 51
+}

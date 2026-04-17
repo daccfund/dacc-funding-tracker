@@ -8,8 +8,5 @@ __pycache__/
 .venv/
 venv/
 
-# Cache and generated exports
-data/exports/
-
 # OS
 .DS_Store
