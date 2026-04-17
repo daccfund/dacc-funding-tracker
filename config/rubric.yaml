@@ -1,0 +1,202 @@
+# d/acc Four D's Scoring Rubric
+# Used as context for LLM-assisted classification.
+# Edit criteria, signals, and thresholds here — no code changes required.
+
+scoring:
+  scale: 0-3
+  levels:
+    0:
+      label: "Fail"
+      description: "Actively contradicts or fails this dimension."
+    1:
+      label: "Unclear / Neutral"
+      description: "Insufficient information, or technology is neutral on this dimension."
+    2:
+      label: "Partial Pass"
+      description: "Partially satisfies the dimension with meaningful caveats."
+    3:
+      label: "Strong Pass"
+      description: "Clearly and strongly satisfies the dimension."
+
+  thresholds:
+    strong:
+      min_total: 8
+      max_zeros: 0
+      label: "Strong d/acc alignment"
+    partial:
+      min_total: 6
+      max_zeros: 1
+      label: "Partial d/acc alignment"
+    adjacent:
+      min_total: 4
+      max_zeros: 1
+      label: "Adjacent — worth tracking, not core d/acc"
+    borderline:
+      label: "Borderline — queue for human review or exclude"
+
+dimensions:
+  defensive:
+    label: "Defensive"
+    question: "Does this make it easier to defend against harm than to cause harm?"
+    description: >
+      Technologies that shift the offense/defense balance toward protection rather
+      than attack. The core d/acc insight: we should accelerate technologies where
+      defense has a structural advantage. Think about who benefits more from
+      improvements — defenders or attackers?
+    key_qualities:
+      - "Shifts offense/defense balance toward defense"
+      - "Enables defense without requiring centralized authority"
+      - "Resilient to single points of failure"
+      - "Protection capabilities improve faster than attack capabilities"
+    pass_signals:
+      - "ZK proofs enabling verification without exposure"
+      - "Social recovery wallets protecting against key loss"
+      - "Far-UVC light that kills pathogens universally without targeting"
+      - "Air filtration: pure defense with no offensive use"
+      - "Encryption: asymmetric advantage for defenders"
+      - "Wastewater surveillance: detection without surveillance infrastructure"
+      - "Open-source vaccine platforms: defense commons"
+    fail_signals:
+      - "Creates new attack surfaces larger than defenses built"
+      - "Enables cheaper harm than protection"
+      - "Facilitates mass surveillance infrastructure"
+      - "Weapon capabilities exceed defensive applications"
+      - "Asymmetrically benefits offensive actors"
+    scoring_guide:
+      3: "Core purpose is defensive; offense cannot meaningfully benefit; defense compounds over time"
+      2: "Primary use is defensive but some offensive use exists; defenders still benefit more"
+      1: "Dual-use with roughly equal offensive and defensive utility"
+      0: "Primarily enables attack, harm, or surveillance; defense is incidental"
+
+  decentralized:
+    label: "Decentralized"
+    question: "Can this operate without requiring trust that centralized actors will remain benevolent?"
+    description: >
+      Technologies that can operate without a single controlling entity or trusted
+      third party. The key test: would this still work if the current operators
+      became adversarial? This is not about being technically distributed — it's
+      about whether any single actor can unilaterally capture, censor, or shut it down.
+    key_qualities:
+      - "Control distributed across many independent actors"
+      - "Resistant to capture by any single entity"
+      - "Open-source codebase enabling independent verification and forking"
+      - "No centralized upgrade authority or single kill switch"
+    pass_signals:
+      - "Bitcoin's permissionless consensus"
+      - "IPFS content addressing"
+      - "Ethereum's 800K+ validator set"
+      - "Open-source with no CLA assigning control to one entity"
+      - "Protocol owned by community governance, not founding team"
+    fail_signals:
+      - "Requires trusting 'good guys' staying good indefinitely"
+      - "Single points of failure in critical path"
+      - "Centralized upgrade authority can pause or modify the system"
+      - "KYC/AML gating that excludes global participation"
+      - "Founding team retains majority control of governance"
+    scoring_guide:
+      3: "Technically and politically decentralized; no single actor can capture or shut it down"
+      2: "Currently centralized but credible path to decentralization; or decentralized in key dimensions"
+      1: "Mixed; some decentralization but meaningful centralized dependencies"
+      0: "Fundamentally requires trusting a central authority"
+
+  democratic:
+    label: "Democratic"
+    question: "Does this enable more people to participate meaningfully in governance and coordination?"
+    description: >
+      Technologies that enable broader participation in decisions and resist capture
+      by small groups. Not majority-rule voting, but mechanisms that surface genuine
+      community preferences and empower individuals over institutions. The goal is
+      human agency and sovereignty — avoiding plutocratic, oligarchic, or coercive
+      capture of decisions that affect many.
+    key_qualities:
+      - "Empowers individuals over institutions"
+      - "Enables coordination without coercion"
+      - "Preserves user sovereignty over personal data and choices"
+      - "Resists plutocratic capture (money shouldn't equal votes)"
+    pass_signals:
+      - "Quadratic voting reducing whale dominance"
+      - "Community Notes finding cross-partisan consensus"
+      - "Retroactive public goods funding based on impact"
+      - "Proof of personhood enabling one-person-one-vote"
+      - "Open-source tools anyone can deploy independently"
+    fail_signals:
+      - "Concentrates capability in small privileged groups"
+      - "Creates plutocratic dynamics (pay-to-play access)"
+      - "Excludes participation based on resources or geography"
+      - "Requires accredited investor status or regulatory approval to participate"
+      - "Coercive: uses punishment or exclusion to enforce participation"
+    scoring_guide:
+      3: "Actively expands participation; resists plutocratic capture by design"
+      2: "Broadly accessible with meaningful participation; some barriers exist"
+      1: "Neutral; neither concentrates nor distributes power meaningfully"
+      0: "Concentrates power; excludes broad participation by design"
+
+  differential:
+    label: "Differential"
+    question: "Does this make defense grow faster than offense over time?"
+    description: >
+      Technologies that accelerate defense capabilities faster than offense
+      capabilities over time. The 'd' in d/acc: not all acceleration is equal.
+      What matters is the differential — does improving this technology help
+      defenders more than attackers? Does it create compounding defensive advantages,
+      or does it fuel an arms race where neither side wins?
+    key_qualities:
+      - "Defense benefits more from improvements than offense does"
+      - "Creates compounding defensive advantages over time"
+      - "Reduces the cost of protection faster than the cost of attack"
+      - "Viable path to mainstream adoption (not just for sophisticated actors)"
+    pass_signals:
+      - "Far-UVC kills pathogens universally without needing to identify which one"
+      - "Air filtering: pure defense, no offensive application scales with improvements"
+      - "Encryption: as compute improves, defenders benefit more than attackers"
+      - "Formal verification: improvements eliminate entire classes of bugs permanently"
+      - "ZK proofs: costs fall faster for honest provers than for attackers"
+    fail_signals:
+      - "Equally useful for harmful applications at same improvement rate"
+      - "Offense benefits more from improvements (e.g., AI-assisted cyberweapons)"
+      - "Creates arms race dynamics without stable defensive advantage"
+      - "Marginal improvements primarily benefit attackers"
+    scoring_guide:
+      3: "Strong differential advantage for defense; improvements compound toward security"
+      2: "Some differential advantage; defense benefits meaningfully more than offense"
+      1: "Roughly equal improvement rate for offense and defense"
+      0: "Offense benefits more from improvements; accelerating this widens attack advantage"
+
+llm_classification_prompt_template: |
+  You are evaluating whether an investment/project aligns with the d/acc (decentralized, democratic,
+  differential defensive acceleration) thesis.
+
+  RUBRIC: Score each of the four dimensions 0-3 based on the criteria below.
+  {rubric_text}
+
+  EXAMPLES FOR CALIBRATION:
+  {examples_text}
+
+  PROJECT TO EVALUATE:
+  Name: {name}
+  Description: {description}
+  Sector context: {sector_context}
+
+  Instructions:
+  1. Score each dimension (0-3) with a one-sentence justification
+  2. Assign a quadrant (physical_defense / physical_coordination / digital_defense / digital_coordination)
+  3. List applicable sectors from the taxonomy (0 or more)
+  4. List applicable primitives from the taxonomy (0 or more)
+  5. Write 2-3 sentences of classification_notes explaining the overall assessment
+  6. Flag any ambiguity or borderline cases
+
+  Return valid JSON matching this schema:
+  {
+    "four_ds": {
+      "defensive": {"score": 0-3, "justification": "..."},
+      "decentralized": {"score": 0-3, "justification": "..."},
+      "democratic": {"score": 0-3, "justification": "..."},
+      "differential": {"score": 0-3, "justification": "..."}
+    },
+    "quadrant": "...",
+    "sectors": ["..."],
+    "primitives": ["..."],
+    "classification_notes": "...",
+    "dacc_flag": "strong|partial|adjacent|borderline",
+    "ambiguity_flags": ["..."]
+  }

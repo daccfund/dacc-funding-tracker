@@ -1,0 +1,164 @@
+# Data Source Definitions
+# Each source has an adapter_type, connection config, and sweep assignment.
+# Add API keys as environment variable references (never hardcode credentials).
+# The pipeline reads this to know which adapters to instantiate and run.
+#
+# SWEEP NAMES:
+#   web_keywords  — Web search: sector keyword queries per taxonomy
+#   web_similar   — Web search: Exa find-similar from known d/acc projects (currently disabled)
+#   web_investors — Web search: investor/fund portfolio queries
+#   apis          — Scraper sources (EF, Balvi, YC, Outlier Ventures, etc.)
+#   null          — Manual import / community submission only (run via dedicated command)
+
+sources:
+
+  # ── ON-CHAIN / GRANTS ───────────────────────────────────────────────────────
+
+  ef_grants:
+    id: ef_grants
+    label: "Ethereum Foundation Grants"
+    adapter_type: scraper
+    sweep: apis
+    base_url: "https://esp.ethereum.foundation/applicants/grantees"
+    auth: none
+    fetch_config:
+      method: html_parse
+      selector: ".grantee-card"
+    field_mapping:
+      name: ".grantee-name"
+      description: ".grantee-description"
+      amount: ".grantee-amount"
+      date: ".grantee-date"
+      round_type_raw: "grant_closed"
+    notes: "ESP (Ecosystem Support Program) public grantee list. Scrape the HTML table."
+
+  arbitrum_grants:
+    id: arbitrum_grants
+    label: "Arbitrum Foundation Grants"
+    adapter_type: manual
+    sweep: apis
+    notes: >
+      No public API. Import from Arbitrum Foundation's published grantee lists
+      (forum posts, Notion pages). Use manual import adapter.
+    import_template: "templates/manual_import.csv"
+
+  balvi_grantees:
+    id: balvi_grantees
+    label: "Balvi Fund Grantees"
+    adapter_type: scraper
+    sweep: apis
+    base_url: "https://balvi.io/grantees"
+    auth: none
+    fetch_config:
+      method: html_parse
+      selector: ".grantee"
+    field_mapping:
+      name: ".name"
+      description: ".description"
+      website: ".link"
+      round_type_raw: "grant_closed"
+    notes: "Balvi is Vitalik's philanthropic fund; highly d/acc-aligned grantees."
+
+  # ── DEAL DATABASES ──────────────────────────────────────────────────────────
+
+  the_block_research:
+    id: the_block_research
+    label: "The Block Research"
+    adapter_type: manual
+    sweep: apis
+    notes: >
+      The Block publishes weekly funding roundups. No public API.
+      Use manual import or RSS feed parsing. Import template provided.
+    import_template: "templates/manual_import.csv"
+
+  # ── ACCELERATORS ────────────────────────────────────────────────────────────
+
+  yc_directory:
+    id: yc_directory
+    label: "Y Combinator Directory"
+    adapter_type: scraper
+    sweep: apis
+    base_url: "https://www.ycombinator.com/companies"
+    auth: none
+    fetch_config:
+      method: html_parse
+      filters:
+        tags: ["Biotech", "Crypto / Web3", "Security", "Privacy"]
+    field_mapping:
+      name: ".company-name"
+      description: ".company-description"
+      website: ".company-link"
+      round_type_raw: "accelerator"
+    notes: "Filter YC directory by relevant verticals. Batch: S/W per year."
+
+  outlier_ventures:
+    id: outlier_ventures
+    label: "Outlier Ventures Portfolio"
+    adapter_type: scraper
+    sweep: apis
+    base_url: "https://outlierventures.io/portfolio"
+    auth: none
+    fetch_config:
+      method: html_parse
+      selector: ".portfolio-item"
+    field_mapping:
+      name: ".name"
+      description: ".description"
+      website: ".link"
+      round_type_raw: "accelerator"
+    notes: "Web3-native accelerator with strong d/acc-adjacent portfolio."
+
+  # ── WEB SEARCH ───────────────────────────────────────────────────────────────
+
+  web_search_keywords:
+    id: web_search_keywords
+    label: "Web Search — Sector Keyword Sweep"
+    adapter_type: web_search
+    sweep: web_keywords
+    notes: >
+      Generates queries from sector keywords in taxonomy.yaml and searches the web
+      for projects/startups/grants matching each sector. Uses LLM extraction to
+      convert search snippets into structured RawCandidate records.
+      Requires: EXA_API_KEY (or TAVILY_API_KEY) + ANTHROPIC_API_KEY.
+
+  web_search_similar:
+    id: web_search_similar
+    label: "Web Search — Find-Similar Sweep (Exa)"
+    adapter_type: web_search
+    sweep: web_similar
+    notes: >
+      Uses Exa find_similar to discover projects similar to known d/acc investments.
+      Seeds from config/web_search.yaml sweep_2.static_seeds + strong/partial
+      projects already in investments.json.
+      Requires: EXA_API_KEY + ANTHROPIC_API_KEY.
+
+  web_search_investors:
+    id: web_search_investors
+    label: "Web Search — Investor Portfolio Sweep"
+    adapter_type: web_search
+    sweep: web_investors
+    notes: >
+      Searches for portfolio companies of known d/acc-aligned investors/funds
+      (Balvi, EF, Paradigm, Variant, etc.).
+      Requires: EXA_API_KEY (or TAVILY_API_KEY) + ANTHROPIC_API_KEY.
+
+  # ── MANUAL / COMMUNITY INPUT ─────────────────────────────────────────────────
+
+  manual_import:
+    id: manual_import
+    label: "Manual Import"
+    adapter_type: manual
+    sweep: null
+    import_template: "templates/manual_import.csv"
+    notes: >
+      For investments known to the team but not found via automated sources.
+      Analyst fills in the CSV template and runs the manual import command.
+
+  community_submission:
+    id: community_submission
+    label: "Community Submission"
+    adapter_type: manual
+    sweep: null
+    notes: >
+      Community-submitted projects. All go to review_queue.json first.
+      Require analyst approval before entering canonical investments.json.

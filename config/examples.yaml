@@ -1,0 +1,250 @@
+# Labeled ground-truth examples for d/acc classification calibration.
+# These are used as few-shot context in the LLM classification prompt.
+# Add real investments here as you populate the tracker.
+# Include deliberate "fails" to calibrate the model against false positives.
+#
+# Structure per example:
+#   name, description, quadrant, sectors[], primitives[],
+#   four_ds scores (0-3) + justifications, dacc_flag, notes
+
+examples:
+
+  # ── STRONG PASSES ──────────────────────────────────────────────────────────
+
+  - id: ex_community_notes
+    name: "Community Notes (Twitter/X)"
+    description: >
+      A crowdsourced fact-checking system that uses a bridging-based ranking algorithm
+      to surface notes that people across partisan divides agree are helpful. Contributors
+      cannot see each other's political leanings during rating.
+    quadrant: digital_coordination
+    sectors: [governance_tooling]
+    primitives: [community_notes_mechanism]
+    four_ds:
+      defensive:
+        score: 3
+        justification: "Pure defense against misinformation; the mechanism cannot be weaponized to spread false information because cross-partisan consensus is required."
+      decentralized:
+        score: 2
+        justification: "Contributors are globally distributed and algorithm is published, but Twitter/X controls deployment and can alter or remove the feature."
+      democratic:
+        score: 3
+        justification: "Explicitly designed to resist plutocratic and partisan capture; requires agreement across disagreeing groups, not just majority."
+      differential:
+        score: 3
+        justification: "Improving the algorithm benefits truth-seekers more than misinformation actors; coordination costs for bad actors scale poorly."
+    dacc_flag: strong
+    notes: >
+      Canonical example of info-defense done right. The bridging algorithm is the
+      key innovation — it shifts the problem from 'who has more votes' to 'who can
+      find genuine cross-partisan agreement'. A centralization concern exists since
+      it runs on a private platform.
+
+  - id: ex_far_uvc
+    name: "Far-UVC 222nm Light (e.g., Ushio Care222)"
+    description: >
+      222nm ultraviolet light that inactivates airborne and surface pathogens including
+      viruses and bacteria at doses safe for continuous human exposure. Unlike 254nm UV,
+      the 222nm wavelength cannot penetrate the outer dead-cell layer of skin or the
+      tear film of eyes, enabling always-on pathogen elimination in occupied spaces.
+    quadrant: physical_defense
+    sectors: [biodefense_health]
+    primitives: [far_uvc, air_filtration]
+    four_ds:
+      defensive:
+        score: 3
+        justification: "No offensive application; kills pathogens universally regardless of which pathogen it is; pure defense with no dual-use concern."
+      decentralized:
+        score: 3
+        justification: "Commercially available hardware; no central operator required; any building can deploy independently."
+      democratic:
+        score: 3
+        justification: "Low-cost passive protection that works regardless of individual behavior; benefits everyone in the space equally."
+      differential:
+        score: 3
+        justification: "As manufacturing scales and costs drop, protection improves monotonically; no offensive use that improves in parallel."
+    dacc_flag: strong
+    notes: >
+      Perhaps the clearest single-technology d/acc example. Every dimension scores
+      maximum. The only gap is open-source: current implementations are proprietary
+      (Ushio, Signify). Open-source hardware designs would make this even more d/acc.
+
+  - id: ex_ethereum_zk_rollup
+    name: "ZK Rollup (e.g., zkSync, Starknet)"
+    description: >
+      Layer 2 scaling solutions that use zero-knowledge proofs to verify computation
+      done off-chain, allowing thousands of transactions per second while inheriting
+      Ethereum's security guarantees without trusting the rollup operator.
+    quadrant: digital_defense
+    sectors: [zk_systems]
+    primitives: [zk_proofs]
+    four_ds:
+      defensive:
+        score: 3
+        justification: "ZK proofs enable verification without exposing underlying data; users can exit to L1 if operator goes adversarial; trust-minimized by design."
+      decentralized:
+        score: 2
+        justification: "Security inherits from Ethereum (decentralized) but current sequencers are often centralized; most teams have credible decentralization roadmaps."
+      democratic:
+        score: 2
+        justification: "Reduces transaction costs enabling broader participation; but token governance often skews toward large holders."
+      differential:
+        score: 3
+        justification: "ZK proof costs fall faster than attack costs; as hardware improves, honest provers benefit more than adversarial actors."
+    dacc_flag: strong
+    notes: >
+      Strong d/acc alignment primarily through ZK cryptography. The decentralized
+      score is partially discounted due to centralized sequencers at current stage.
+      The underlying ZK primitive itself would score higher.
+
+  # ── PARTIAL PASSES ─────────────────────────────────────────────────────────
+
+  - id: ex_gitcoin_grants
+    name: "Gitcoin Grants"
+    description: >
+      A quadratic funding platform for open-source software and public goods.
+      Contributors donate small amounts, and a matching pool amplifies contributions
+      based on the number of unique donors rather than donation size, reducing
+      whale dominance and surfacing genuine community priorities.
+    quadrant: digital_coordination
+    sectors: [democratic_funding]
+    primitives: [quadratic_mechanisms]
+    four_ds:
+      defensive:
+        score: 2
+        justification: "Funds defensive infrastructure (open-source, public goods) but is a coordination mechanism itself, not a defense technology directly."
+      decentralized:
+        score: 2
+        justification: "Smart contracts on Ethereum, but Gitcoin Foundation controls rounds, matching pool allocation, and can decide what projects are included."
+      democratic:
+        score: 3
+        justification: "Quadratic funding is a textbook democratic mechanism; explicitly designed to reduce whale dominance and surface broad community support."
+      differential:
+        score: 2
+        justification: "Improvements to the mechanism benefit public goods funding more than private rent-seeking; sybil resistance is an ongoing challenge."
+    dacc_flag: partial
+    notes: >
+      Strong democratic mechanism, but partial on decentralization due to Foundation
+      control of round curation. The quadratic funding primitive itself is fully d/acc;
+      the implementation has centralization trade-offs worth tracking.
+
+  - id: ex_prediction_market_polymarket
+    name: "Polymarket"
+    description: >
+      A decentralized prediction market on Polygon where users can bet on the
+      outcomes of real-world events. Markets aggregate distributed information into
+      probabilistic forecasts that are often more accurate than expert consensus.
+    quadrant: digital_coordination
+    sectors: [governance_tooling]
+    primitives: [prediction_markets]
+    four_ds:
+      defensive:
+        score: 2
+        justification: "Info-defense function: surfaces truth via financial incentives; but also used for speculation on harmful events."
+      decentralized:
+        score: 2
+        justification: "On-chain resolution via UMA oracle; but Polymarket controls which markets are listed and has geo-blocked US users under regulatory pressure."
+      democratic:
+        score: 2
+        justification: "Anyone can participate (with capital); but capital requirements create plutocratic dynamics in market influence."
+      differential:
+        score: 2
+        justification: "Better information surfaces truth faster than propaganda; but adversarial actors can also use markets for information operations."
+    dacc_flag: partial
+    notes: >
+      Genuinely useful info-defense tool; prediction markets have strong d/acc
+      theoretical backing from Vitalik's essays. Current implementation scores
+      partial due to geo-restrictions and capital requirements. The primitive
+      (prediction markets) is more fully d/acc than this specific deployment.
+
+  # ── ADJACENT (track but not core d/acc) ────────────────────────────────────
+
+  - id: ex_uniswap
+    name: "Uniswap"
+    description: >
+      A decentralized exchange (DEX) using automated market makers (AMMs) to enable
+      permissionless token swaps on Ethereum without a centralized order book or
+      custodian.
+    quadrant: digital_coordination
+    sectors: [decentralized_monetary]
+    primitives: []
+    four_ds:
+      defensive:
+        score: 1
+        justification: "Financial infrastructure is neutral; the AMM mechanism doesn't shift offense/defense balance in the d/acc sense."
+      decentralized:
+        score: 3
+        justification: "Fully permissionless; smart contracts on Ethereum; no central operator; anyone can create a pool."
+      democratic:
+        score: 2
+        justification: "Permissionless access globally; but UNI governance is plutocratic and front-running affects smaller traders disproportionately."
+      differential:
+        score: 1
+        justification: "Financial infrastructure improvements benefit all participants roughly equally; no structural defensive advantage."
+    dacc_flag: adjacent
+    notes: >
+      Core DeFi infrastructure with genuine decentralization, but the defensive and
+      differential dimensions don't pass. Relevant for the ecosystem map (decentralized
+      monetary infrastructure) but wouldn't be a core d/acc investment thesis target.
+
+  # ── DELIBERATE FAILS (calibration examples) ─────────────────────────────────
+
+  - id: ex_surveillance_platform
+    name: "[FAIL EXAMPLE] Centralized AI Surveillance Platform"
+    description: >
+      An AI-powered surveillance platform that uses facial recognition and behavioral
+      analysis to monitor public spaces, flagging individuals based on government-
+      supplied watchlists. Marketed as a "public safety" tool.
+    quadrant: null
+    sectors: []
+    primitives: []
+    four_ds:
+      defensive:
+        score: 0
+        justification: "Surveillance infrastructure fundamentally enables offensive action against individuals; framing as 'defense' is the precise failure mode d/acc warns against."
+      decentralized:
+        score: 0
+        justification: "Requires a central authority to operate and define watchlists; individuals cannot opt out or audit how they are flagged."
+      democratic:
+        score: 0
+        justification: "Concentrates surveillance capability in the hands of whoever controls the platform; no individual sovereignty or participatory governance."
+      differential:
+        score: 0
+        justification: "Improvements make surveillance more effective against individuals; defenders (the surveilled) do not benefit from improvements."
+    dacc_flag: borderline
+    notes: >
+      This is the canonical anti-d/acc example. It scores 0 on all four dimensions.
+      Note that it is marketed using the language of safety and defense — this is
+      exactly the failure mode Vitalik warns about: "differential defensive acceleration,
+      but don't care about decentralized and democratic." Use this as a calibration
+      anchor when evaluating borderline cases.
+
+  - id: ex_closed_vaccine
+    name: "[FAIL EXAMPLE] Proprietary mRNA Vaccine Platform (fully closed)"
+    description: >
+      A for-profit mRNA vaccine platform that keeps all IP, manufacturing processes,
+      and trial data proprietary, requiring government licensing agreements and
+      exclusive manufacturing contracts to produce at scale.
+    quadrant: physical_defense
+    sectors: [biodefense_health]
+    primitives: [mrna_platform]
+    four_ds:
+      defensive:
+        score: 3
+        justification: "mRNA vaccines are inherently defensive; rapid pathogen-specific response with no offensive application."
+      decentralized:
+        score: 0
+        justification: "Fully proprietary; single company controls production, IP, and access; cannot be independently produced or verified."
+      democratic:
+        score: 1
+        justification: "Available broadly once approved, but pricing and access are controlled by licensor; Global South access historically poor."
+      differential:
+        score: 2
+        justification: "mRNA improvements benefit defense; but proprietary constraints slow global adoption, reducing the differential advantage."
+    dacc_flag: adjacent
+    notes: >
+      The underlying technology (mRNA) is strongly d/acc; this implementation fails
+      on decentralization. Compare to open-source mRNA vaccine projects (e.g.,
+      verifiable open-source vaccines as discussed in Vitalik's essays) which would
+      score 3 on decentralized. Use this to distinguish the primitive (d/acc) from
+      a specific proprietary implementation (adjacent at best).

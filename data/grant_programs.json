@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ny-biodefense-commercialization-fund",
+    "name": "New York State Biodefense Commercialization Fund",
+    "funder_id": "ny-biodefense-commercialization-fund",
+    "cadence": "recurring_cohort",
+    "investment_type": "grant_closed",
+    "short_name": "NY Biodefense Fund",
+    "description": "A $40 million New York State program to accelerate commercialization of biodefense solutions. Startups receive $1–$4M (matching required for awards above $2M); academic institutions receive $250K–$500K. Applicants must be based in or relocating to New York. Run in partnership with Columbia Technology Ventures' Lab-to-Market Accelerator Network.",
+    "co_funder_ids": [],
+    "sector_focus": [
+      "biodefense_health"
+    ],
+    "ecosystem_focus": [],
+    "geographic_focus": ["New York, USA"],
+    "website": "https://esd.ny.gov/biodefensefund",
+    "source_url": "https://esd.ny.gov/biodefensefund",
+    "first_seen": "2026-04-17",
+    "last_updated": "2026-04-17"
+  },
+  {
+    "id": "shift-grants",
+    "name": "Shift Grants",
+    "funder_id": "shift-grants",
+    "cadence": "recurring_cohort",
+    "investment_type": "grant_open",
+    "short_name": "Shift",
+    "description": "Philanthropic grant program supporting scientific and technological breakthrough projects aligned with d/acc philosophy. Six tracks: Biosecurity & Pandemic Defense, Neurotech & Augmented Cognition, Cyber Defense & Cryptography, Infrastructure & Physical Defense, Information Resilience, and Social Technology & Governance. Offers micro grants ($5K–$15K) and development grants ($20K–$40K).",
+    "co_funder_ids": [],
+    "sector_focus": [
+      "biodefense_health",
+      "formal_verification",
+      "privacy_computation",
+      "open_source_hardware",
+      "resilient_manufacturing",
+      "communication_messaging",
+      "data_availability"
+    ],
+    "ecosystem_focus": [],
+    "geographic_focus": [],
+    "website": "https://www.shiftgrants.org",
+    "source_url": "https://www.shiftgrants.org",
+    "first_seen": "2026-04-17",
+    "last_updated": "2026-04-17"
+  }
+]

@@ -1,0 +1,152 @@
+# Investment / Funding Type Definitions
+# Used to normalize the round_type field across data sources.
+# Add new types here; source adapters map raw labels to these IDs.
+
+investment_types:
+
+  grant_open:
+    id: grant_open
+    label: "Open Grant"
+    description: >
+      Publicly accessible grant program where any qualifying project can apply.
+      Typically small-to-medium amounts ($1K–$500K). Signal: community support or
+      ecosystem priority, not necessarily market validation.
+    examples:
+      - Gitcoin Grants quadratic funding rounds
+      - Public grant rounds on Allo Protocol
+
+  grant_closed:
+    id: grant_closed
+    label: "Curated / Closed Grant"
+    description: >
+      Invite-only or application-gated grant from a foundation, protocol, or
+      institution. Often larger amounts ($10K–$2M). Signal: institutional endorsement
+      and strategic alignment with the funder's mission.
+    examples:
+      - Ethereum Foundation grants
+      - Arbitrum Foundation ecosystem grants
+      - Starknet Foundation grants
+      - Balvi Fund grants
+      - NSF SBIR / government science grants
+
+  grant_retro:
+    id: grant_retro
+    label: "Retroactive Grant / RPGF"
+    description: >
+      Funding awarded after work is done, based on demonstrated impact rather than
+      a proposal. Signal: proven track record; strong endorsement by the community
+      or badgeholders who evaluated impact.
+    examples:
+      - Optimism Retroactive Public Goods Funding (RPGF)
+      - Octant retroactive funding
+      - Impact certificates
+
+  bounty:
+    id: bounty
+    label: "Bounty"
+    description: >
+      Targeted reward for completing a specific task — finding a bug, building a
+      feature, or solving a defined problem. Signal: specific need; not ongoing
+      support.
+    examples:
+      - Immunefi bug bounties
+      - Protocol-specific development bounties
+      - Hackathon prizes
+
+  accelerator:
+    id: accelerator
+    label: "Accelerator / Incubator"
+    description: >
+      Time-limited program providing capital plus mentorship, network, and
+      operational support. Usually takes equity or tokens. Signal: early-stage team
+      with potential; cohort-based validation.
+    examples:
+      - Y Combinator
+      - Outlier Ventures (Web3 focus)
+      - a16z crypto startup school
+      - Alliance DAO
+      - Kernel Fellows
+
+  pre_seed:
+    id: pre_seed
+    label: "Pre-Seed"
+    description: >
+      First institutional capital, typically $100K–$2M. Often angels, friends &
+      family, or micro-VCs. Signal: idea-stage conviction; high risk, high upside.
+
+  seed:
+    id: seed
+    label: "Seed"
+    description: >
+      Early-stage VC round, typically $500K–$5M. First significant outside capital
+      post-idea validation. Signal: product-market fit hypothesis being tested.
+
+  series_a:
+    id: series_a
+    label: "Series A"
+    description: >
+      Growth-stage round, typically $5M–$20M. Scaling a proven model. Signal:
+      product-market fit demonstrated; fundraising for growth.
+
+  series_b_plus:
+    id: series_b_plus
+    label: "Series B+"
+    description: >
+      Late-stage VC rounds (Series B, C, D...). Signal: scaling aggressively;
+      often with participation from crossover or growth investors.
+
+  token_raise:
+    id: token_raise
+    label: "Token Raise"
+    description: >
+      Capital raised through public or private token sale (ICO, IDO, SAFT, etc.).
+      Signal: token economy live or imminent; community/retail participation.
+    examples:
+      - Initial DEX Offering (IDO)
+      - Initial Coin Offering (ICO)
+      - SAFT agreement
+      - Token warrant conversion
+
+  strategic:
+    id: strategic
+    label: "Strategic Investment"
+    description: >
+      Investment from a protocol treasury, DAO, or strategic corporate partner.
+      Not primarily return-driven; alignment and ecosystem development are the goal.
+      Signal: strong ecosystem fit; valuable for distribution or integration.
+    examples:
+      - Uniswap Foundation grant with equity component
+      - Protocol treasury diversification investments
+      - DAO-to-DAO token swaps with investment component
+
+  acquisition:
+    id: acquisition
+    label: "Acquisition"
+    description: >
+      Full or partial acquisition of the project by another entity.
+    note: "Track for ecosystem map completeness; less relevant for new investment sourcing."
+
+# Mapping hints for source adapters — raw strings that map to type IDs
+source_label_mapping:
+  "grant": grant_open
+  "public grant": grant_open
+  "ecosystem grant": grant_closed
+  "foundation grant": grant_closed
+  "retroactive": grant_retro
+  "rpgf": grant_retro
+  "bounty": bounty
+  "hackathon": bounty
+  "accelerator": accelerator
+  "incubator": accelerator
+  "angel": pre_seed
+  "pre-seed": pre_seed
+  "preseed": pre_seed
+  "seed": seed
+  "series a": series_a
+  "series b": series_b_plus
+  "series c": series_b_plus
+  "ico": token_raise
+  "ido": token_raise
+  "token sale": token_raise
+  "strategic": strategic
+  "acquisition": acquisition

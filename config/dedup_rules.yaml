@@ -1,0 +1,73 @@
+# Deduplication Rules
+# Controls how the deduplication engine identifies and merges duplicate records.
+
+canonical_id_priority:
+  # Fields checked in order; first non-null match wins as canonical ID
+  - field: github_org
+    description: "GitHub organization URL (most stable for open-source projects)"
+    normalize: "lowercase, strip trailing slash, strip https://github.com/ prefix"
+  - field: domain
+    description: "Primary website domain"
+    normalize: "lowercase, strip www., strip https://, extract root domain only"
+  - field: contract_address
+    description: "Primary smart contract deployer address (for on-chain protocols)"
+    normalize: "lowercase, EIP-55 checksum"
+  - field: legal_name
+    description: "Legal entity name (for traditional companies)"
+    normalize: "lowercase, strip 'Inc', 'LLC', 'Ltd', strip punctuation"
+
+matching:
+  # Exact match: checked first on normalized canonical ID fields
+  exact_match_fields:
+    - github_org
+    - domain
+    - contract_address
+
+  # Fuzzy match: applied when no exact match found
+  fuzzy_match:
+    algorithm: "token_set_ratio"  # from rapidfuzz; handles word order variations
+    fields:
+      - field: name
+        weight: 0.7
+      - field: founders
+        weight: 0.3
+    threshold: 85  # 0-100; scores above this go to review queue, not auto-merge
+    auto_merge_threshold: 95  # scores above this auto-merge (high confidence)
+
+  # Fields that, if they match, override fuzzy threshold and trigger review
+  strong_indicators:
+    - github_org
+    - domain
+    - contract_address
+
+dedup_behavior:
+  on_exact_match: merge          # automatically merge into existing record
+  on_fuzzy_above_auto: merge     # merge if fuzzy score >= auto_merge_threshold
+  on_fuzzy_above_threshold: review_queue  # send to review if between thresholds
+  on_no_match: create_new        # create new record
+
+merge_strategy:
+  # When merging two records, how to resolve field conflicts:
+  field_conflict_resolution:
+    default: keep_existing       # keep the existing record's value
+    sources: append_unique       # always union the sources lists
+    rounds: append_unique        # always union investment rounds (deduplicated by date+type)
+    last_updated: take_newer     # always use the more recent timestamp
+    analyst_notes: append        # append new notes to existing notes
+    classification_notes: keep_existing  # don't overwrite human-reviewed classifications
+
+rounds_dedup:
+  # Two rounds are considered the same if ALL of these match:
+  match_fields:
+    - round_type
+    - date           # fuzzy: within 30 days
+    - amount_usd     # fuzzy: within 5%
+  date_fuzzy_days: 30
+  amount_fuzzy_pct: 5
+
+funder_dedup:
+  # Fuzzy score (0-100) above which a new funder stub is still created but a
+  # review item is queued so a human can decide whether to add an alias instead.
+  # Kept deliberately lower than grantee thresholds (85/95) because short proper
+  # nouns are collision-prone — human review is safer than auto-merge here.
+  near_miss_threshold: 75

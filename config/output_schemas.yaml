@@ -1,0 +1,116 @@
+# Output Schemas
+# Defines which fields each consumer receives.
+# Add new consumers here without touching exporter code.
+
+consumers:
+
+  website:
+    description: "Public-facing website display"
+    format: json
+    output_path: "data/exports/website.json"
+    include_fields:
+      - id
+      - name
+      - description
+      - website
+      - quadrant
+      - sectors
+      - primitives
+      - dacc_flag
+      - dacc_score
+      - four_ds
+      - open_source
+      - stage
+      - ecosystem
+      - founded_year
+      - rounds:
+          include: [round_type, amount_usd, amount_disclosed, date, lead_investors]
+    exclude_fields:
+      - analyst_notes        # internal only
+      - classification_notes # internal only
+      - sources              # internal only
+      - review_status
+    filter:
+      dacc_flag: ["strong", "partial", "adjacent"]  # publish confirmed + adjacent d/acc projects
+    sort_by: dacc_score
+    sort_order: desc
+
+  agent:
+    description: "Full record set for AI agent querying"
+    format: json
+    output_path: "data/exports/agent_context.json"
+    include_fields: all    # full records
+    exclude_fields:
+      - raw_candidates      # raw ingest data not needed by agent
+    filter: none           # agent sees everything including adjacent/borderline
+    sort_by: last_updated
+    sort_order: desc
+    extra:
+      include_taxonomy: true   # embed taxonomy.yaml contents for agent context
+      include_rubric: true     # embed rubric for agent to use in reasoning
+
+  manual_analysis:
+    description: "CSV export for spreadsheet analysis"
+    format: csv
+    output_path: "data/exports/investments.csv"
+    include_fields:
+      - id
+      - name
+      - description
+      - website
+      - github
+      - quadrant
+      - sectors           # joined as semicolon-separated string in CSV
+      - primitives        # joined as semicolon-separated string in CSV
+      - dacc_flag
+      - dacc_score
+      - four_ds.defensive
+      - four_ds.decentralized
+      - four_ds.democratic
+      - four_ds.differential
+      - open_source
+      - stage
+      - ecosystem         # joined
+      - geographic_focus  # joined
+      - founded_year
+      - total_raised_usd  # computed: sum of all disclosed rounds
+      - latest_round_type
+      - latest_round_date
+      - latest_round_amount_usd
+      - lead_investors    # joined from latest round
+      - analyst_notes
+      - classification_notes
+      - last_updated
+    filter:
+      review_status_exclude: ["rejected"]
+    sort_by: [quadrant, dacc_score]
+    sort_order: desc
+
+  deal_flow:
+    description: "Investment team deal pipeline view — focuses on actionable investments"
+    format: json
+    output_path: "data/exports/deal_flow.json"
+    include_fields:
+      - id
+      - name
+      - description
+      - website
+      - github
+      - quadrant
+      - sectors
+      - dacc_flag
+      - dacc_score
+      - stage
+      - open_source
+      - ecosystem
+      - rounds
+      - founders
+      - key_team
+      - analyst_notes
+      - classification_notes
+      - last_updated
+    filter:
+      dacc_flag: ["strong", "partial"]
+      stage: ["idea", "prototype", "mvp"]  # early-stage focus for new investments
+    sort_by: [dacc_score, last_updated]
+    sort_order: desc

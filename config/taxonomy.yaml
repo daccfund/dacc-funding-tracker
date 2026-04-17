@@ -1,0 +1,540 @@
+# d/acc Taxonomy — sectors, primitives, and quadrant definitions
+# Edit this file to add/modify sectors, primitives, or quadrant definitions.
+# Code reads this at runtime; no code changes required.
+
+quadrants:
+  physical_defense:
+    label: "Physical Defense"
+    axis_x: survive
+    axis_y: atoms
+    description: >
+      Technologies protecting human physical existence against threats — pandemics,
+      infrastructure failures, hardware supply chain compromise — using decentralized
+      and resilient approaches.
+  physical_coordination:
+    label: "Physical Coordination"
+    axis_x: thrive
+    axis_y: atoms
+    description: >
+      Technologies that help people coordinate, share resources, and build abundance
+      in the physical world — energy grids, land rights, environmental markets —
+      without central gatekeepers.
+  digital_defense:
+    label: "Digital Defense"
+    axis_x: survive
+    axis_y: bits
+    description: >
+      Technologies protecting digital infrastructure, privacy, and identity from
+      surveillance, censorship, and attack — cryptography, formal verification,
+      censorship-resistant communication.
+  digital_coordination:
+    label: "Digital Coordination"
+    axis_x: thrive
+    axis_y: bits
+    description: >
+      Technologies that enable collective decision-making, resource allocation, and
+      governance in the digital realm — funding mechanisms, DAOs, monetary
+      infrastructure — without concentrating power.
+
+sectors:
+  # — Physical Defense —
+  biodefense_health:
+    id: biodefense_health
+    label: "Biodefense & Health Systems"
+    quadrant: physical_defense
+    description: >
+      Technologies protecting human health through decentralized pathogen surveillance,
+      open-source medical devices, and resilient healthcare infrastructure.
+    keywords:
+      - pathogen surveillance
+      - wastewater epidemiology
+      - pandemic preparedness
+      - air quality
+      - far-uvc
+      - open-source vaccine
+      - biosensor
+      - point-of-care diagnostics
+      - mRNA
+      - CRISPR
+      - longevity
+      - anti-aging
+
+  open_source_hardware:
+    id: open_source_hardware
+    label: "Open Source Hardware & Silicon"
+    quadrant: physical_defense
+    description: >
+      Open-source hardware, silicon, and mobile operating systems reducing dependence
+      on centralized supply chains.
+    keywords:
+      - open hardware
+      - RISC-V
+      - open silicon
+      - GrapheneOS
+      - secure enclave
+      - hardware wallet
+      - trusted execution environment
+      - open firmware
+
+  resilient_manufacturing:
+    id: resilient_manufacturing
+    label: "Resilient Manufacturing"
+    quadrant: physical_defense
+    description: >
+      Decentralized, open-source manufacturing including robotics, 3D printing,
+      and distributed production.
+    keywords:
+      - 3D printing
+      - additive manufacturing
+      - distributed manufacturing
+      - open robotics
+      - local production
+      - supply chain resilience
+
+  # — Physical Coordination —
+  decentralized_energy:
+    id: decentralized_energy
+    label: "Decentralized Energy"
+    quadrant: physical_coordination
+    description: >
+      Peer-to-peer energy trading, decentralized grid management, and renewable
+      energy coordination.
+    keywords:
+      - solar
+      - peer-to-peer energy
+      - microgrid
+      - battery storage
+      - energy trading
+      - virtual power plant
+      - DER
+
+  property_rights:
+    id: property_rights
+    label: "Property Rights & Registries"
+    quadrant: physical_coordination
+    description: >
+      Blockchain-based land registries, fractional ownership, and property rights
+      infrastructure.
+    keywords:
+      - land registry
+      - property rights
+      - real world assets
+      - RWA
+      - fractional ownership
+      - title deed
+      - tokenized real estate
+
+  carbon_environmental:
+    id: carbon_environmental
+    label: "Carbon & Environmental Markets"
+    quadrant: physical_coordination
+    description: >
+      On-chain carbon credit infrastructure, environmental tokenization, and
+      sustainability coordination.
+    keywords:
+      - carbon credits
+      - carbon market
+      - environmental token
+      - sustainability
+      - biodiversity
+      - climate
+      - green bond
+
+  civic_tech:
+    id: civic_tech
+    label: "Civic Tech"
+    quadrant: physical_coordination
+    description: >
+      Community-driven civic tools, urban farming, and local coordination infrastructure.
+    keywords:
+      - civic
+      - community coordination
+      - local governance
+      - urban farming
+      - mutual aid
+      - participatory budgeting
+
+  # — Digital Defense —
+  zk_systems:
+    id: zk_systems
+    label: "Zero-Knowledge Systems"
+    quadrant: digital_defense
+    description: >
+      ZK rollups, ZK infrastructure, and privacy-preserving computation at scale.
+    keywords:
+      - zero knowledge
+      - ZK proof
+      - ZK-SNARK
+      - ZK-STARK
+      - ZK rollup
+      - zkEVM
+      - recursive proofs
+      - proof aggregation
+
+  privacy_computation:
+    id: privacy_computation
+    label: "Privacy-Preserving Computation"
+    quadrant: digital_defense
+    description: >
+      FHE, MPC, and secure computation enabling privacy without centralized trust.
+    keywords:
+      - fully homomorphic encryption
+      - FHE
+      - multi-party computation
+      - MPC
+      - secure enclave
+      - trusted execution
+      - differential privacy
+      - oblivious RAM
+
+  decentralized_identity:
+    id: decentralized_identity
+    label: "Decentralized Identity & Attestation"
+    quadrant: digital_defense
+    description: >
+      Self-sovereign identity, verifiable credentials, and sybil resistance.
+    keywords:
+      - self-sovereign identity
+      - SSI
+      - verifiable credentials
+      - DID
+      - sybil resistance
+      - proof of personhood
+      - attestation
+      - reputation
+
+  communication_messaging:
+    id: communication_messaging
+    label: "Communication & Messaging"
+    quadrant: digital_defense
+    description: >
+      End-to-end encrypted, censorship-resistant messaging and communication infrastructure.
+    keywords:
+      - end-to-end encryption
+      - censorship resistant
+      - decentralized messaging
+      - Signal protocol
+      - peer-to-peer communication
+      - anonymous communication
+      - Tor
+      - mesh network
+
+  formal_verification:
+    id: formal_verification
+    label: "Formal Verification & Security"
+    quadrant: digital_defense
+    description: >
+      Smart contract auditing, bug bounties, and formal verification tools.
+    keywords:
+      - formal verification
+      - smart contract audit
+      - bug bounty
+      - static analysis
+      - fuzzing
+      - symbolic execution
+      - security tooling
+
+  data_availability:
+    id: data_availability
+    label: "Data Availability & Storage"
+    quadrant: digital_coordination
+    description: >
+      Decentralized data availability, permanent storage, and blockchain data infrastructure.
+    keywords:
+      - data availability
+      - decentralized storage
+      - IPFS
+      - Arweave
+      - Filecoin
+      - content addressing
+      - permanent storage
+      - DA layer
+
+  # — Digital Coordination —
+  democratic_funding:
+    id: democratic_funding
+    label: "Democratic Funding Mechanisms"
+    quadrant: digital_coordination
+    description: >
+      Quadratic funding, retroactive public goods funding, and impact certificates.
+    keywords:
+      - quadratic funding
+      - retroactive public goods
+      - RPGF
+      - impact certificates
+      - deep funding
+      - public goods funding
+      - Gitcoin
+      - hypercerts
+
+  governance_tooling:
+    id: governance_tooling
+    label: "Governance Tooling"
+    quadrant: digital_coordination
+    description: >
+      DAO frameworks, on-chain voting, multisig infrastructure, and governance tooling.
+    keywords:
+      - DAO
+      - on-chain voting
+      - governance
+      - multisig
+      - delegation
+      - liquid democracy
+      - quadratic voting
+      - conviction voting
+
+  decentralized_monetary:
+    id: decentralized_monetary
+    label: "Decentralized Monetary Infrastructure"
+    quadrant: digital_coordination
+    description: >
+      Decentralized stablecoins, UBI protocols, and monetary primitives.
+    keywords:
+      - decentralized stablecoin
+      - algorithmic stablecoin
+      - UBI
+      - universal basic income
+      - monetary policy
+      - seigniorage
+      - community currency
+
+  epistemic_infrastructure:
+    id: epistemic_infrastructure
+    label: "Epistemic Infrastructure"
+    quadrant: digital_coordination
+    description: >
+      Tools and protocols that improve collective sense-making, combat
+      misinformation, and surface credible information without centralized
+      editorial control — prediction markets, fact-checking networks, and
+      bridging-based ranking systems.
+    keywords:
+      - epistemic
+      - prediction market
+      - fact checking
+      - misinformation
+      - community notes
+      - bridging-based ranking
+      - information integrity
+      - credibility scoring
+      - knowledge graph
+
+  oracle_networks:
+    id: oracle_networks
+    label: "Oracle Networks"
+    quadrant: digital_coordination
+    description: >
+      Decentralized oracle infrastructure that brings real-world data
+      on-chain in a trust-minimized way, enabling smart contracts to
+      interact with external information.
+    keywords:
+      - oracle
+      - price feed
+      - data feed
+      - Chainlink
+      - verifiable randomness
+      - off-chain data
+      - cross-chain oracle
+      - decentralized oracle
+
+  cross_chain_infrastructure:
+    id: cross_chain_infrastructure
+    label: "Cross-Chain Infrastructure"
+    quadrant: digital_coordination
+    description: >
+      Interoperability protocols, bridges, and messaging layers enabling
+      trustless asset transfers and communication across heterogeneous
+      blockchain networks.
+    keywords:
+      - cross-chain
+      - interoperability
+      - bridge
+      - IBC
+      - LayerZero
+      - Wormhole
+      - chain abstraction
+      - cross-chain messaging
+      - atomic swap
+
+  streaming_treasury:
+    id: streaming_treasury
+    label: "Streaming & Treasury"
+    quadrant: digital_coordination
+    description: >
+      Real-time payment streams, programmable payroll, and on-chain
+      treasury management tools enabling continuous, automated value
+      flows without centralized intermediaries.
+    keywords:
+      - streaming payments
+      - payment stream
+      - treasury management
+      - payroll
+      - Superfluid
+      - vesting
+      - on-chain treasury
+      - disbursement
+      - continuous funding
+
+  ecosystem_connector:
+    id: ecosystem_connector
+    label: "Ecosystem Connector"
+    quadrant: digital_coordination
+    description: >
+      Infrastructure and aggregation layers that connect protocols,
+      communities, and tooling across the broader decentralized
+      ecosystem — including developer portals, grant aggregators,
+      and multi-ecosystem coordination platforms.
+    keywords:
+      - ecosystem
+      - aggregator
+      - developer portal
+      - grant aggregator
+      - multi-chain
+      - coordination layer
+      - ecosystem fund
+      - ecosystem growth
+
+primitives:
+  zk_proofs:
+    id: zk_proofs
+    label: "ZK Proofs"
+    description: "Zero-knowledge proofs (SNARKs, STARKs) enabling verification without revealing underlying data."
+    related_sectors: [zk_systems, privacy_computation, decentralized_identity]
+
+  fhe:
+    id: fhe
+    label: "Fully Homomorphic Encryption"
+    description: "Computation on encrypted data without decryption; enables private cloud compute."
+    related_sectors: [privacy_computation]
+
+  mpc:
+    id: mpc
+    label: "Multi-Party Computation"
+    description: "Distributed computation across mutually untrusting parties without a trusted coordinator."
+    related_sectors: [privacy_computation, zk_systems]
+
+  quadratic_mechanisms:
+    id: quadratic_mechanisms
+    label: "Quadratic Mechanisms"
+    description: "Quadratic funding and voting systems that reduce whale dominance and surface genuine community preferences."
+    related_sectors: [democratic_funding, governance_tooling]
+
+  prediction_markets:
+    id: prediction_markets
+    label: "Prediction Markets"
+    description: "Information markets that aggregate distributed knowledge into probabilistic forecasts."
+    related_sectors: [governance_tooling, democratic_funding]
+
+  content_addressing:
+    id: content_addressing
+    label: "Content Addressing"
+    description: "Addressing data by its cryptographic hash rather than location; enables censorship-resistant storage."
+    related_sectors: [data_availability, communication_messaging]
+
+  formal_verification_primitive:
+    id: formal_verification_primitive
+    label: "Formal Verification"
+    description: "Mathematical proof of software correctness; eliminates entire bug classes rather than patching symptoms."
+    related_sectors: [formal_verification]
+
+  far_uvc:
+    id: far_uvc
+    label: "Far-UVC Light"
+    description: "222nm ultraviolet light that kills airborne pathogens universally without harming humans."
+    related_sectors: [biodefense_health]
+
+  mrna_platform:
+    id: mrna_platform
+    label: "mRNA Platform"
+    description: "mRNA-based vaccine and therapeutic platforms enabling rapid response to novel pathogens."
+    related_sectors: [biodefense_health]
+
+  crispr:
+    id: crispr
+    label: "CRISPR / Gene Editing"
+    description: "Programmable gene editing enabling targeted modifications to biological systems."
+    related_sectors: [biodefense_health]
+
+  air_filtration:
+    id: air_filtration
+    label: "Air Filtration & Ventilation"
+    description: "HEPA filtration, Corsi-Rosenthal boxes, and ventilation standards that passively reduce airborne disease transmission."
+    related_sectors: [biodefense_health]
+
+  wastewater_surveillance:
+    id: wastewater_surveillance
+    label: "Wastewater Surveillance"
+    description: "Environmental monitoring of wastewater for early pathogen detection at community scale."
+    related_sectors: [biodefense_health]
+
+  bci:
+    id: bci
+    label: "Brain-Computer Interface"
+    description: "Direct interfaces between biological neural systems and digital computation; enables high-bandwidth human-AI collaboration."
+    related_sectors: [biodefense_health, open_source_hardware]
+
+  community_notes_mechanism:
+    id: community_notes_mechanism
+    label: "Community Notes Mechanism"
+    description: "Cross-partisan consensus algorithms (bridging-based ranking) that surface agreement across disagreeing groups."
+    related_sectors: [governance_tooling, democratic_funding]
+
+  sybil_resistance:
+    id: sybil_resistance
+    label: "Sybil Resistance"
+    description: "Cryptographic or social mechanisms that limit one person to one identity, preventing plutocratic capture."
+    related_sectors: [decentralized_identity, governance_tooling]
+
+  verifiable_credentials:
+    id: verifiable_credentials
+    label: "Verifiable Credentials"
+    description: "W3C-standard signed attestations that can be verified without contacting the issuer."
+    related_sectors: [decentralized_identity]
+
+  attestation_infrastructure:
+    id: attestation_infrastructure
+    label: "Attestation Infrastructure"
+    description: "On-chain credential issuance and verification (e.g., EAS — Ethereum Attestation Service). Enables privacy-preserving compliance and trust without centralized authorities."
+    related_sectors: [decentralized_identity, governance_tooling]
+    market_stage: growth
+
+  consensus_mechanisms:
+    id: consensus_mechanisms
+    label: "Consensus Mechanisms"
+    description: "Distributed agreement protocols enabling trustless coordination without a central coordinator (PoS, PoW, BFT variants)."
+    related_sectors: [data_availability, decentralized_monetary]
+    market_stage: mature
+
+  impact_certificates:
+    id: impact_certificates
+    label: "Impact Certificates"
+    description: "Tokenized claims on the impact of past work, enabling retroactive funding and impact markets."
+    related_sectors: [democratic_funding]
+    market_stage: early
+
+  key_management:
+    id: key_management
+    label: "Key Management"
+    description: "MPC wallets, smart contract wallets (ERC-4337), and social recovery mechanisms enabling secure self-custody without single points of failure."
+    related_sectors: [zk_systems, privacy_computation]
+    market_stage: growth
+
+  multisig:
+    id: multisig
+    label: "Multisig Infrastructure"
+    description: "Multi-signature authentication distributing control of assets and governance across multiple independent keyholders."
+    related_sectors: [governance_tooling, formal_verification]
+    market_stage: mature
+
+  rollups:
+    id: rollups
+    label: "Rollups (ZK & Optimistic)"
+    description: "Layer 2 scaling solutions that batch transactions and post proofs or fraud proofs to a base layer, inheriting its security without trusting the rollup operator."
+    related_sectors: [zk_systems, data_availability]
+    market_stage: growth
+
+  decentralized_storage:
+    id: decentralized_storage
+    label: "Decentralized Storage"
+    description: "Distributed file and data storage without centralized servers (Filecoin, Arweave). Enables censorship-resistant persistence of data."
+    related_sectors: [data_availability]
+    market_stage: growth

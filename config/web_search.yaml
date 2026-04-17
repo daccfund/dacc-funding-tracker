@@ -1,0 +1,213 @@
+# Web Search Adapter Configuration
+#
+# Drives the WebSearchAdapter in src/adapters/web_search.py.
+# All query logic, backend selection, and extraction settings live here.
+# No code changes needed to adjust search strategy or add new query templates.
+#
+# REQUIRED ENV VARS (set whichever backend you use):
+#   EXA_API_KEY       — https://exa.ai (recommended; neural search)
+#   TAVILY_API_KEY    — https://tavily.com (alternative; AI-summarized results)
+#   BRAVE_API_KEY     — https://brave.com/search/api (fallback; standard search)
+
+# ── Backend selection ─────────────────────────────────────────────────────────
+backend:
+  primary: exa           # exa | tavily | brave
+  fallback: tavily       # used if primary fails or key is missing
+  exa:
+    model: neural        # neural (semantic) | keyword | auto
+    num_results: 10
+    include_text: false  # set true to get full page text (slower, more tokens)
+    text_length: 512     # chars of text to fetch per result if include_text: true
+  tavily:
+    search_depth: advanced   # basic | advanced
+    max_results: 10
+    include_answer: false
+    include_raw_content: false
+  brave:
+    count: 10
+
+# ── Rate limiting ─────────────────────────────────────────────────────────────
+rate_limit:
+  delay_between_queries_sec: 1.5   # sleep between search API calls
+  max_queries_per_run: 60          # hard cap per pipeline run (cost guard)
+
+# ── Caching ───────────────────────────────────────────────────────────────────
+cache:
+  enabled: true
+  path: data/raw_cache/web_search_cache.json
+  ttl_days: 7          # re-fetch results older than this
+
+# ── LLM extraction ───────────────────────────────────────────────────────────
+extraction:
+  model: claude-haiku-4-5-20251001  # cheap + fast; extraction only
+  max_tokens: 512
+  # Minimum confidence to emit a RawCandidate (0.0–1.0)
+  min_confidence: 0.4
+  # If true, fetch the full page HTML for high-scoring results before extraction
+  fetch_page_for_high_scores: false
+  score_threshold_for_page_fetch: 0.8
+
+# ── Sweep 1: Sector keyword sweeps ───────────────────────────────────────────
+# For each sector in taxonomy.yaml, these templates are filled with sector data
+# and used to generate search queries.
+#
+# Available template variables:
+#   {sector_label}    — e.g. "Biodefense & Health Systems"
+#   {sector_keywords} — first 3 keywords joined by " OR " — e.g. "far-uvc OR biosensor OR mRNA"
+#   {quadrant_label}  — e.g. "Physical Defense"
+#   {primitives}      — primitive labels for this sector, joined by " OR "
+#   {year}            — current year
+
+sweep_1_templates:
+  # Find project/startup pages directly
+  - "{sector_keywords} startup project 2024 2025 2026 decentralized open source"
+  # Find funding announcements
+  - "{sector_keywords} funding seed grant crypto web3 2024 2025 2026"
+  # Ecosystem grant programs for this sector
+  - "{sector_label} Ethereum grants Gitcoin Optimism RPGF recipient"
+  # Via known d/acc investors/funders
+  - "Balvi fund {sector_keywords} grantee"
+  - "Ethereum Foundation grant {sector_keywords}"
+  - "Shift Grant {sector_keywords}"
+
+# Per-sector query overrides — replaces sweep_1_templates for specific sectors.
+# Use when the generic templates produce too much noise for a particular sector.
+sector_overrides:
+  biodefense_health:
+    queries:
+      - "open source biodefense startup 2024 2025 funding"
+      - "far-UVC 222nm commercial product OR startup"
+      - "decentralized pathogen surveillance wastewater monitoring"
+      - "open source mRNA vaccine platform grant funding"
+      - "air quality filtration HEPA crypto funding"
+      - "longevity anti-aging open source biotech funding seed"
+    exa_find_similar_seeds:
+      - "https://balvi.io"
+      - "https://www.openwater.cc"  # open-source BCI/imaging
+
+  zk_systems:
+    queries:
+      - "ZK proof zero knowledge startup funding 2024 2025 seed series"
+      - "zkEVM ZK rollup new project launch 2024 2025"
+      - "ZK-SNARK STARK prover infrastructure startup"
+      - "zero knowledge privacy protocol crypto grant"
+    exa_find_similar_seeds:
+      - "https://aztec.network"
+      - "https://nil.foundation"
+
+  privacy_computation:
+    queries:
+      - "fully homomorphic encryption FHE startup 2024 2025 funding"
+      - "multi-party computation MPC startup grant crypto"
+      - "differential privacy secure computation open source"
+      - "Zama FHE OR Sunscreen FHE OR fhEVM startup"
+
+  decentralized_identity:
+    queries:
+      - "self-sovereign identity SSI startup 2024 funding"
+      - "sybil resistance proof of personhood crypto 2024 2025"
+      - "verifiable credentials DID web3 startup grant"
+      - "decentralized identity attestation Ethereum grant"
+
+  democratic_funding:
+    queries:
+      - "quadratic funding public goods mechanism 2024 2025"
+      - "retroactive public goods funding crypto new project"
+      - "impact certificates hypercerts public goods funding"
+      - "deep funding mechanism Gitcoin Allo protocol"
+
+  governance_tooling:
+    queries:
+      - "DAO governance tooling startup 2024 2025 funding"
+      - "quadratic voting on-chain decision making project"
+      - "prediction market decentralized information finance 2024"
+      - "community notes mechanism cross-partisan consensus tech"
+
+  open_source_hardware:
+    queries:
+      - "open source hardware RISC-V startup funding 2024 2025"
+      - "open source silicon chip design grant OR funding"
+      - "GrapheneOS OR open firmware secure mobile hardware"
+      - "open hardware security enclave trusted execution"
+
+  communication_messaging:
+    queries:
+      - "decentralized messaging censorship resistant startup 2024"
+      - "end-to-end encrypted communication protocol grant funding"
+      - "peer-to-peer mesh network messaging startup"
+
+  formal_verification:
+    queries:
+      - "formal verification smart contract startup 2024 funding"
+      - "Certora OR Runtime Verification OR Veridise funding 2024"
+      - "bug bounty smart contract security crypto startup"
+
+  decentralized_energy:
+    queries:
+      - "peer-to-peer energy trading decentralized grid startup 2024"
+      - "decentralized solar microgrid crypto blockchain funding"
+      - "virtual power plant token DER coordination"
+
+  carbon_environmental:
+    queries:
+      - "on-chain carbon credits verified decentralized 2024 startup"
+      - "tokenized carbon market ReFi funding 2024 2025"
+      - "biodiversity natural capital blockchain startup grant"
+
+# ── Sweep 2: Find-similar sweeps (Exa only) ───────────────────────────────────
+# Use Exa's find_similar endpoint to find pages similar to known d/acc projects.
+# Seeds are taken from investments.json (projects with dacc_flag: strong | partial)
+# plus the static seeds below.
+sweep_2:
+  enabled: false
+  num_results: 8
+  static_seeds:
+    - "https://grapheneos.org"
+    - "https://www.zksync.io"
+    - "https://octant.build/en"
+    - "https://ens.domains"
+
+# ── Sweep 3: Investor portfolio sweeps ───────────────────────────────────────
+# Search for portfolio companies of known d/acc-aligned investors/funds.
+sweep_3:
+  enabled: true
+  investor_queries:
+    - "Paradigm crypto portfolio 2024 site:paradigm.xyz OR site:crunchbase.com"
+    - "a16z crypto portfolio biotech privacy 2024"
+    - "Variant Fund portfolio 2024 privacy identity"
+    - "Electric Capital ecosystem developer report 2024 top projects"
+    - "Balvi grantees 2024 2025"
+    - "Ethereum Foundation ESP grantees 2024 2025"
+    - "Optimism RPGF round 5 6 recipients"
+
+# ── LLM extraction prompt ─────────────────────────────────────────────────────
+# Used to extract structured metadata from a search result title + snippet.
+extraction_prompt: |
+  You are extracting structured investment/project data from a search result.
+
+  Search result:
+  Title: {title}
+  URL: {url}
+  Snippet: {snippet}
+
+  Extract the following fields. Return valid JSON only — no markdown, no explanation.
+  If a field cannot be determined from the snippet, use null.
+  For is_investment_record: return true only if this appears to be an actual
+  project/startup/grant recipient page or funding announcement — not a general article,
+  listicle, or VC firm homepage.
+
+  {{
+    "name": "project or company name (string or null)",
+    "description": "1-2 sentence description of what it does (string or null)",
+    "website": "primary project URL (string or null)",
+    "github": "GitHub org or repo URL (string or null)",
+    "round_type": "one of: grant_open, grant_closed, grant_retro, bounty, accelerator, pre_seed, seed, series_a, series_b_plus, token_raise, strategic, or null",
+    "amount_usd": "funding amount as number (float or null)",
+    "date": "funding or launch date as YYYY-MM-DD (string or null)",
+    "investors": ["investor names as list of strings"],
+    "founders": ["founder names as list of strings"],
+    "ecosystem": ["blockchain ecosystems: ethereum, solana, cosmos, polygon, etc."],
+    "open_source": "true/false/null",
+    "is_investment_record": "true/false",
+    "confidence": "0.0 to 1.0 — how confident are you this is a real d/acc-relevant project"
+  }}
