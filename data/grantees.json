@@ -42,9 +42,9 @@
       "web_search_keywords"
     ],
     "review_status": "auto_classified",
-    "analyst_notes": "",
+    "analyst_notes": "Not well-aligned to d/acc. Exclude from website.",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:32:47.129954Z"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "valthos-dd3df723",
@@ -231,10 +231,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:33:28.226030Z"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "r3-rna-readiness-response-5d91b39b",
@@ -876,10 +876,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
-    "analyst_notes": "",
+    "review_status": "rejected",
+    "analyst_notes": "Broken link",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:36:41.462259Z"
+    "last_updated": "2026-04-29T17:24:05.151140Z"
   },
   {
     "id": "retropgf-round-3-8076b187",
@@ -925,10 +925,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
-    "analyst_notes": "",
+    "review_status": "rejected",
+    "analyst_notes": "Grant misclassified as grantee",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:36:57.446047Z"
+    "last_updated": "2026-04-29T17:39:27.925471Z"
   },
   {
     "id": "3d-printing-filament-from-the-recycled-plastic-d27210a0",
@@ -1553,7 +1553,7 @@
       "total": 8
     },
     "dacc_score": 8,
-    "dacc_flag": "partial",
+    "dacc_flag": "unclassified",
     "classification_notes": "An attestation registry that federates trust across protocols is a meaningful piece of d/acc identity infrastructure, enabling privacy-preserving verification and reducing reliance on centralized identity providers. It scores solidly but not maximally across all four dimensions — the defensive and differential scores are somewhat tempered by the dual-use risk that compliance-oriented attestation systems can serve exclusionary or surveillance purposes. The decentralization and democratic scores depend heavily on how governance of federation membership and schema standards evolves.",
     "ambiguity_flags": [
       "Compliance use cases could serve surveillance or exclusionary gatekeeping, which would reduce defensive and democratic scores",
@@ -1563,10 +1563,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
-    "analyst_notes": "",
+    "review_status": "rejected",
+    "analyst_notes": "Misclassification. Not a grantee.",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:39:48.789692Z"
+    "last_updated": "2026-04-29T16:52:18.614130Z"
   },
   {
     "id": "titl-70bd06fc",
@@ -1920,10 +1920,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
-    "analyst_notes": "",
+    "review_status": "rejected",
+    "analyst_notes": "Grant misclassified as grantee",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:41:21.072424Z"
+    "last_updated": "2026-04-29T17:38:44.709437Z"
   },
   {
     "id": "cyber-ecosystem-grants-fb826341",
@@ -2548,10 +2548,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
-    "analyst_notes": "",
+    "review_status": "rejected",
+    "analyst_notes": "Broken link",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:44:24.408694Z"
+    "last_updated": "2026-04-29T17:25:30.894401Z"
   },
   {
     "id": "race-resilient-anonymous-communication-for-everyone-1470e537",
@@ -3117,10 +3117,10 @@
     "sources": [
       "web_search_keywords"
     ],
-    "review_status": "auto_classified",
-    "analyst_notes": "",
+    "review_status": "rejected",
+    "analyst_notes": "Grant program misclassified as a grantee",
     "first_seen": "2026-04-15",
-    "last_updated": "2026-04-15T16:46:52.491091Z"
+    "last_updated": "2026-04-29T17:31:28.481559Z"
   },
   {
     "id": "ethstorage-4c9201f0",
@@ -3215,7 +3215,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3260,7 +3260,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3307,7 +3307,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Micro Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3352,7 +3352,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3399,7 +3399,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3447,7 +3447,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3495,7 +3495,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Micro Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3543,7 +3543,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3589,7 +3589,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Micro Grant",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3639,7 +3639,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 002 - $40,000",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3688,7 +3688,7 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 002 - $39,000",
     "first_seen": "2026-04-17",
     "last_updated": "2026-04-17"
@@ -3736,10 +3736,10 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 002 - $39,000",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "resonant-health-c6d7e8f9",
@@ -3786,10 +3786,10 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 002 - $20,000",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "biosecurity-project-liberia-d7e8f9a0",
@@ -3837,10 +3837,10 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 002 - $14,500",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "rover-diagnostics-a1b2c301",
@@ -3854,7 +3854,9 @@
     "open_source": null,
     "stage": "unknown",
     "ecosystem": [],
-    "geographic_focus": ["New York, USA"],
+    "geographic_focus": [
+      "New York, USA"
+    ],
     "founders": [
       "Brian Caplin"
     ],
@@ -3882,10 +3884,10 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "NY Biodefense Commercialization Fund Round 3 — $1.8M award",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "icahn-school-of-medicine-mount-sinai-a1b2c302",
@@ -3899,7 +3901,9 @@
     "open_source": null,
     "stage": "unknown",
     "ecosystem": [],
-    "geographic_focus": ["New York, USA"],
+    "geographic_focus": [
+      "New York, USA"
+    ],
     "founders": [],
     "key_team": [
       "Gang Fang"
@@ -3927,10 +3931,10 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "NY Biodefense Commercialization Fund Round 3 — $498,365 award. PI: Gang Fang, PhD.",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "columbia-university-biodefense-a1b2c303",
@@ -3944,7 +3948,9 @@
     "open_source": null,
     "stage": "unknown",
     "ecosystem": [],
-    "geographic_focus": ["New York, USA"],
+    "geographic_focus": [
+      "New York, USA"
+    ],
     "founders": [],
     "key_team": [
       "Ian Lipkin"
@@ -3972,10 +3978,10 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "NY Biodefense Commercialization Fund Round 3 — $500,000 award. PI: Ian Lipkin, MD.",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   },
   {
     "id": "niagara-university-biodefense-a1b2c304",
@@ -3989,7 +3995,9 @@
     "open_source": null,
     "stage": "unknown",
     "ecosystem": [],
-    "geographic_focus": ["New York, USA"],
+    "geographic_focus": [
+      "New York, USA"
+    ],
     "founders": [],
     "key_team": [
       "Mary McCourt"
@@ -4017,9 +4025,9 @@
     "sources": [
       "manual"
     ],
-    "review_status": "pending_review",
+    "review_status": "analyst_reviewed",
     "analyst_notes": "NY Biodefense Commercialization Fund Round 3 — $261,488 award. PI: Mary McCourt, PhD.",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-04-29T13:49:50.097870Z"
   }
 ]

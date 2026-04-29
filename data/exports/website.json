@@ -32,7 +32,7 @@
           "round_type": "grant_closed",
           "amount_usd": 39000,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2026-01-08",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -72,7 +72,7 @@
           "round_type": "grant_closed",
           "amount_usd": 20000,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2026-01-08",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -111,7 +111,7 @@
           "round_type": "grant_closed",
           "amount_usd": 14500,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2026-01-08",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -187,7 +187,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -226,7 +226,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -267,7 +267,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-02-24",
           "lead_investors": [
             "Illinois Innovation Voucher Program"
           ]
@@ -443,7 +443,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -482,7 +482,7 @@
           "round_type": "grant_closed",
           "amount_usd": 40000,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2026-01-08",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -724,9 +724,9 @@
       "rounds": [
         {
           "round_type": "grant_closed",
-          "amount_usd": null,
+          "amount_usd": 213600,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2024-05-07",
           "lead_investors": [
             "Optimism"
           ]
@@ -767,7 +767,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -806,7 +806,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -847,7 +847,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -1045,43 +1045,6 @@
       ]
     },
     {
-      "id": "attestation-registry-trust-federation-40bf6d56",
-      "name": "Attestation Registry & Trust Federation",
-      "description": "A decentralized attestation registry on Ethereum designed to improve privacy and compliance systems by enhancing interoperability and reducing fragmentation among existing protocols.",
-      "website": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
-      "quadrant": "digital_defense",
-      "sectors": [],
-      "primitives": [],
-      "dacc_flag": "partial",
-      "dacc_score": 8,
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 2,
-        "defensive_justification": "Attestation registries enable verification of claims without exposing underlying personal data, shifting the balance toward defenders (users protecting their identity and privacy), though the compliance use case can also serve surveillance-adjacent purposes.",
-        "decentralized_justification": "Built on Ethereum as an open registry with federation across protocols, reducing single points of failure, but the trust federation model likely involves governance by a founding consortium or foundation that controls schema standards and federation rules.",
-        "democratic_justification": "Interoperability reduces lock-in and lowers barriers for new attestation issuers and verifiers to participate, broadening access, but governance of the registry standards and federation membership may not yet have robust community participation mechanisms.",
-        "differential_justification": "As the registry matures, defenders benefit from a growing network of interoperable trust signals that compound in value, while attackers face increasing difficulty forging or spoofing attestations across a federated ecosystem; however, the same infrastructure could be co-opted for exclusionary compliance regimes.",
-        "total": 8
-      },
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [
-        "ethereum"
-      ],
-      "founded_year": null,
-      "rounds": [
-        {
-          "round_type": "grant_open",
-          "amount_usd": null,
-          "amount_disclosed": false,
-          "date": null,
-          "lead_investors": []
-        }
-      ]
-    },
-    {
       "id": "veridise-6284e643",
       "name": "Veridise",
       "description": "A startup that uses formal methods to improve blockchain security and conduct smart contract audits.",
@@ -1237,7 +1200,7 @@
           "round_type": "grant_closed",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2025-06-12",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -1278,7 +1241,7 @@
           "round_type": "seed",
           "amount_usd": 1190000,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2025-01-28",
           "lead_investors": []
         }
       ]
@@ -1392,7 +1355,7 @@
           "round_type": "strategic",
           "amount_usd": 75000000,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2025-10-17",
           "lead_investors": [
             "Framework Ventures"
           ]
@@ -1645,7 +1608,7 @@
           "round_type": "grant_closed",
           "amount_usd": 39000,
           "amount_disclosed": true,
-          "date": null,
+          "date": "2026-01-08",
           "lead_investors": [
             "Shift Grants"
           ]
@@ -1836,7 +1799,7 @@
           "round_type": "unknown",
           "amount_usd": null,
           "amount_disclosed": false,
-          "date": null,
+          "date": "2024-06-01",
           "lead_investors": []
         }
       ]
@@ -2038,5 +2001,5 @@
       ]
     }
   ],
-  "count": 51
+  "count": 50
 }
