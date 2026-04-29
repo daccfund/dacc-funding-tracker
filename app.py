@@ -345,10 +345,30 @@ with tab_table:
         "website":               st.column_config.LinkColumn("Website",         disabled=True, display_text="link"),
         "github":                st.column_config.LinkColumn("GitHub",          disabled=True, display_text="link"),
         "first_seen":            st.column_config.TextColumn("First Seen",      disabled=True, width="small"),
+        "latest_inv_source":     st.column_config.LinkColumn("Source",          disabled=True, display_text="link"),
     }
 
-    _visible_cols = [c for c in _edit_cols if c in display_df.columns]
-    _orig = display_df[_visible_cols].copy()
+    _fc1, _fc2 = st.columns(2)
+    with _fc1:
+        _sel_flags = st.multiselect(
+            "d/acc Flag", options=DACC_FLAG_OPTIONS,
+            default=list(display_df["dacc_flag"].dropna().unique()),
+            key="review_flag_filter",
+        )
+    with _fc2:
+        _sel_statuses = st.multiselect(
+            "Review Status", options=REVIEW_STATUS_OPTIONS,
+            default=list(display_df["review_status"].dropna().unique()),
+            key="review_status_filter",
+        )
+
+    _filtered_df = display_df[
+        display_df["dacc_flag"].isin(_sel_flags) &
+        display_df["review_status"].isin(_sel_statuses)
+    ]
+
+    _visible_cols = [c for c in _edit_cols if c in _filtered_df.columns]
+    _orig = _filtered_df[_visible_cols].copy()
 
     _edited = st.data_editor(
         _orig,

@@ -1,6 +1,1061 @@
 {
   "investments": [
     {
+      "id": "retropgf-round-3-8076b187",
+      "name": "RetroPGF Round 3",
+      "type": "other",
+      "description": "Optimism's retroactive public goods funding program that allocated 30M OP tokens to 501 builders, writers, creators, educators, and contributors across the Optimism ecosystem for impact provided in four categories: OP Stack, Collective Governance, Developer Ecosystem, and End User Experience.",
+      "website": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "democratic_funding",
+        "governance_tooling"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Retroactive public goods funding strengthens the ecosystem's defensive infrastructure (open-source tooling, education, governance) but is itself a coordination/funding mechanism rather than a direct defense technology.",
+        "decentralized_justification": "While built on Optimism and involving community badgeholders as voters, the Optimism Foundation controls round design, eligibility criteria, token allocation, and category definitions \u2014 meaningful centralized dependencies remain.",
+        "democratic_justification": "RetroPGF uses badgeholder-based voting to distribute funds based on demonstrated impact rather than capital, expanding participation beyond traditional grant-making, but badgeholder selection is curated by the Foundation and the set is relatively small (~150), limiting broad democratic participation.",
+        "differential_justification": "Retroactive funding for public goods creates compounding defensive value \u2014 rewarding builders of open-source infrastructure and governance tooling disproportionately benefits the ecosystem's resilience over time \u2014 though sybil gaming and metric manipulation remain ongoing challenges.",
+        "total": 7
+      },
+      "dacc_score": 7,
+      "dacc_flag": "partial",
+      "classification_notes": "RetroPGF Round 3 is an important experiment in retroactive public goods funding at scale, directly inspired by the mechanisms Vitalik has advocated. The underlying primitive (retroactive funding based on demonstrated impact) is strongly d/acc-aligned, but this specific implementation is constrained by the Optimism Foundation's centralized control over round parameters, badgeholder selection, and category design. Compared to Gitcoin Grants' quadratic funding, RetroPGF scores similarly on most dimensions but slightly lower on decentralization due to the more tightly curated voter set and Foundation authority.",
+      "ambiguity_flags": [
+        "Decentralization score is borderline 1/2 \u2014 the badgeholder model is more distributed than a traditional grants committee but less decentralized than open quadratic funding; Optimism's stated roadmap toward broader Citizen's House governance could improve this over time.",
+        "The defensive score depends on what the funded projects actually build \u2014 the mechanism itself is neutral, but the stated categories (OP Stack, governance, developer ecosystem) skew toward defensive public goods."
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "rejected",
+      "analyst_notes": "Grant misclassified as grantee",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T17:39:27.925471Z",
+      "total_raised_usd": null,
+      "latest_round_type": "grant_retro",
+      "latest_round_date": null,
+      "latest_round_source": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
+      "lead_funder": null,
+      "rounds": [
+        {
+          "round_type": "grant_retro",
+          "date": null,
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "lead_investors": [],
+          "co_investors": [],
+          "lead_funder_id": null,
+          "co_funder_ids": [],
+          "grant_round_id": null,
+          "source_url": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "localism-fund-434ce216",
+      "name": "Localism Fund",
+      "type": "other",
+      "description": "A funding initiative to empower local hubs, networks, and place-based groups around the world using Ethereum and Web3 technologies.",
+      "website": "https://localism.fund",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "celo"
+      ],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "governance_tooling",
+        "democratic_funding"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Funding local communities builds social resilience which has some defensive value against centralized capture and fragility, but it is fundamentally a coordination/funding mechanism rather than a defense technology.",
+        "decentralized_justification": "The explicit goal is empowering local, place-based groups rather than a central authority, and using Ethereum/Web3 infrastructure, but the fund itself likely has centralized curation of which hubs receive funding and how criteria are set.",
+        "democratic_justification": "Empowering local hubs and place-based groups broadens participation in decision-making and resource allocation beyond traditional centralized grant-making, though the specific governance mechanisms for fund allocation are unclear and may not resist plutocratic capture.",
+        "differential_justification": "Strengthening local communities provides incremental resilience benefits, but there is no structural mechanism by which improvements compound defensively faster than potential misuse or rent-seeking grows.",
+        "total": 6
+      },
+      "dacc_score": 6,
+      "dacc_flag": "adjacent",
+      "classification_notes": "The Localism Fund represents a values-aligned initiative that channels Web3 resources toward decentralized, community-level empowerment. However, it is a funding vehicle rather than a technology or protocol, so its d/acc alignment depends heavily on what it funds rather than its own structural properties. The fund's centralized curation and lack of a clearly specified democratic mechanism (e.g., quadratic funding) limit its scores on decentralization and differential dimensions.",
+      "ambiguity_flags": [
+        "Unclear governance: how are local hubs selected and how are funds allocated \u2014 this could shift democratic and decentralized scores significantly",
+        "Meta-funding problem: the d/acc alignment of a fund depends on what it funds, not just its own structure",
+        "No specific primitives (e.g., quadratic funding, community governance tokens) are described, making it hard to assess mechanism-level alignment"
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "rejected",
+      "analyst_notes": "Grant misclassified as grantee",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T17:38:44.709437Z",
+      "total_raised_usd": 155000,
+      "latest_round_type": "grant_open",
+      "latest_round_date": null,
+      "latest_round_source": "https://blog.refidao.com/localism-fund-launch/",
+      "lead_funder": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "date": null,
+          "amount_usd": 155000,
+          "amount_disclosed": true,
+          "lead_investors": [],
+          "co_investors": [],
+          "lead_funder_id": null,
+          "co_funder_ids": [],
+          "grant_round_id": null,
+          "source_url": "https://blog.refidao.com/localism-fund-launch/",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "filecoin-propgf-batch-2-general-track-28315106",
+      "name": "Filecoin ProPGF Batch 2 (General Track)",
+      "type": "other",
+      "description": "A grant program allocating $3.22M toward Filecoin core infrastructure, developer tooling, and ecosystem builders. Selected 16 of 102 applicants.",
+      "website": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "filecoin"
+      ],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 1,
+        "defensive_justification": "Filecoin's decentralized storage is fundamentally defensive infrastructure\u2014it protects data against censorship, single-point-of-failure loss, and centralized platform risk\u2014though the grant program itself is a funding mechanism rather than a direct defense technology.",
+        "decentralized_justification": "Filecoin's underlying protocol is decentralized with permissionless storage providers, but this grant program is administered by a centralized foundation that selects projects (16 of 102), controls fund allocation, and defines eligibility criteria.",
+        "democratic_justification": "The ProPGF (Protocol Public Goods Funding) framing and open application process broaden participation beyond insiders, but selection by a committee rather than quadratic or community-driven mechanisms limits the democratic depth.",
+        "differential_justification": "Improvements to decentralized storage infrastructure benefit defenders (data availability, censorship resistance) but also benefit all users roughly equally; there is no strong structural compounding advantage for defense over offense from a general ecosystem grant program.",
+        "total": 7
+      },
+      "dacc_score": 7,
+      "dacc_flag": "adjacent",
+      "classification_notes": "This is an ecosystem grant program funding core infrastructure for a decentralized storage network. The underlying Filecoin protocol has genuine d/acc relevance as censorship-resistant data infrastructure, but this specific initiative is a centrally administered funding round, which tempers the decentralization and democratic scores. The defensive value is real but indirect\u2014it funds the builders of defensive infrastructure rather than being a defense technology itself.",
+      "ambiguity_flags": [
+        "Scoring a grant program vs. the underlying protocol: the Filecoin protocol itself would score higher on decentralized and defensive, but the ProPGF mechanism is centrally curated.",
+        "The 'retroactive public goods funding' framing suggests alignment with democratic funding primitives, but details on selection methodology (committee vs. community vote) are unclear from the description."
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "rejected",
+      "analyst_notes": "Grant program misclassified as a grantee",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T17:31:28.481559Z",
+      "total_raised_usd": 3220000,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": null,
+      "latest_round_source": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
+      "lead_funder": null,
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": null,
+          "amount_usd": 3220000,
+          "amount_disclosed": true,
+          "lead_investors": [],
+          "co_investors": [],
+          "lead_funder_id": null,
+          "co_funder_ids": [],
+          "grant_round_id": null,
+          "source_url": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ethereum-attestation-service-eas-37466cf3",
+      "name": "Ethereum Attestation Service (EAS)",
+      "type": "other",
+      "description": "An open-source, permissionless service for creating onchain/offchain attestations, aiding in trust verification with smart contracts, development tools, and community use cases like Gitcoin Passport.",
+      "website": "https://attest.sh",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "geographic_focus": [],
+      "founders": [
+        "brycealan"
+      ],
+      "key_team": [],
+      "quadrant": "digital_defense",
+      "sectors": [
+        "democratic_funding"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 3,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Attestations are primarily defensive infrastructure \u2014 enabling trust verification, reputation, and proof of claims without exposing underlying data \u2014 but the attestation primitive itself is neutral and could be used to create exclusionary or harmful credentialing systems.",
+        "decentralized_justification": "EAS is open-source, permissionless, deployed as immutable smart contracts on Ethereum with no admin keys or upgrade authority; anyone can create schemas and make attestations without gating by a central party.",
+        "democratic_justification": "Permissionless schema creation and attestation issuance enable broad participation and community-driven trust networks; however, the value of attestations depends on who issues them, which can reproduce existing power asymmetries rather than actively resist plutocratic capture.",
+        "differential_justification": "As the attestation ecosystem grows, defenders benefit from richer trust graphs and Sybil resistance (e.g., Gitcoin Passport), while attackers face compounding difficulty in fabricating credible cross-referenced attestation histories \u2014 though sufficiently resourced adversaries can still game the system.",
+        "total": 9
+      },
+      "dacc_score": 9,
+      "dacc_flag": "partial",
+      "classification_notes": "EAS is a foundational identity and trust primitive that scores well across all four d/acc dimensions, anchored by its strong decentralization properties (immutable contracts, no admin keys, fully open-source). Its defensive and differential value comes primarily through downstream applications like Sybil resistance and verifiable credentials, rather than being inherently defensive in isolation. The neutral attestation primitive could be used for exclusionary purposes, which prevents maximum scores on defensive and differential dimensions.",
+      "ambiguity_flags": [
+        "The defensive score depends heavily on how attestations are used downstream \u2014 pure infrastructure scores lower than specific defensive applications built on it.",
+        "Proof-of-personhood and Sybil resistance use cases (Gitcoin Passport) push this toward strong d/acc, but the general-purpose attestation primitive is more neutral."
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "rejected",
+      "analyst_notes": "Broken link",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T17:25:30.894401Z",
+      "total_raised_usd": 13196.66,
+      "latest_round_type": "grant_open",
+      "latest_round_date": null,
+      "latest_round_source": "https://checker.gitcoin.co/public/project/show/ethereum-attestation-service-eas",
+      "lead_funder": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "date": null,
+          "amount_usd": 13196.66,
+          "amount_disclosed": true,
+          "lead_investors": [],
+          "co_investors": [],
+          "lead_funder_id": null,
+          "co_funder_ids": [],
+          "grant_round_id": null,
+          "source_url": "https://checker.gitcoin.co/public/project/show/ethereum-attestation-service-eas",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ethereum-attestation-service-29b2a41e",
+      "name": "Ethereum Attestation Service",
+      "type": "other",
+      "description": "Core OP Stack infrastructure for making attestations onchain or offchain. EAS has been natively integrated into the OP Stack codebase with predeploy addresses for registering schemas and making attestations, unlocking opportunities for identity, reputation, governance, and voting applications.",
+      "website": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum",
+        "optimism"
+      ],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_defense",
+      "sectors": [
+        "governance_tooling"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Attestations enable verification of claims (identity, reputation, credentials) without exposing unnecessary data, shifting the balance toward defenders who need to verify trust; however, attestations can also be used to build reputation systems that exclude or surveil, making it dual-use with a defensive lean.",
+        "decentralized_justification": "EAS is open-source, permissionless (anyone can register schemas and make attestations), and natively deployed on Ethereum/OP Stack with no central gatekeeper; however, its deep integration into the OP Stack means it inherits OP's current centralization (sequencer, upgrade authority), and schema adoption patterns could concentrate around a few dominant registrars.",
+        "democratic_justification": "Anyone can create schemas and make attestations without permission, enabling broad participation in identity and reputation systems; but the protocol itself is neutral infrastructure without built-in mechanisms to resist plutocratic capture in how attestations are weighted or governed by downstream applications.",
+        "differential_justification": "As attestation infrastructure improves, legitimate identity verification and trust networks compound defensively \u2014 making sybil attacks harder and honest coordination easier \u2014 but adversarial actors can also create false attestation networks, so the differential advantage is moderate rather than overwhelming.",
+        "total": 8
+      },
+      "dacc_score": 8,
+      "dacc_flag": "partial",
+      "classification_notes": "EAS is foundational infrastructure for decentralized identity and trust, which are key building blocks for many d/acc applications (proof of personhood, reputation, governance). It scores consistently at 2 across all dimensions: genuinely useful for defense and broadly accessible, but as neutral infrastructure it doesn't inherently guarantee defensive or democratic outcomes \u2014 those depend on the applications built on top. The primitive is more d/acc than any single deployment, and its value compounds as the attestation graph grows.",
+      "ambiguity_flags": [
+        "Defensive score depends heavily on downstream use cases \u2014 attestations for proof of personhood are strongly defensive, while attestations used for social credit scoring could be harmful.",
+        "Decentralization inherits OP Stack's current centralization trade-offs (centralized sequencer, upgrade keys), though the protocol itself is permissionless.",
+        "The distinction between EAS as a primitive vs. applications built on EAS matters significantly for scoring \u2014 the primitive alone is infrastructure-neutral."
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "rejected",
+      "analyst_notes": "Broken link",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T17:24:05.151140Z",
+      "total_raised_usd": null,
+      "latest_round_type": "grant_retro",
+      "latest_round_date": null,
+      "latest_round_source": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
+      "lead_funder": null,
+      "rounds": [
+        {
+          "round_type": "grant_retro",
+          "date": null,
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "lead_investors": [],
+          "co_investors": [],
+          "lead_funder_id": null,
+          "co_funder_ids": [],
+          "grant_round_id": null,
+          "source_url": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "attestation-registry-trust-federation-40bf6d56",
+      "name": "Attestation Registry & Trust Federation",
+      "type": "other",
+      "description": "A decentralized attestation registry on Ethereum designed to improve privacy and compliance systems by enhancing interoperability and reducing fragmentation among existing protocols.",
+      "website": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [
+        "ethereum"
+      ],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_defense",
+      "sectors": [],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Attestation registries enable verification of claims without exposing underlying personal data, shifting the balance toward defenders (users protecting their identity and privacy), though the compliance use case can also serve surveillance-adjacent purposes.",
+        "decentralized_justification": "Built on Ethereum as an open registry with federation across protocols, reducing single points of failure, but the trust federation model likely involves governance by a founding consortium or foundation that controls schema standards and federation rules.",
+        "democratic_justification": "Interoperability reduces lock-in and lowers barriers for new attestation issuers and verifiers to participate, broadening access, but governance of the registry standards and federation membership may not yet have robust community participation mechanisms.",
+        "differential_justification": "As the registry matures, defenders benefit from a growing network of interoperable trust signals that compound in value, while attackers face increasing difficulty forging or spoofing attestations across a federated ecosystem; however, the same infrastructure could be co-opted for exclusionary compliance regimes.",
+        "total": 8
+      },
+      "dacc_score": 8,
+      "dacc_flag": "unclassified",
+      "classification_notes": "An attestation registry that federates trust across protocols is a meaningful piece of d/acc identity infrastructure, enabling privacy-preserving verification and reducing reliance on centralized identity providers. It scores solidly but not maximally across all four dimensions \u2014 the defensive and differential scores are somewhat tempered by the dual-use risk that compliance-oriented attestation systems can serve exclusionary or surveillance purposes. The decentralization and democratic scores depend heavily on how governance of federation membership and schema standards evolves.",
+      "ambiguity_flags": [
+        "Compliance use cases could serve surveillance or exclusionary gatekeeping, which would reduce defensive and democratic scores",
+        "Governance structure of the federation is unclear \u2014 if a small consortium controls membership and standards, decentralized and democratic scores should be lower",
+        "The line between privacy-enhancing attestation and KYC/AML gatekeeping infrastructure is a key borderline concern"
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "rejected",
+      "analyst_notes": "Misclassification. Not a grantee.",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T16:52:18.614130Z",
+      "total_raised_usd": null,
+      "latest_round_type": "grant_open",
+      "latest_round_date": null,
+      "latest_round_source": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
+      "lead_funder": null,
+      "rounds": [
+        {
+          "round_type": "grant_open",
+          "date": null,
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "lead_investors": [],
+          "co_investors": [],
+          "lead_funder_id": null,
+          "co_funder_ids": [],
+          "grant_round_id": null,
+          "source_url": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "valthos-5e5eb190",
+      "name": "Valthos",
+      "type": "other",
+      "description": "An AI biodefense startup that develops platforms for government and life sciences partners to address biosecurity challenges using artificial intelligence and research.",
+      "website": "https://finance.yahoo.com/news/ai-biodefense-startup-valthos-launches-183517480.html",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 0,
+        "democratic": 0,
+        "differential": 1,
+        "defensive_justification": "Biodefense is inherently defensive \u2014 detecting and countering biological threats \u2014 but AI-powered bio platforms are dual-use; the same analytical capabilities that identify threats could potentially be used to design or optimize pathogens.",
+        "decentralized_justification": "A proprietary startup building platforms for government partners is fundamentally centralized; access, data, and capabilities are controlled by the company and its government clients, with no path to decentralization.",
+        "democratic_justification": "Designed for government and life sciences partners, not for broad public participation; concentrates biosecurity intelligence capability in a small number of institutional actors with no community governance.",
+        "differential_justification": "AI improvements in bio-analysis benefit both defenders (faster threat detection) and potential offensive actors (better understanding of pathogen engineering); the differential is roughly neutral and depends heavily on access controls rather than structural advantage.",
+        "total": 3
+      },
+      "dacc_score": 3,
+      "dacc_flag": "borderline",
+      "classification_notes": "Valthos addresses a genuinely important defensive domain (biosecurity), but its implementation as a proprietary, government-oriented AI startup fails on decentralization and democratic dimensions. The AI-for-bio space carries inherent dual-use risk that limits the defensive score, and the closed, centralized nature means improvements accrue to a small set of institutional actors rather than broadly strengthening civilizational defense. This is similar to the proprietary mRNA vaccine fail example \u2014 the underlying mission (biodefense) is d/acc-aligned, but the implementation is not.",
+      "ambiguity_flags": [
+        "AI-bio dual-use risk is inherently difficult to score \u2014 the same platform that detects threats could inform threat creation",
+        "Limited public information about Valthos's specific capabilities makes it hard to assess the precise offense/defense balance",
+        "If Valthos published open-source detection tools or contributed to public biodefense commons, scores could shift significantly"
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "auto_classified",
+      "analyst_notes": "Not well-aligned to d/acc. Exclude from website.",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 30000000,
+      "latest_round_type": "seed",
+      "latest_round_date": null,
+      "latest_round_source": "https://finance.yahoo.com/news/ai-biodefense-startup-valthos-launches-183517480.html",
+      "lead_funder": "OpenAI Startup Fund",
+      "rounds": [
+        {
+          "round_type": "seed",
+          "date": null,
+          "amount_usd": 30000000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "OpenAI Startup Fund"
+          ],
+          "co_investors": [
+            "Lux Capital",
+            "Founders Fund"
+          ],
+          "lead_funder_id": "openai-startup-fund",
+          "co_funder_ids": [
+            "lux-capital",
+            "founders-fund"
+          ],
+          "grant_round_id": null,
+          "source_url": "https://finance.yahoo.com/news/ai-biodefense-startup-valthos-launches-183517480.html",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "uviquity-4d7655e3",
+      "name": "Uviquity",
+      "type": "other",
+      "description": "A company developing solid-state far-UVC disinfection technology using photonic integrated circuits (PICs) that convert blue laser light into far-UVC wavelengths for human-safe disinfection applications.",
+      "website": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [
+        "far_uvc"
+      ],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Far-UVC disinfection is purely defensive \u2014 it inactivates airborne and surface pathogens universally with no offensive application; this is a core d/acc defense technology.",
+        "decentralized_justification": "Uviquity is a proprietary company developing novel PIC-based hardware; while the end devices could eventually be deployed independently, the core IP, manufacturing process, and product roadmap are controlled by a single entity with no open-source or community-governed path indicated.",
+        "democratic_justification": "If successfully commercialized, solid-state far-UVC devices could be lower-cost and more compact than existing excimer lamp solutions, broadening access to pathogen-free air \u2014 but access depends on the company's pricing, distribution, and licensing decisions.",
+        "differential_justification": "Far-UVC improvements compound monotonically for defense \u2014 as manufacturing scales and costs drop, protection improves for everyone in treated spaces with no parallel offensive application that benefits from the same improvements.",
+        "total": 9
+      },
+      "dacc_score": 9,
+      "dacc_flag": "partial",
+      "classification_notes": "Uviquity targets one of the strongest d/acc primitives (far-UVC) with a potentially transformative manufacturing approach (solid-state PICs instead of excimer lamps), which could dramatically reduce cost and form factor. However, as a proprietary company with no open-source hardware path, it scores significantly lower on decentralization than the far-UVC primitive itself. This mirrors the mRNA vaccine calibration example: the underlying technology is strongly d/acc, but a closed implementation captures less of that alignment.",
+      "ambiguity_flags": [
+        "Decentralization score could improve if Uviquity open-sources hardware designs or licenses broadly; current proprietary stance is the primary limiting factor.",
+        "Democratic score depends heavily on eventual pricing and availability \u2014 solid-state could be cheaper than excimer lamps, or could remain premium; insufficient information to resolve."
+      ],
+      "sources": [
+        "web_search_keywords"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "",
+      "first_seen": "2026-04-15",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 6600000,
+      "latest_round_type": "seed",
+      "latest_round_date": "2025-05-07",
+      "latest_round_source": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
+      "lead_funder": "Emerald Development Managers",
+      "rounds": [
+        {
+          "round_type": "seed",
+          "date": "2025-05-07",
+          "amount_usd": 6600000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "Emerald Development Managers"
+          ],
+          "co_investors": [
+            "AgFunder",
+            "MANN+HUMMEL"
+          ],
+          "lead_funder_id": "emerald-development-managers",
+          "co_funder_ids": [
+            "agfunder",
+            "mann-hummel"
+          ],
+          "grant_round_id": null,
+          "source_url": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "symmetry-institute-b5c6d7e8",
+      "name": "Symmetry Institute",
+      "type": "other",
+      "description": "Research organization investigating the vascular basis of brain computation \u2014 studying how vascular dynamics influence memory and cognition using non-invasive ultrasound mapping. Aims to advance the science of consciousness and cognitive augmentation.",
+      "website": null,
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [
+        "Mike Johnson",
+        "Nick Ford",
+        "Ryan Pripstein"
+      ],
+      "key_team": [],
+      "quadrant": "physical_defense",
+      "sectors": [],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 1,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 2,
+        "defensive_justification": "Basic research into vascular computation and consciousness is not directly defensive, but improved understanding of brain function enables better treatment of cognitive decline and potentially non-invasive cognitive augmentation.",
+        "decentralized_justification": "Independent research institute conducting open science \u2014 findings are likely published and accessible rather than kept proprietary, but the institutional structure is centralized.",
+        "democratic_justification": "Non-invasive ultrasound methods significantly lower barriers compared to invasive brain monitoring, making the technology accessible without surgical intervention.",
+        "differential_justification": "Advances in non-invasive brain mapping compound in favor of individuals over institutions \u2014 this technology democratizes access to understanding one's own cognition rather than requiring institutional resources.",
+        "total": 7
+      },
+      "dacc_score": 7,
+      "dacc_flag": "partial",
+      "classification_notes": "Symmetry Institute represents basic science in service of cognitive augmentation \u2014 a d/acc-adjacent domain. The vascular basis of consciousness research is foundational rather than applied, and the non-invasive ultrasound approach is promising from an accessibility standpoint. The lower defensive score reflects the basic research nature rather than a direct defensiveness concern.",
+      "ambiguity_flags": [
+        "Mapping the vascular basis of consciousness is highly speculative and far from applied cognitive augmentation \u2014 the path from this research to practical benefit is long and uncertain.",
+        "Neurotechnology research into consciousness has dual-use potential in surveillance and interrogation contexts if vascular dynamics can be monitored remotely."
+      ],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "Shift Grants Round 002 - $39,000",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 39000,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2026-01-08",
+      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
+      "lead_funder": "Shift Grants",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2026-01-08",
+          "amount_usd": 39000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "Shift Grants"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "shift-grants",
+          "co_funder_ids": [],
+          "grant_round_id": "shift-grants-r2",
+          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
+          "notes": "Grant \u2014 Vasocomputation: mapping the vascular basis of consciousness"
+        }
+      ]
+    },
+    {
+      "id": "resonant-health-c6d7e8f9",
+      "name": "Resonant Health",
+      "type": "other",
+      "description": "Open-source wearable devices using low-power radio-frequency signals to inactivate respiratory viruses. Releases hardware design as open-source to enable distributed manufacturing and broad accessibility.",
+      "website": null,
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [
+        "Gavin Taylor",
+        "Subash Das"
+      ],
+      "key_team": [],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health",
+        "open_source_hardware"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 3,
+        "defensive_justification": "RF-based viral inactivation is a purely defensive technology \u2014 wearables that reduce viral load have no offensive applications, making this one of the cleanest defensive scores possible.",
+        "decentralized_justification": "Open-source hardware design enables distributed manufacturing without dependency on any single manufacturer or supply chain \u2014 anyone can build and deploy these devices.",
+        "democratic_justification": "Wearable format combined with open-source design maximizes individual accessibility; the technology can be produced locally at low cost without specialized supply chains.",
+        "differential_justification": "Individual-level viral protection that can be manufactured anywhere without cold-chain or specialized infrastructure strongly favors civilian defenders against pandemic threats.",
+        "total": 12
+      },
+      "dacc_score": 12,
+      "dacc_flag": "strong",
+      "classification_notes": "Resonant Health is a textbook d/acc project: open-source, individually protective, decentralizable hardware that directly addresses pandemic vulnerability. The RF antiviral wearable concept, if validated, represents exactly the kind of accessible defensive technology that d/acc prioritizes \u2014 no dual-use concern, no centralization dependency, maximal individual empowerment.",
+      "ambiguity_flags": [
+        "RF-based viral inactivation in living tissues requires careful validation \u2014 efficacy and safety of low-power RF against respiratory viruses in wearable format needs rigorous independent evidence.",
+        "If the mechanism is effective, patent protection or trade secret claims could limit open-source ambitions despite stated intent."
+      ],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "Shift Grants Round 002 - $20,000",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 20000,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2026-01-08",
+      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
+      "lead_funder": "Shift Grants",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2026-01-08",
+          "amount_usd": 20000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "Shift Grants"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "shift-grants",
+          "co_funder_ids": [],
+          "grant_round_id": "shift-grants-r2",
+          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
+          "notes": "Grant \u2014 Open-source RF antiviral wearables"
+        }
+      ]
+    },
+    {
+      "id": "biosecurity-project-liberia-d7e8f9a0",
+      "name": "Biosecurity Project - Liberia",
+      "type": "other",
+      "description": "Distributed pathogen detection system for Liberia connecting community health workers and clinics via offline-first, cryptographically secure data pipelines. Designed for epidemic resilience in low-resource settings without centralized infrastructure.",
+      "website": null,
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [
+        "liberia",
+        "west_africa"
+      ],
+      "founders": [
+        "Saeed Ahmad"
+      ],
+      "key_team": [],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 3,
+        "defensive_justification": "Epidemic detection is a purely defensive capability \u2014 early detection of pathogens reduces outbreak size and transmission without any dual-use offensive application.",
+        "decentralized_justification": "Explicitly distributed architecture designed to function without centralized infrastructure; offline-first design ensures operation even when central connectivity is unavailable.",
+        "democratic_justification": "Designed specifically for community health workers in low-resource settings \u2014 extends epidemic surveillance capability to populations historically excluded from global health infrastructure.",
+        "differential_justification": "Early distributed detection reduces the critical window between outbreak start and response; cryptographic security of data pipelines protects surveillance data from manipulation or suppression.",
+        "total": 12
+      },
+      "dacc_score": 12,
+      "dacc_flag": "strong",
+      "classification_notes": "Biosecurity Project Liberia addresses one of the core civilizational vulnerabilities exposed by Ebola and COVID \u2014 the lack of distributed, resilient epidemic surveillance in low-resource settings. The architecture (offline-first, cryptographically secure, community health worker-centered) is strongly d/acc-aligned across all four dimensions.",
+      "ambiguity_flags": [
+        "Sustainability beyond grant funding is uncertain \u2014 community health worker systems often require ongoing training and institutional support that may be difficult to maintain.",
+        "Cryptographic security requirements may create usability challenges for community health workers with limited technical training."
+      ],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "Shift Grants Round 002 - $14,500",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 14500,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2026-01-08",
+      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
+      "lead_funder": "Shift Grants",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2026-01-08",
+          "amount_usd": 14500,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "Shift Grants"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "shift-grants",
+          "co_funder_ids": [],
+          "grant_round_id": "shift-grants-r2",
+          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
+          "notes": "Grant \u2014 Decentralized pathogen detection in Liberia"
+        }
+      ]
+    },
+    {
+      "id": "rover-diagnostics-a1b2c301",
+      "name": "Rover Diagnostics",
+      "type": "other",
+      "description": "Startup developing an affordable, adaptable nucleic acid amplification testing (NAAT) platform for rapid diagnostic development and biodefense surveillance, featuring low-cost consumable cartridges for swab collection and processing.",
+      "website": null,
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [
+        "New York, USA"
+      ],
+      "founders": [
+        "Brian Caplin"
+      ],
+      "key_team": [],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Nucleic acid amplification testing for rapid biodefense diagnostics is purely defensive \u2014 detects pathogens without enabling offensive applications.",
+        "decentralized_justification": "Low-cost cartridge-based platform could enable distributed point-of-care deployment, but IP is proprietary to a startup with no open-source path indicated.",
+        "democratic_justification": "Affordable cartridge design broadens access to diagnostic testing beyond centralized labs, but commercial distribution decisions will determine actual reach.",
+        "differential_justification": "Rapid, distributed diagnostic capacity strongly favors defenders \u2014 early outbreak detection reduces response lag with no parallel offensive benefit.",
+        "total": 10
+      },
+      "dacc_score": 10,
+      "dacc_flag": "strong",
+      "classification_notes": "Affordable point-of-care NAAT diagnostics for biodefense surveillance is a strong d/acc use case \u2014 distributed detection capability that benefits civilian defenders. Proprietary model limits decentralization score.",
+      "ambiguity_flags": [],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $1.8M award",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 1800000,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2024-07-15",
+      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+      "lead_funder": "New York State Biodefense Commercialization Fund",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2024-07-15",
+          "amount_usd": 1800000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "ny-biodefense-commercialization-fund",
+          "co_funder_ids": [],
+          "grant_round_id": "ny-biodefense-fund-r3",
+          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+          "notes": "Affordable, adaptable nucleic acid amplification testing platform for rapid diagnostic development and biodefense surveillance."
+        }
+      ]
+    },
+    {
+      "id": "icahn-school-of-medicine-mount-sinai-a1b2c302",
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "type": "academic",
+      "description": "Academic medical institution developing a novel surveillance tool for detecting antibiotic resistance with high sensitivity and specificity, initially focusing on urinary tract infection monitoring.",
+      "website": "https://icahn.mssm.edu",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [
+        "New York, USA"
+      ],
+      "founders": [],
+      "key_team": [
+        "Gang Fang"
+      ],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Antibiotic resistance surveillance is defensive infrastructure \u2014 detecting resistance patterns before they become untreatable outbreaks with no offensive application.",
+        "decentralized_justification": "Academic research outputs may include publications and open methods, but the project is conducted by a single institution with no distributed governance or open-source tooling indicated.",
+        "democratic_justification": "Academic surveillance tools often become publicly available standards, but initial deployment may be limited to institutional settings.",
+        "differential_justification": "Better AMR surveillance directly improves public health response to drug-resistant pathogens; improvements compound defensively with no parallel offensive benefit.",
+        "total": 9
+      },
+      "dacc_score": 9,
+      "dacc_flag": "partial",
+      "classification_notes": "Antibiotic resistance surveillance tooling is strongly aligned with d/acc defensive goals. Academic context improves likelihood of open publication, but centralized single-institution implementation limits decentralization and democracy scores.",
+      "ambiguity_flags": [],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $498,365 award. PI: Gang Fang, PhD.",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 498365,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2024-07-15",
+      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+      "lead_funder": "New York State Biodefense Commercialization Fund",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2024-07-15",
+          "amount_usd": 498365,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "ny-biodefense-commercialization-fund",
+          "co_funder_ids": [],
+          "grant_round_id": "ny-biodefense-fund-r3",
+          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+          "notes": "Novel surveillance tool for detecting antibiotic resistance with high sensitivity and specificity; initial focus on UTI monitoring. PI: Gang Fang, PhD."
+        }
+      ]
+    },
+    {
+      "id": "columbia-university-biodefense-a1b2c303",
+      "name": "Columbia University (Ian Lipkin Lab)",
+      "type": "academic",
+      "description": "Academic research team combining two diagnostic assays (VirCapSeq-VERT and BacCapSeq) into a comprehensive platform for detecting viruses, bacterial pathogens, and antimicrobial resistance elements across clinical, blood screening, and wastewater applications.",
+      "website": "https://columbia.edu",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [
+        "New York, USA"
+      ],
+      "founders": [],
+      "key_team": [
+        "Ian Lipkin"
+      ],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 2,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Combining broad-spectrum viral and bacterial pathogen detection into a unified platform is purely defensive surveillance infrastructure with no offensive application.",
+        "decentralized_justification": "Wastewater and clinical surveillance tools developed at an academic institution often become open methods and published protocols, enabling broader adoption beyond the originating lab.",
+        "democratic_justification": "Wastewater surveillance component in particular enables population-level monitoring without individual patient consent or clinical access, broadening public health reach.",
+        "differential_justification": "Broad-spectrum pathogen detection across clinical, blood screening, and wastewater domains strengthens layered surveillance \u2014 each application reinforces others in a network effect that favors defenders.",
+        "total": 10
+      },
+      "dacc_score": 10,
+      "dacc_flag": "strong",
+      "classification_notes": "Broad-spectrum pathogen detection combining VirCapSeq-VERT and BacCapSeq across wastewater, clinical, and blood screening is strong d/acc surveillance infrastructure. Ian Lipkin's lab has a track record of open publication and pandemic preparedness work.",
+      "ambiguity_flags": [],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $500,000 award. PI: Ian Lipkin, MD.",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 500000,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2024-07-15",
+      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+      "lead_funder": "New York State Biodefense Commercialization Fund",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2024-07-15",
+          "amount_usd": 500000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "ny-biodefense-commercialization-fund",
+          "co_funder_ids": [],
+          "grant_round_id": "ny-biodefense-fund-r3",
+          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+          "notes": "Combining VirCapSeq-VERT and BacCapSeq into a comprehensive platform for detecting viruses, bacterial pathogens, and AMR elements across clinical, blood screening, and wastewater. PI: Ian Lipkin, MD."
+        }
+      ]
+    },
+    {
+      "id": "niagara-university-biodefense-a1b2c304",
+      "name": "Niagara University",
+      "type": "academic",
+      "description": "Academic institution developing Cholestosome carrier technology to deliver zinc intracellularly for a general antiviral therapeutic response across viral infections.",
+      "website": "https://niagara.edu",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [
+        "New York, USA"
+      ],
+      "founders": [],
+      "key_team": [
+        "Mary McCourt"
+      ],
+      "quadrant": "physical_defense",
+      "sectors": [
+        "biodefense_health"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 2,
+        "differential": 3,
+        "defensive_justification": "Broad-spectrum antiviral therapeutics based on zinc intracellular delivery are defensive countermeasures with no plausible offensive application.",
+        "decentralized_justification": "Single academic institution developing proprietary Cholestosome platform technology; no open-source or distributed governance path indicated.",
+        "democratic_justification": "A broad-spectrum antiviral that works across viral infections could be highly democratizing if made widely available at low cost, but academic-to-commercial path may limit accessibility.",
+        "differential_justification": "General antiviral countermeasures compound defensively \u2014 each improvement in broad-spectrum antivirals benefits all potential future outbreak responses simultaneously.",
+        "total": 9
+      },
+      "dacc_score": 9,
+      "dacc_flag": "partial",
+      "classification_notes": "Cholestosome-based zinc delivery as a broad-spectrum antiviral is a genuinely defensive biomedical innovation aligned with d/acc pandemic preparedness goals. Academic context improves prospects for open publication.",
+      "ambiguity_flags": [],
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $261,488 award. PI: Mary McCourt, PhD.",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-04-29T13:49:50.097870Z",
+      "total_raised_usd": 261488,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2024-07-15",
+      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+      "lead_funder": "New York State Biodefense Commercialization Fund",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2024-07-15",
+          "amount_usd": 261488,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "New York State Biodefense Commercialization Fund"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "ny-biodefense-commercialization-fund",
+          "co_funder_ids": [],
+          "grant_round_id": "ny-biodefense-fund-r3",
+          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
+          "notes": "Cholestosome carrier technology to deliver zinc intracellularly for broad-spectrum antiviral therapeutic response. PI: Mary McCourt, PhD."
+        }
+      ]
+    },
+    {
       "id": "ubitium-9ec195bc",
       "name": "Ubitium",
       "type": "other",
@@ -106,19 +1161,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Development Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -173,19 +1228,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Development Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -242,19 +1297,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Micro Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -309,19 +1364,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Development Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -378,19 +1433,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Development Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -448,19 +1503,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Development Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -518,19 +1573,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Micro Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -588,19 +1643,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Development Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -656,19 +1711,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 001 - Micro Grant",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-06-12",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-06-12",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -728,19 +1783,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 002 - $40,000",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": 40000,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2026-01-08",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2026-01-08",
           "amount_usd": 40000,
           "amount_disclosed": true,
           "lead_investors": [
@@ -799,19 +1854,19 @@
       "sources": [
         "manual"
       ],
-      "review_status": "pending_review",
+      "review_status": "analyst_reviewed",
       "analyst_notes": "Shift Grants Round 002 - $39,000",
       "first_seen": "2026-04-17",
       "last_updated": "2026-04-17",
       "total_raised_usd": 39000,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2026-01-08",
       "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
       "lead_funder": "Shift Grants",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2026-01-08",
           "amount_usd": 39000,
           "amount_disclosed": true,
           "lead_investors": [
@@ -823,497 +1878,6 @@
           "grant_round_id": "shift-grants-r2",
           "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
           "notes": "Grant \u2014 Rapid, on-demand vaccine manufacturing"
-        }
-      ]
-    },
-    {
-      "id": "symmetry-institute-b5c6d7e8",
-      "name": "Symmetry Institute",
-      "type": "other",
-      "description": "Research organization investigating the vascular basis of brain computation \u2014 studying how vascular dynamics influence memory and cognition using non-invasive ultrasound mapping. Aims to advance the science of consciousness and cognitive augmentation.",
-      "website": null,
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [
-        "Mike Johnson",
-        "Nick Ford",
-        "Ryan Pripstein"
-      ],
-      "key_team": [],
-      "quadrant": "physical_defense",
-      "sectors": [],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 1,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 2,
-        "defensive_justification": "Basic research into vascular computation and consciousness is not directly defensive, but improved understanding of brain function enables better treatment of cognitive decline and potentially non-invasive cognitive augmentation.",
-        "decentralized_justification": "Independent research institute conducting open science \u2014 findings are likely published and accessible rather than kept proprietary, but the institutional structure is centralized.",
-        "democratic_justification": "Non-invasive ultrasound methods significantly lower barriers compared to invasive brain monitoring, making the technology accessible without surgical intervention.",
-        "differential_justification": "Advances in non-invasive brain mapping compound in favor of individuals over institutions \u2014 this technology democratizes access to understanding one's own cognition rather than requiring institutional resources.",
-        "total": 7
-      },
-      "dacc_score": 7,
-      "dacc_flag": "partial",
-      "classification_notes": "Symmetry Institute represents basic science in service of cognitive augmentation \u2014 a d/acc-adjacent domain. The vascular basis of consciousness research is foundational rather than applied, and the non-invasive ultrasound approach is promising from an accessibility standpoint. The lower defensive score reflects the basic research nature rather than a direct defensiveness concern.",
-      "ambiguity_flags": [
-        "Mapping the vascular basis of consciousness is highly speculative and far from applied cognitive augmentation \u2014 the path from this research to practical benefit is long and uncertain.",
-        "Neurotechnology research into consciousness has dual-use potential in surveillance and interrogation contexts if vascular dynamics can be monitored remotely."
-      ],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "Shift Grants Round 002 - $39,000",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 39000,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": null,
-      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
-      "lead_funder": "Shift Grants",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": null,
-          "amount_usd": 39000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "Shift Grants"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "shift-grants",
-          "co_funder_ids": [],
-          "grant_round_id": "shift-grants-r2",
-          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
-          "notes": "Grant \u2014 Vasocomputation: mapping the vascular basis of consciousness"
-        }
-      ]
-    },
-    {
-      "id": "resonant-health-c6d7e8f9",
-      "name": "Resonant Health",
-      "type": "other",
-      "description": "Open-source wearable devices using low-power radio-frequency signals to inactivate respiratory viruses. Releases hardware design as open-source to enable distributed manufacturing and broad accessibility.",
-      "website": null,
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": true,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [
-        "Gavin Taylor",
-        "Subash Das"
-      ],
-      "key_team": [],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health",
-        "open_source_hardware"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 3,
-        "democratic": 3,
-        "differential": 3,
-        "defensive_justification": "RF-based viral inactivation is a purely defensive technology \u2014 wearables that reduce viral load have no offensive applications, making this one of the cleanest defensive scores possible.",
-        "decentralized_justification": "Open-source hardware design enables distributed manufacturing without dependency on any single manufacturer or supply chain \u2014 anyone can build and deploy these devices.",
-        "democratic_justification": "Wearable format combined with open-source design maximizes individual accessibility; the technology can be produced locally at low cost without specialized supply chains.",
-        "differential_justification": "Individual-level viral protection that can be manufactured anywhere without cold-chain or specialized infrastructure strongly favors civilian defenders against pandemic threats.",
-        "total": 12
-      },
-      "dacc_score": 12,
-      "dacc_flag": "strong",
-      "classification_notes": "Resonant Health is a textbook d/acc project: open-source, individually protective, decentralizable hardware that directly addresses pandemic vulnerability. The RF antiviral wearable concept, if validated, represents exactly the kind of accessible defensive technology that d/acc prioritizes \u2014 no dual-use concern, no centralization dependency, maximal individual empowerment.",
-      "ambiguity_flags": [
-        "RF-based viral inactivation in living tissues requires careful validation \u2014 efficacy and safety of low-power RF against respiratory viruses in wearable format needs rigorous independent evidence.",
-        "If the mechanism is effective, patent protection or trade secret claims could limit open-source ambitions despite stated intent."
-      ],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "Shift Grants Round 002 - $20,000",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 20000,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": null,
-      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
-      "lead_funder": "Shift Grants",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": null,
-          "amount_usd": 20000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "Shift Grants"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "shift-grants",
-          "co_funder_ids": [],
-          "grant_round_id": "shift-grants-r2",
-          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
-          "notes": "Grant \u2014 Open-source RF antiviral wearables"
-        }
-      ]
-    },
-    {
-      "id": "biosecurity-project-liberia-d7e8f9a0",
-      "name": "Biosecurity Project - Liberia",
-      "type": "other",
-      "description": "Distributed pathogen detection system for Liberia connecting community health workers and clinics via offline-first, cryptographically secure data pipelines. Designed for epidemic resilience in low-resource settings without centralized infrastructure.",
-      "website": null,
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [
-        "liberia",
-        "west_africa"
-      ],
-      "founders": [
-        "Saeed Ahmad"
-      ],
-      "key_team": [],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 3,
-        "democratic": 3,
-        "differential": 3,
-        "defensive_justification": "Epidemic detection is a purely defensive capability \u2014 early detection of pathogens reduces outbreak size and transmission without any dual-use offensive application.",
-        "decentralized_justification": "Explicitly distributed architecture designed to function without centralized infrastructure; offline-first design ensures operation even when central connectivity is unavailable.",
-        "democratic_justification": "Designed specifically for community health workers in low-resource settings \u2014 extends epidemic surveillance capability to populations historically excluded from global health infrastructure.",
-        "differential_justification": "Early distributed detection reduces the critical window between outbreak start and response; cryptographic security of data pipelines protects surveillance data from manipulation or suppression.",
-        "total": 12
-      },
-      "dacc_score": 12,
-      "dacc_flag": "strong",
-      "classification_notes": "Biosecurity Project Liberia addresses one of the core civilizational vulnerabilities exposed by Ebola and COVID \u2014 the lack of distributed, resilient epidemic surveillance in low-resource settings. The architecture (offline-first, cryptographically secure, community health worker-centered) is strongly d/acc-aligned across all four dimensions.",
-      "ambiguity_flags": [
-        "Sustainability beyond grant funding is uncertain \u2014 community health worker systems often require ongoing training and institutional support that may be difficult to maintain.",
-        "Cryptographic security requirements may create usability challenges for community health workers with limited technical training."
-      ],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "Shift Grants Round 002 - $14,500",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 14500,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": null,
-      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
-      "lead_funder": "Shift Grants",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": null,
-          "amount_usd": 14500,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "Shift Grants"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "shift-grants",
-          "co_funder_ids": [],
-          "grant_round_id": "shift-grants-r2",
-          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
-          "notes": "Grant \u2014 Decentralized pathogen detection in Liberia"
-        }
-      ]
-    },
-    {
-      "id": "rover-diagnostics-a1b2c301",
-      "name": "Rover Diagnostics",
-      "type": "other",
-      "description": "Startup developing an affordable, adaptable nucleic acid amplification testing (NAAT) platform for rapid diagnostic development and biodefense surveillance, featuring low-cost consumable cartridges for swab collection and processing.",
-      "website": null,
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [
-        "New York, USA"
-      ],
-      "founders": [
-        "Brian Caplin"
-      ],
-      "key_team": [],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 3,
-        "defensive_justification": "Nucleic acid amplification testing for rapid biodefense diagnostics is purely defensive \u2014 detects pathogens without enabling offensive applications.",
-        "decentralized_justification": "Low-cost cartridge-based platform could enable distributed point-of-care deployment, but IP is proprietary to a startup with no open-source path indicated.",
-        "democratic_justification": "Affordable cartridge design broadens access to diagnostic testing beyond centralized labs, but commercial distribution decisions will determine actual reach.",
-        "differential_justification": "Rapid, distributed diagnostic capacity strongly favors defenders \u2014 early outbreak detection reduces response lag with no parallel offensive benefit.",
-        "total": 10
-      },
-      "dacc_score": 10,
-      "dacc_flag": "strong",
-      "classification_notes": "Affordable point-of-care NAAT diagnostics for biodefense surveillance is a strong d/acc use case \u2014 distributed detection capability that benefits civilian defenders. Proprietary model limits decentralization score.",
-      "ambiguity_flags": [],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $1.8M award",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 1800000,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2024-07-15",
-      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-      "lead_funder": "New York State Biodefense Commercialization Fund",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2024-07-15",
-          "amount_usd": 1800000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "New York State Biodefense Commercialization Fund"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "ny-biodefense-commercialization-fund",
-          "co_funder_ids": [],
-          "grant_round_id": "ny-biodefense-fund-r3",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-          "notes": "Affordable, adaptable nucleic acid amplification testing platform for rapid diagnostic development and biodefense surveillance."
-        }
-      ]
-    },
-    {
-      "id": "icahn-school-of-medicine-mount-sinai-a1b2c302",
-      "name": "Icahn School of Medicine at Mount Sinai",
-      "type": "academic",
-      "description": "Academic medical institution developing a novel surveillance tool for detecting antibiotic resistance with high sensitivity and specificity, initially focusing on urinary tract infection monitoring.",
-      "website": "https://icahn.mssm.edu",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [
-        "New York, USA"
-      ],
-      "founders": [],
-      "key_team": [
-        "Gang Fang"
-      ],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 1,
-        "democratic": 2,
-        "differential": 3,
-        "defensive_justification": "Antibiotic resistance surveillance is defensive infrastructure \u2014 detecting resistance patterns before they become untreatable outbreaks with no offensive application.",
-        "decentralized_justification": "Academic research outputs may include publications and open methods, but the project is conducted by a single institution with no distributed governance or open-source tooling indicated.",
-        "democratic_justification": "Academic surveillance tools often become publicly available standards, but initial deployment may be limited to institutional settings.",
-        "differential_justification": "Better AMR surveillance directly improves public health response to drug-resistant pathogens; improvements compound defensively with no parallel offensive benefit.",
-        "total": 9
-      },
-      "dacc_score": 9,
-      "dacc_flag": "partial",
-      "classification_notes": "Antibiotic resistance surveillance tooling is strongly aligned with d/acc defensive goals. Academic context improves likelihood of open publication, but centralized single-institution implementation limits decentralization and democracy scores.",
-      "ambiguity_flags": [],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $498,365 award. PI: Gang Fang, PhD.",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 498365,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2024-07-15",
-      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-      "lead_funder": "New York State Biodefense Commercialization Fund",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2024-07-15",
-          "amount_usd": 498365,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "New York State Biodefense Commercialization Fund"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "ny-biodefense-commercialization-fund",
-          "co_funder_ids": [],
-          "grant_round_id": "ny-biodefense-fund-r3",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-          "notes": "Novel surveillance tool for detecting antibiotic resistance with high sensitivity and specificity; initial focus on UTI monitoring. PI: Gang Fang, PhD."
-        }
-      ]
-    },
-    {
-      "id": "columbia-university-biodefense-a1b2c303",
-      "name": "Columbia University (Ian Lipkin Lab)",
-      "type": "academic",
-      "description": "Academic research team combining two diagnostic assays (VirCapSeq-VERT and BacCapSeq) into a comprehensive platform for detecting viruses, bacterial pathogens, and antimicrobial resistance elements across clinical, blood screening, and wastewater applications.",
-      "website": "https://columbia.edu",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [
-        "New York, USA"
-      ],
-      "founders": [],
-      "key_team": [
-        "Ian Lipkin"
-      ],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 3,
-        "defensive_justification": "Combining broad-spectrum viral and bacterial pathogen detection into a unified platform is purely defensive surveillance infrastructure with no offensive application.",
-        "decentralized_justification": "Wastewater and clinical surveillance tools developed at an academic institution often become open methods and published protocols, enabling broader adoption beyond the originating lab.",
-        "democratic_justification": "Wastewater surveillance component in particular enables population-level monitoring without individual patient consent or clinical access, broadening public health reach.",
-        "differential_justification": "Broad-spectrum pathogen detection across clinical, blood screening, and wastewater domains strengthens layered surveillance \u2014 each application reinforces others in a network effect that favors defenders.",
-        "total": 10
-      },
-      "dacc_score": 10,
-      "dacc_flag": "strong",
-      "classification_notes": "Broad-spectrum pathogen detection combining VirCapSeq-VERT and BacCapSeq across wastewater, clinical, and blood screening is strong d/acc surveillance infrastructure. Ian Lipkin's lab has a track record of open publication and pandemic preparedness work.",
-      "ambiguity_flags": [],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $500,000 award. PI: Ian Lipkin, MD.",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 500000,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2024-07-15",
-      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-      "lead_funder": "New York State Biodefense Commercialization Fund",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2024-07-15",
-          "amount_usd": 500000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "New York State Biodefense Commercialization Fund"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "ny-biodefense-commercialization-fund",
-          "co_funder_ids": [],
-          "grant_round_id": "ny-biodefense-fund-r3",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-          "notes": "Combining VirCapSeq-VERT and BacCapSeq into a comprehensive platform for detecting viruses, bacterial pathogens, and AMR elements across clinical, blood screening, and wastewater. PI: Ian Lipkin, MD."
-        }
-      ]
-    },
-    {
-      "id": "niagara-university-biodefense-a1b2c304",
-      "name": "Niagara University",
-      "type": "academic",
-      "description": "Academic institution developing Cholestosome carrier technology to deliver zinc intracellularly for a general antiviral therapeutic response across viral infections.",
-      "website": "https://niagara.edu",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [
-        "New York, USA"
-      ],
-      "founders": [],
-      "key_team": [
-        "Mary McCourt"
-      ],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 1,
-        "democratic": 2,
-        "differential": 3,
-        "defensive_justification": "Broad-spectrum antiviral therapeutics based on zinc intracellular delivery are defensive countermeasures with no plausible offensive application.",
-        "decentralized_justification": "Single academic institution developing proprietary Cholestosome platform technology; no open-source or distributed governance path indicated.",
-        "democratic_justification": "A broad-spectrum antiviral that works across viral infections could be highly democratizing if made widely available at low cost, but academic-to-commercial path may limit accessibility.",
-        "differential_justification": "General antiviral countermeasures compound defensively \u2014 each improvement in broad-spectrum antivirals benefits all potential future outbreak responses simultaneously.",
-        "total": 9
-      },
-      "dacc_score": 9,
-      "dacc_flag": "partial",
-      "classification_notes": "Cholestosome-based zinc delivery as a broad-spectrum antiviral is a genuinely defensive biomedical innovation aligned with d/acc pandemic preparedness goals. Academic context improves prospects for open publication.",
-      "ambiguity_flags": [],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "pending_review",
-      "analyst_notes": "NY Biodefense Commercialization Fund Round 3 \u2014 $261,488 award. PI: Mary McCourt, PhD.",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 261488,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2024-07-15",
-      "latest_round_source": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-      "lead_funder": "New York State Biodefense Commercialization Fund",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2024-07-15",
-          "amount_usd": 261488,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "New York State Biodefense Commercialization Fund"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "ny-biodefense-commercialization-fund",
-          "co_funder_ids": [],
-          "grant_round_id": "ny-biodefense-fund-r3",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-announces-third-round-biodefense-commercialization-fund-awards-combat",
-          "notes": "Cholestosome carrier technology to deliver zinc intracellularly for broad-spectrum antiviral therapeutic response. PI: Mary McCourt, PhD."
         }
       ]
     },
@@ -1370,14 +1934,14 @@
       "last_updated": "2026-04-15T16:47:07.202405Z",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2024-05-07",
       "latest_round_source": "https://blog.ethstorage.io/ethstorage-receives-2-grants-from-optimism-for-zk-fraud-proof-research/",
       "lead_funder": "Optimism",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
-          "amount_usd": null,
+          "date": "2024-05-07",
+          "amount_usd": 213600,
           "amount_disclosed": false,
           "lead_investors": [
             "Optimism"
@@ -1387,72 +1951,6 @@
           "co_funder_ids": [],
           "grant_round_id": null,
           "source_url": "https://blog.ethstorage.io/ethstorage-receives-2-grants-from-optimism-for-zk-fraud-proof-research/",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "filecoin-propgf-batch-2-general-track-28315106",
-      "name": "Filecoin ProPGF Batch 2 (General Track)",
-      "type": "other",
-      "description": "A grant program allocating $3.22M toward Filecoin core infrastructure, developer tooling, and ecosystem builders. Selected 16 of 102 applicants.",
-      "website": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [
-        "filecoin"
-      ],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_defense",
-      "sectors": [],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 1,
-        "defensive_justification": "Filecoin's decentralized storage is fundamentally defensive infrastructure\u2014it protects data against censorship, single-point-of-failure loss, and centralized platform risk\u2014though the grant program itself is a funding mechanism rather than a direct defense technology.",
-        "decentralized_justification": "Filecoin's underlying protocol is decentralized with permissionless storage providers, but this grant program is administered by a centralized foundation that selects projects (16 of 102), controls fund allocation, and defines eligibility criteria.",
-        "democratic_justification": "The ProPGF (Protocol Public Goods Funding) framing and open application process broaden participation beyond insiders, but selection by a committee rather than quadratic or community-driven mechanisms limits the democratic depth.",
-        "differential_justification": "Improvements to decentralized storage infrastructure benefit defenders (data availability, censorship resistance) but also benefit all users roughly equally; there is no strong structural compounding advantage for defense over offense from a general ecosystem grant program.",
-        "total": 7
-      },
-      "dacc_score": 7,
-      "dacc_flag": "adjacent",
-      "classification_notes": "This is an ecosystem grant program funding core infrastructure for a decentralized storage network. The underlying Filecoin protocol has genuine d/acc relevance as censorship-resistant data infrastructure, but this specific initiative is a centrally administered funding round, which tempers the decentralization and democratic scores. The defensive value is real but indirect\u2014it funds the builders of defensive infrastructure rather than being a defense technology itself.",
-      "ambiguity_flags": [
-        "Scoring a grant program vs. the underlying protocol: the Filecoin protocol itself would score higher on decentralized and defensive, but the ProPGF mechanism is centrally curated.",
-        "The 'retroactive public goods funding' framing suggests alignment with democratic funding primitives, but details on selection methodology (committee vs. community vote) are unclear from the description."
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:46:52.491091Z",
-      "total_raised_usd": 3220000,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": null,
-      "latest_round_source": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
-      "lead_funder": null,
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": null,
-          "amount_usd": 3220000,
-          "amount_disclosed": true,
-          "lead_investors": [],
-          "co_investors": [],
-          "lead_funder_id": null,
-          "co_funder_ids": [],
-          "grant_round_id": null,
-          "source_url": "https://blog.filecoin.io/blog/posts/filecoin-propgf-batch-2-general-track-322m-allocated-to-core-infrastructure-and-ecosystem-builders/",
           "notes": ""
         }
       ]
@@ -1573,7 +2071,7 @@
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
       "latest_round_date": "2026-02-05",
-      "latest_round_source": "https://www.cbinsights.com/company/certora/financials",
+      "latest_round_source": "https://www.certora.com/blog/securing-zkevm-optimizations",
       "lead_funder": "Ethereum Foundation",
       "rounds": [
         {
@@ -1588,7 +2086,7 @@
           "lead_funder_id": "ethereum-foundation",
           "co_funder_ids": [],
           "grant_round_id": null,
-          "source_url": "https://www.cbinsights.com/company/certora/financials",
+          "source_url": "https://www.certora.com/blog/securing-zkevm-optimizations",
           "notes": ""
         }
       ]
@@ -2081,76 +2579,6 @@
           "co_funder_ids": [],
           "grant_round_id": null,
           "source_url": "https://www.darpa.mil/research/programs/resilient-anonymous-communication",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "ethereum-attestation-service-eas-37466cf3",
-      "name": "Ethereum Attestation Service (EAS)",
-      "type": "other",
-      "description": "An open-source, permissionless service for creating onchain/offchain attestations, aiding in trust verification with smart contracts, development tools, and community use cases like Gitcoin Passport.",
-      "website": "https://attest.sh",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": true,
-      "stage": "unknown",
-      "ecosystem": [
-        "ethereum"
-      ],
-      "geographic_focus": [],
-      "founders": [
-        "brycealan"
-      ],
-      "key_team": [],
-      "quadrant": "digital_defense",
-      "sectors": [
-        "democratic_funding"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 3,
-        "democratic": 2,
-        "differential": 2,
-        "defensive_justification": "Attestations are primarily defensive infrastructure \u2014 enabling trust verification, reputation, and proof of claims without exposing underlying data \u2014 but the attestation primitive itself is neutral and could be used to create exclusionary or harmful credentialing systems.",
-        "decentralized_justification": "EAS is open-source, permissionless, deployed as immutable smart contracts on Ethereum with no admin keys or upgrade authority; anyone can create schemas and make attestations without gating by a central party.",
-        "democratic_justification": "Permissionless schema creation and attestation issuance enable broad participation and community-driven trust networks; however, the value of attestations depends on who issues them, which can reproduce existing power asymmetries rather than actively resist plutocratic capture.",
-        "differential_justification": "As the attestation ecosystem grows, defenders benefit from richer trust graphs and Sybil resistance (e.g., Gitcoin Passport), while attackers face compounding difficulty in fabricating credible cross-referenced attestation histories \u2014 though sufficiently resourced adversaries can still game the system.",
-        "total": 9
-      },
-      "dacc_score": 9,
-      "dacc_flag": "partial",
-      "classification_notes": "EAS is a foundational identity and trust primitive that scores well across all four d/acc dimensions, anchored by its strong decentralization properties (immutable contracts, no admin keys, fully open-source). Its defensive and differential value comes primarily through downstream applications like Sybil resistance and verifiable credentials, rather than being inherently defensive in isolation. The neutral attestation primitive could be used for exclusionary purposes, which prevents maximum scores on defensive and differential dimensions.",
-      "ambiguity_flags": [
-        "The defensive score depends heavily on how attestations are used downstream \u2014 pure infrastructure scores lower than specific defensive applications built on it.",
-        "Proof-of-personhood and Sybil resistance use cases (Gitcoin Passport) push this toward strong d/acc, but the general-purpose attestation primitive is more neutral."
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:44:24.408694Z",
-      "total_raised_usd": 13196.66,
-      "latest_round_type": "grant_open",
-      "latest_round_date": null,
-      "latest_round_source": "https://checker.gitcoin.co/public/project/show/ethereum-attestation-service-eas",
-      "lead_funder": null,
-      "rounds": [
-        {
-          "round_type": "grant_open",
-          "date": null,
-          "amount_usd": 13196.66,
-          "amount_disclosed": true,
-          "lead_investors": [],
-          "co_investors": [],
-          "lead_funder_id": null,
-          "co_funder_ids": [],
-          "grant_round_id": null,
-          "source_url": "https://checker.gitcoin.co/public/project/show/ethereum-attestation-service-eas",
           "notes": ""
         }
       ]
@@ -3081,77 +3509,6 @@
       ]
     },
     {
-      "id": "localism-fund-434ce216",
-      "name": "Localism Fund",
-      "type": "other",
-      "description": "A funding initiative to empower local hubs, networks, and place-based groups around the world using Ethereum and Web3 technologies.",
-      "website": "https://localism.fund",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [
-        "ethereum",
-        "celo"
-      ],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_coordination",
-      "sectors": [
-        "governance_tooling",
-        "democratic_funding"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 1,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 1,
-        "defensive_justification": "Funding local communities builds social resilience which has some defensive value against centralized capture and fragility, but it is fundamentally a coordination/funding mechanism rather than a defense technology.",
-        "decentralized_justification": "The explicit goal is empowering local, place-based groups rather than a central authority, and using Ethereum/Web3 infrastructure, but the fund itself likely has centralized curation of which hubs receive funding and how criteria are set.",
-        "democratic_justification": "Empowering local hubs and place-based groups broadens participation in decision-making and resource allocation beyond traditional centralized grant-making, though the specific governance mechanisms for fund allocation are unclear and may not resist plutocratic capture.",
-        "differential_justification": "Strengthening local communities provides incremental resilience benefits, but there is no structural mechanism by which improvements compound defensively faster than potential misuse or rent-seeking grows.",
-        "total": 6
-      },
-      "dacc_score": 6,
-      "dacc_flag": "adjacent",
-      "classification_notes": "The Localism Fund represents a values-aligned initiative that channels Web3 resources toward decentralized, community-level empowerment. However, it is a funding vehicle rather than a technology or protocol, so its d/acc alignment depends heavily on what it funds rather than its own structural properties. The fund's centralized curation and lack of a clearly specified democratic mechanism (e.g., quadratic funding) limit its scores on decentralization and differential dimensions.",
-      "ambiguity_flags": [
-        "Unclear governance: how are local hubs selected and how are funds allocated \u2014 this could shift democratic and decentralized scores significantly",
-        "Meta-funding problem: the d/acc alignment of a fund depends on what it funds, not just its own structure",
-        "No specific primitives (e.g., quadratic funding, community governance tokens) are described, making it hard to assess mechanism-level alignment"
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:41:21.072424Z",
-      "total_raised_usd": 155000,
-      "latest_round_type": "grant_open",
-      "latest_round_date": null,
-      "latest_round_source": "https://blog.refidao.com/localism-fund-launch/",
-      "lead_funder": null,
-      "rounds": [
-        {
-          "round_type": "grant_open",
-          "date": null,
-          "amount_usd": 155000,
-          "amount_disclosed": true,
-          "lead_investors": [],
-          "co_investors": [],
-          "lead_funder_id": null,
-          "co_funder_ids": [],
-          "grant_round_id": null,
-          "source_url": "https://blog.refidao.com/localism-fund-launch/",
-          "notes": ""
-        }
-      ]
-    },
-    {
       "id": "creditnature-bb47c58e",
       "name": "CreditNature",
       "type": "other",
@@ -3584,73 +3941,6 @@
       ]
     },
     {
-      "id": "attestation-registry-trust-federation-40bf6d56",
-      "name": "Attestation Registry & Trust Federation",
-      "type": "other",
-      "description": "A decentralized attestation registry on Ethereum designed to improve privacy and compliance systems by enhancing interoperability and reducing fragmentation among existing protocols.",
-      "website": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [
-        "ethereum"
-      ],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_defense",
-      "sectors": [],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 2,
-        "defensive_justification": "Attestation registries enable verification of claims without exposing underlying personal data, shifting the balance toward defenders (users protecting their identity and privacy), though the compliance use case can also serve surveillance-adjacent purposes.",
-        "decentralized_justification": "Built on Ethereum as an open registry with federation across protocols, reducing single points of failure, but the trust federation model likely involves governance by a founding consortium or foundation that controls schema standards and federation rules.",
-        "democratic_justification": "Interoperability reduces lock-in and lowers barriers for new attestation issuers and verifiers to participate, broadening access, but governance of the registry standards and federation membership may not yet have robust community participation mechanisms.",
-        "differential_justification": "As the registry matures, defenders benefit from a growing network of interoperable trust signals that compound in value, while attackers face increasing difficulty forging or spoofing attestations across a federated ecosystem; however, the same infrastructure could be co-opted for exclusionary compliance regimes.",
-        "total": 8
-      },
-      "dacc_score": 8,
-      "dacc_flag": "partial",
-      "classification_notes": "An attestation registry that federates trust across protocols is a meaningful piece of d/acc identity infrastructure, enabling privacy-preserving verification and reducing reliance on centralized identity providers. It scores solidly but not maximally across all four dimensions \u2014 the defensive and differential scores are somewhat tempered by the dual-use risk that compliance-oriented attestation systems can serve exclusionary or surveillance purposes. The decentralization and democratic scores depend heavily on how governance of federation membership and schema standards evolves.",
-      "ambiguity_flags": [
-        "Compliance use cases could serve surveillance or exclusionary gatekeeping, which would reduce defensive and democratic scores",
-        "Governance structure of the federation is unclear \u2014 if a small consortium controls membership and standards, decentralized and democratic scores should be lower",
-        "The line between privacy-enhancing attestation and KYC/AML gatekeeping infrastructure is a key borderline concern"
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:39:48.789692Z",
-      "total_raised_usd": null,
-      "latest_round_type": "grant_open",
-      "latest_round_date": null,
-      "latest_round_source": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
-      "lead_funder": null,
-      "rounds": [
-        {
-          "round_type": "grant_open",
-          "date": null,
-          "amount_usd": null,
-          "amount_disclosed": false,
-          "lead_investors": [],
-          "co_investors": [],
-          "lead_funder_id": null,
-          "co_funder_ids": [],
-          "grant_round_id": null,
-          "source_url": "https://grantexec.com/grants/0f512c73-d3d5-4ee7-8c72-1ab0d52cbdd5",
-          "notes": ""
-        }
-      ]
-    },
-    {
       "id": "xcavate-e9bfae05",
       "name": "Xcavate",
       "type": "other",
@@ -3934,13 +4224,13 @@
       "last_updated": "2026-04-15T16:38:50.794484Z",
       "total_raised_usd": null,
       "latest_round_type": "unknown",
-      "latest_round_date": null,
-      "latest_round_source": "https://www.flexa.energy/",
+      "latest_round_date": "2024-06-01",
+      "latest_round_source": "https://www.ess-news.com/2024/11/05/germanys-enpal-announces-launch-of-virtual-power-plant/",
       "lead_funder": null,
       "rounds": [
         {
           "round_type": "unknown",
-          "date": null,
+          "date": "2024-06-01",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [],
@@ -3948,7 +4238,7 @@
           "lead_funder_id": null,
           "co_funder_ids": [],
           "grant_round_id": null,
-          "source_url": "https://www.flexa.energy/",
+          "source_url": "https://www.ess-news.com/2024/11/05/germanys-enpal-announces-launch-of-virtual-power-plant/",
           "notes": ""
         }
       ]
@@ -4067,13 +4357,13 @@
       "last_updated": "2026-04-15T16:38:19.838587Z",
       "total_raised_usd": 75000000,
       "latest_round_type": "strategic",
-      "latest_round_date": null,
+      "latest_round_date": "2025-10-17",
       "latest_round_source": "https://www.mexc.co/news/132885",
       "lead_funder": "Framework Ventures",
       "rounds": [
         {
           "round_type": "strategic",
-          "date": null,
+          "date": "2025-10-17",
           "amount_usd": 75000000,
           "amount_disclosed": true,
           "lead_investors": [
@@ -4368,145 +4658,6 @@
           "co_funder_ids": [],
           "grant_round_id": null,
           "source_url": "https://www.rpm-factories.de/en/news/3d-printing-elastic-lattices-zim-research/",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "retropgf-round-3-8076b187",
-      "name": "RetroPGF Round 3",
-      "type": "other",
-      "description": "Optimism's retroactive public goods funding program that allocated 30M OP tokens to 501 builders, writers, creators, educators, and contributors across the Optimism ecosystem for impact provided in four categories: OP Stack, Collective Governance, Developer Ecosystem, and End User Experience.",
-      "website": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [
-        "ethereum"
-      ],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_coordination",
-      "sectors": [
-        "democratic_funding",
-        "governance_tooling"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 1,
-        "democratic": 2,
-        "differential": 2,
-        "defensive_justification": "Retroactive public goods funding strengthens the ecosystem's defensive infrastructure (open-source tooling, education, governance) but is itself a coordination/funding mechanism rather than a direct defense technology.",
-        "decentralized_justification": "While built on Optimism and involving community badgeholders as voters, the Optimism Foundation controls round design, eligibility criteria, token allocation, and category definitions \u2014 meaningful centralized dependencies remain.",
-        "democratic_justification": "RetroPGF uses badgeholder-based voting to distribute funds based on demonstrated impact rather than capital, expanding participation beyond traditional grant-making, but badgeholder selection is curated by the Foundation and the set is relatively small (~150), limiting broad democratic participation.",
-        "differential_justification": "Retroactive funding for public goods creates compounding defensive value \u2014 rewarding builders of open-source infrastructure and governance tooling disproportionately benefits the ecosystem's resilience over time \u2014 though sybil gaming and metric manipulation remain ongoing challenges.",
-        "total": 7
-      },
-      "dacc_score": 7,
-      "dacc_flag": "partial",
-      "classification_notes": "RetroPGF Round 3 is an important experiment in retroactive public goods funding at scale, directly inspired by the mechanisms Vitalik has advocated. The underlying primitive (retroactive funding based on demonstrated impact) is strongly d/acc-aligned, but this specific implementation is constrained by the Optimism Foundation's centralized control over round parameters, badgeholder selection, and category design. Compared to Gitcoin Grants' quadratic funding, RetroPGF scores similarly on most dimensions but slightly lower on decentralization due to the more tightly curated voter set and Foundation authority.",
-      "ambiguity_flags": [
-        "Decentralization score is borderline 1/2 \u2014 the badgeholder model is more distributed than a traditional grants committee but less decentralized than open quadratic funding; Optimism's stated roadmap toward broader Citizen's House governance could improve this over time.",
-        "The defensive score depends on what the funded projects actually build \u2014 the mechanism itself is neutral, but the stated categories (OP Stack, governance, developer ecosystem) skew toward defensive public goods."
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:36:57.446047Z",
-      "total_raised_usd": null,
-      "latest_round_type": "grant_retro",
-      "latest_round_date": null,
-      "latest_round_source": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
-      "lead_funder": null,
-      "rounds": [
-        {
-          "round_type": "grant_retro",
-          "date": null,
-          "amount_usd": null,
-          "amount_disclosed": false,
-          "lead_investors": [],
-          "co_investors": [],
-          "lead_funder_id": null,
-          "co_funder_ids": [],
-          "grant_round_id": null,
-          "source_url": "http://optimism.io/blog/announcing-retropgf-round-3-recipients",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "ethereum-attestation-service-29b2a41e",
-      "name": "Ethereum Attestation Service",
-      "type": "other",
-      "description": "Core OP Stack infrastructure for making attestations onchain or offchain. EAS has been natively integrated into the OP Stack codebase with predeploy addresses for registering schemas and making attestations, unlocking opportunities for identity, reputation, governance, and voting applications.",
-      "website": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": true,
-      "stage": "unknown",
-      "ecosystem": [
-        "ethereum",
-        "optimism"
-      ],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_defense",
-      "sectors": [
-        "governance_tooling"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 2,
-        "democratic": 2,
-        "differential": 2,
-        "defensive_justification": "Attestations enable verification of claims (identity, reputation, credentials) without exposing unnecessary data, shifting the balance toward defenders who need to verify trust; however, attestations can also be used to build reputation systems that exclude or surveil, making it dual-use with a defensive lean.",
-        "decentralized_justification": "EAS is open-source, permissionless (anyone can register schemas and make attestations), and natively deployed on Ethereum/OP Stack with no central gatekeeper; however, its deep integration into the OP Stack means it inherits OP's current centralization (sequencer, upgrade authority), and schema adoption patterns could concentrate around a few dominant registrars.",
-        "democratic_justification": "Anyone can create schemas and make attestations without permission, enabling broad participation in identity and reputation systems; but the protocol itself is neutral infrastructure without built-in mechanisms to resist plutocratic capture in how attestations are weighted or governed by downstream applications.",
-        "differential_justification": "As attestation infrastructure improves, legitimate identity verification and trust networks compound defensively \u2014 making sybil attacks harder and honest coordination easier \u2014 but adversarial actors can also create false attestation networks, so the differential advantage is moderate rather than overwhelming.",
-        "total": 8
-      },
-      "dacc_score": 8,
-      "dacc_flag": "partial",
-      "classification_notes": "EAS is foundational infrastructure for decentralized identity and trust, which are key building blocks for many d/acc applications (proof of personhood, reputation, governance). It scores consistently at 2 across all dimensions: genuinely useful for defense and broadly accessible, but as neutral infrastructure it doesn't inherently guarantee defensive or democratic outcomes \u2014 those depend on the applications built on top. The primitive is more d/acc than any single deployment, and its value compounds as the attestation graph grows.",
-      "ambiguity_flags": [
-        "Defensive score depends heavily on downstream use cases \u2014 attestations for proof of personhood are strongly defensive, while attestations used for social credit scoring could be harmful.",
-        "Decentralization inherits OP Stack's current centralization trade-offs (centralized sequencer, upgrade keys), though the protocol itself is permissionless.",
-        "The distinction between EAS as a primitive vs. applications built on EAS matters significantly for scoring \u2014 the primitive alone is infrastructure-neutral."
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:36:41.462259Z",
-      "total_raised_usd": null,
-      "latest_round_type": "grant_retro",
-      "latest_round_date": null,
-      "latest_round_source": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
-      "lead_funder": null,
-      "rounds": [
-        {
-          "round_type": "grant_retro",
-          "date": null,
-          "amount_usd": null,
-          "amount_disclosed": false,
-          "lead_investors": [],
-          "co_investors": [],
-          "lead_funder_id": null,
-          "co_funder_ids": [],
-          "grant_round_id": null,
-          "source_url": "https://optimism.grant3.co/grantees/ethereum-attestation-service",
           "notes": ""
         }
       ]
@@ -5074,7 +5225,7 @@
       "total_raised_usd": 20000000,
       "latest_round_type": "series_a",
       "latest_round_date": null,
-      "latest_round_source": "https://engineeredhealthspan.com/",
+      "latest_round_source": "https://engineeredhealthspan.com/#investment",
       "lead_funder": null,
       "rounds": [
         {
@@ -5087,7 +5238,7 @@
           "lead_funder_id": null,
           "co_funder_ids": [],
           "grant_round_id": null,
-          "source_url": "https://engineeredhealthspan.com/",
+          "source_url": "https://engineeredhealthspan.com/#investment",
           "notes": ""
         }
       ]
@@ -5141,13 +5292,13 @@
       "last_updated": "2026-04-15T16:34:10.560406Z",
       "total_raised_usd": 1190000,
       "latest_round_type": "seed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-01-28",
       "latest_round_source": "https://www.eu-startups.com/2025/01/from-art-conservation-to-air-purification-cleantech-adsorbi-secures-e1-million-to-build-pilot-plant/",
       "lead_funder": null,
       "rounds": [
         {
           "round_type": "seed",
-          "date": null,
+          "date": "2025-01-28",
           "amount_usd": 1190000,
           "amount_disclosed": true,
           "lead_investors": [],
@@ -5314,82 +5465,6 @@
       ]
     },
     {
-      "id": "uviquity-4d7655e3",
-      "name": "Uviquity",
-      "type": "other",
-      "description": "A company developing solid-state far-UVC disinfection technology using photonic integrated circuits (PICs) that convert blue laser light into far-UVC wavelengths for human-safe disinfection applications.",
-      "website": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [
-        "far_uvc"
-      ],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 1,
-        "democratic": 2,
-        "differential": 3,
-        "defensive_justification": "Far-UVC disinfection is purely defensive \u2014 it inactivates airborne and surface pathogens universally with no offensive application; this is a core d/acc defense technology.",
-        "decentralized_justification": "Uviquity is a proprietary company developing novel PIC-based hardware; while the end devices could eventually be deployed independently, the core IP, manufacturing process, and product roadmap are controlled by a single entity with no open-source or community-governed path indicated.",
-        "democratic_justification": "If successfully commercialized, solid-state far-UVC devices could be lower-cost and more compact than existing excimer lamp solutions, broadening access to pathogen-free air \u2014 but access depends on the company's pricing, distribution, and licensing decisions.",
-        "differential_justification": "Far-UVC improvements compound monotonically for defense \u2014 as manufacturing scales and costs drop, protection improves for everyone in treated spaces with no parallel offensive application that benefits from the same improvements.",
-        "total": 9
-      },
-      "dacc_score": 9,
-      "dacc_flag": "partial",
-      "classification_notes": "Uviquity targets one of the strongest d/acc primitives (far-UVC) with a potentially transformative manufacturing approach (solid-state PICs instead of excimer lamps), which could dramatically reduce cost and form factor. However, as a proprietary company with no open-source hardware path, it scores significantly lower on decentralization than the far-UVC primitive itself. This mirrors the mRNA vaccine calibration example: the underlying technology is strongly d/acc, but a closed implementation captures less of that alignment.",
-      "ambiguity_flags": [
-        "Decentralization score could improve if Uviquity open-sources hardware designs or licenses broadly; current proprietary stance is the primary limiting factor.",
-        "Democratic score depends heavily on eventual pricing and availability \u2014 solid-state could be cheaper than excimer lamps, or could remain premium; insufficient information to resolve."
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:33:28.226030Z",
-      "total_raised_usd": 6600000,
-      "latest_round_type": "seed",
-      "latest_round_date": "2025-05-07",
-      "latest_round_source": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
-      "lead_funder": "Emerald Development Managers",
-      "rounds": [
-        {
-          "round_type": "seed",
-          "date": "2025-05-07",
-          "amount_usd": 6600000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "Emerald Development Managers"
-          ],
-          "co_investors": [
-            "AgFunder",
-            "MANN+HUMMEL"
-          ],
-          "lead_funder_id": "emerald-development-managers",
-          "co_funder_ids": [
-            "agfunder",
-            "mann-hummel"
-          ],
-          "grant_round_id": null,
-          "source_url": "https://agfundernews.com/from-bulky-bulbs-to-tiny-chips-uviquity-emerges-from-stealth-with-far-uvc-disinfection-breakthrough",
-          "notes": ""
-        }
-      ]
-    },
-    {
       "id": "beacon-technology-solutions-87b73c36",
       "name": "Beacon Technology Solutions",
       "type": "other",
@@ -5437,13 +5512,13 @@
       "last_updated": "2026-04-15T16:33:13.412259Z",
       "total_raised_usd": null,
       "latest_round_type": "grant_closed",
-      "latest_round_date": null,
+      "latest_round_date": "2025-02-24",
       "latest_round_source": "https://www.iit.edu/news/beacon-technology-solutions-illinois-tech-awarded-grant-advance-far-uvc-disinfection-research",
       "lead_funder": "Illinois Innovation Voucher Program",
       "rounds": [
         {
           "round_type": "grant_closed",
-          "date": null,
+          "date": "2025-02-24",
           "amount_usd": null,
           "amount_disclosed": false,
           "lead_investors": [
@@ -5454,81 +5529,6 @@
           "co_funder_ids": [],
           "grant_round_id": null,
           "source_url": "https://www.iit.edu/news/beacon-technology-solutions-illinois-tech-awarded-grant-advance-far-uvc-disinfection-research",
-          "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "valthos-5e5eb190",
-      "name": "Valthos",
-      "type": "other",
-      "description": "An AI biodefense startup that develops platforms for government and life sciences partners to address biosecurity challenges using artificial intelligence and research.",
-      "website": "https://finance.yahoo.com/news/ai-biodefense-startup-valthos-launches-183517480.html",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "physical_defense",
-      "sectors": [
-        "biodefense_health"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 0,
-        "democratic": 0,
-        "differential": 1,
-        "defensive_justification": "Biodefense is inherently defensive \u2014 detecting and countering biological threats \u2014 but AI-powered bio platforms are dual-use; the same analytical capabilities that identify threats could potentially be used to design or optimize pathogens.",
-        "decentralized_justification": "A proprietary startup building platforms for government partners is fundamentally centralized; access, data, and capabilities are controlled by the company and its government clients, with no path to decentralization.",
-        "democratic_justification": "Designed for government and life sciences partners, not for broad public participation; concentrates biosecurity intelligence capability in a small number of institutional actors with no community governance.",
-        "differential_justification": "AI improvements in bio-analysis benefit both defenders (faster threat detection) and potential offensive actors (better understanding of pathogen engineering); the differential is roughly neutral and depends heavily on access controls rather than structural advantage.",
-        "total": 3
-      },
-      "dacc_score": 3,
-      "dacc_flag": "borderline",
-      "classification_notes": "Valthos addresses a genuinely important defensive domain (biosecurity), but its implementation as a proprietary, government-oriented AI startup fails on decentralization and democratic dimensions. The AI-for-bio space carries inherent dual-use risk that limits the defensive score, and the closed, centralized nature means improvements accrue to a small set of institutional actors rather than broadly strengthening civilizational defense. This is similar to the proprietary mRNA vaccine fail example \u2014 the underlying mission (biodefense) is d/acc-aligned, but the implementation is not.",
-      "ambiguity_flags": [
-        "AI-bio dual-use risk is inherently difficult to score \u2014 the same platform that detects threats could inform threat creation",
-        "Limited public information about Valthos's specific capabilities makes it hard to assess the precise offense/defense balance",
-        "If Valthos published open-source detection tools or contributed to public biodefense commons, scores could shift significantly"
-      ],
-      "sources": [
-        "web_search_keywords"
-      ],
-      "review_status": "auto_classified",
-      "analyst_notes": "",
-      "first_seen": "2026-04-15",
-      "last_updated": "2026-04-15T16:32:47.129954Z",
-      "total_raised_usd": 30000000,
-      "latest_round_type": "seed",
-      "latest_round_date": null,
-      "latest_round_source": "https://finance.yahoo.com/news/ai-biodefense-startup-valthos-launches-183517480.html",
-      "lead_funder": "OpenAI Startup Fund",
-      "rounds": [
-        {
-          "round_type": "seed",
-          "date": null,
-          "amount_usd": 30000000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "OpenAI Startup Fund"
-          ],
-          "co_investors": [
-            "Lux Capital",
-            "Founders Fund"
-          ],
-          "lead_funder_id": "openai-startup-fund",
-          "co_funder_ids": [
-            "lux-capital",
-            "founders-fund"
-          ],
-          "grant_round_id": null,
-          "source_url": "https://finance.yahoo.com/news/ai-biodefense-startup-valthos-launches-183517480.html",
           "notes": ""
         }
       ]
