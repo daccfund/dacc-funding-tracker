@@ -27,6 +27,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -67,6 +68,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -106,6 +108,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -145,6 +148,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -182,6 +186,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -221,6 +226,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -262,6 +268,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -305,6 +312,7 @@
         "ethereum"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -346,6 +354,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -401,6 +410,7 @@
         "solana"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "token_raise",
@@ -438,6 +448,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -477,6 +488,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": true,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -516,6 +528,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -555,6 +568,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -596,6 +610,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -640,6 +655,7 @@
         "ethereum"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -679,6 +695,7 @@
         "ethereum"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -721,6 +738,7 @@
         "optimism"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -762,6 +780,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -801,6 +820,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -842,6 +862,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": true,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -881,6 +902,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -920,6 +942,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -957,6 +980,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -997,6 +1021,7 @@
         "optimism"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_retro",
@@ -1034,6 +1059,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "unknown",
@@ -1074,6 +1100,7 @@
         "cosmos"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -1115,6 +1142,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -1156,6 +1184,7 @@
         "ethereum"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1195,6 +1224,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": true,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1236,6 +1266,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -1276,6 +1307,7 @@
         "ethereum"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_retro",
@@ -1313,6 +1345,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1350,6 +1383,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "strategic",
@@ -1389,6 +1423,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -1437,6 +1472,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -1480,6 +1516,7 @@
         "polkadot"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1531,6 +1568,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -1568,6 +1606,7 @@
         "filecoin"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1603,6 +1642,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1644,6 +1684,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1683,6 +1724,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "series_a",
@@ -1718,6 +1760,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",
@@ -1757,6 +1800,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "unknown",
@@ -1794,6 +1838,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "unknown",
@@ -1831,6 +1876,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_closed",
@@ -1871,6 +1917,7 @@
         "optimism"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -1912,6 +1959,7 @@
         "celo"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -1951,6 +1999,7 @@
         "partisia"
       ],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "grant_open",
@@ -1988,6 +2037,7 @@
       "stage": "unknown",
       "ecosystem": [],
       "founded_year": null,
+      "featured": false,
       "rounds": [
         {
           "round_type": "seed",

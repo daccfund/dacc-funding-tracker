@@ -3218,7 +3218,8 @@
     "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-05-04T18:26:49.173035Z",
+    "featured": true
   },
   {
     "id": "identikey-dcypher-7e2b4c5d",
@@ -3546,7 +3547,8 @@
     "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 001 - Development Grant",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-05-04T18:26:49.173035Z",
+    "featured": true
   },
   {
     "id": "unitary-foundation-9a1c3e5f",
@@ -3642,7 +3644,8 @@
     "review_status": "analyst_reviewed",
     "analyst_notes": "Shift Grants Round 002 - $40,000",
     "first_seen": "2026-04-17",
-    "last_updated": "2026-04-17"
+    "last_updated": "2026-05-04T18:26:49.173035Z",
+    "featured": true
   },
   {
     "id": "multispec-bio-a4b5c6d7",
