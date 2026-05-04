@@ -125,6 +125,7 @@ def build_display_df(
             "latest_inv_source": latest.get("source_url") if latest else None,
             "latest_lead_funder": lead_funder,
             "analyst_notes": r.get("analyst_notes") or "",
+            "featured": bool(r.get("featured", False)),
             "open_source": r.get("open_source"),
             "website": r.get("website") or "",
             "github": r.get("github") or "",
@@ -177,6 +178,14 @@ def save_table_edits(edited_df: pd.DataFrame, original_df: pd.DataFrame) -> int:
             # analyst_notes can be cleared to empty; dropdowns require a non-empty value
             if str(orig_val) != str(new_val) and (new_val or field == "analyst_notes"):
                 grantee[field] = new_val
+                changed = True
+
+        # featured is a bool — handle separately to allow toggling back to False
+        if "featured" in orig_row.index and "featured" in edit_row.index:
+            orig_featured = bool(orig_row["featured"]) if orig_row["featured"] is not None else False
+            new_featured = bool(edit_row["featured"]) if edit_row["featured"] is not None else False
+            if orig_featured != new_featured:
+                grantee["featured"] = new_featured
                 changed = True
 
         # total_raised_usd → update or create an investment record
@@ -317,7 +326,7 @@ with tab_table:
     st.title("Review & Cleanup")
     st.caption(
         "Editable view of `data/grantees.json` joined with investments. "
-        "Edit **review_status**, **dacc_flag**, **stage**, **analyst_notes**, and **total_raised_usd**, then click Save."
+        "Edit **review_status**, **dacc_flag**, **stage**, **analyst_notes**, **total_raised_usd**, and **featured**, then click Save."
     )
 
     _edit_cols = {
@@ -341,6 +350,7 @@ with tab_table:
         "latest_inv_date":       st.column_config.TextColumn("Latest Date",     disabled=True),
         "latest_lead_funder":    st.column_config.TextColumn("Lead Funder",     disabled=True),
         "analyst_notes":         st.column_config.TextColumn("Analyst Notes",   width="large"),
+        "featured":              st.column_config.CheckboxColumn("Featured"),
         "open_source":           st.column_config.CheckboxColumn("OSS",         disabled=True),
         "website":               st.column_config.LinkColumn("Website",         disabled=True, display_text="link"),
         "github":                st.column_config.LinkColumn("GitHub",          disabled=True, display_text="link"),
@@ -603,10 +613,10 @@ def _render_website_tab():
             if not _sel_projs:
                 st.info("No published projects in this quadrant yet.")
             else:
-                # Sort: strong first, then by score desc
+                # Sort: featured first, then strong, then by score desc
                 _sel_projs = sorted(
                     _sel_projs,
-                    key=lambda p: (0 if p.get("dacc_flag") == "strong" else 1, -(p.get("dacc_score") or 0)),
+                    key=lambda p: (0 if p.get("featured") else 1, 0 if p.get("dacc_flag") == "strong" else 1, -(p.get("dacc_score") or 0)),
                 )
 
                 # Two-column project cards
@@ -651,11 +661,17 @@ def _render_website_tab():
                     )
                     _four_ds_block = _four_ds_html(_proj.get("four_ds"))
 
+                    _is_featured = bool(_proj.get("featured", False))
+                    _featured_badge = (
+                        '<span style="font-size:0.75rem; background:#2d4a1e; color:#7ecf52; '
+                        'padding:2px 7px; border-radius:12px; white-space:nowrap; margin-left:6px">★ Featured</span>'
+                        if _is_featured else ""
+                    )
                     with _proj_cols[_pi % 2]:
                         st.markdown(
-                            f"""<div style="border: 1px solid #555; border-radius: 10px; padding: 16px; margin-bottom: 14px;">
+                            f"""<div style="border: 1px solid {'#5a8a3a' if _is_featured else '#555'}; border-radius: 10px; padding: 16px; margin-bottom: 14px;">
                             <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px">
-                                <span style="font-weight:700; font-size:1.05rem">{_name_e}</span>
+                                <span style="font-weight:700; font-size:1.05rem">{_name_e}{_featured_badge}</span>
                                 <span style="font-size:0.8rem; background:#2a2a2a; color:#e0e0e0; padding:2px 8px; border-radius:12px; white-space:nowrap">{_flag_icon} {_flag_label}</span>
                             </div>
                             <div style="font-size:0.82rem; color:#bbb; margin-bottom:10px; line-height:1.45">{_desc_e}</div>

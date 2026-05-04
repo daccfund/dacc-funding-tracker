@@ -398,6 +398,9 @@ class Grantee:
     classification_notes: str = ""
     ambiguity_flags: list[str] = field(default_factory=list)
 
+    # Curation
+    featured: bool = False
+
     # Provenance & tracking
     sources: list[str] = field(default_factory=list)   # pipeline source IDs
     review_status: str = ReviewStatus.PENDING_REVIEW.value
@@ -433,6 +436,7 @@ class Grantee:
             "dacc_flag": self.dacc_flag,
             "classification_notes": self.classification_notes,
             "ambiguity_flags": self.ambiguity_flags,
+            "featured": self.featured,
             "sources": self.sources,
             "review_status": self.review_status,
             "analyst_notes": self.analyst_notes,
@@ -466,6 +470,7 @@ class Grantee:
             dacc_flag=d.get("dacc_flag", DAccFlag.UNCLASSIFIED.value),
             classification_notes=d.get("classification_notes", ""),
             ambiguity_flags=d.get("ambiguity_flags", []),
+            featured=d.get("featured", False),
             sources=d.get("sources", []),
             review_status=d.get("review_status", ReviewStatus.PENDING_REVIEW.value),
             analyst_notes=d.get("analyst_notes", ""),

@@ -23,6 +23,7 @@ consumers:
       - stage
       - ecosystem
       - founded_year
+      - featured
       - rounds:
           include: [round_type, amount_usd, amount_disclosed, date, lead_investors]
     exclude_fields:

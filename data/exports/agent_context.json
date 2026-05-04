@@ -1,6 +1,219 @@
 {
   "investments": [
     {
+      "id": "institute-for-security-and-technology-3f8a1b2c",
+      "name": "Institute for Security and Technology",
+      "type": "other",
+      "description": "Non-profit research organization developing Security Level 5 (SL5) model-weight security prototypes for AI labs, including hardware and software fixes to protect AI model weights from theft or misuse.",
+      "website": "https://securityandtechnology.org",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": null,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_defense",
+      "sectors": [
+        "formal_verification"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 3,
+        "decentralized": 1,
+        "democratic": 1,
+        "differential": 3,
+        "defensive_justification": "Protecting AI model weights directly prevents catastrophic misuse of frontier AI \u2014 this is one of the most critical defensive infrastructure challenges of the current moment.",
+        "decentralized_justification": "A cross-disciplinary task force led by an established non-profit institution; governance is institutionally centralized, though outputs (prototypes, standards) may be publicly available.",
+        "democratic_justification": "Targeted at AI labs and security researchers rather than broad public participation; access is gated by institutional relationships.",
+        "differential_justification": "Hardware and software protections for model weights compound in favor of defenders \u2014 once deployed, they raise the cost of theft significantly without enabling new offensive capabilities.",
+        "total": 8
+      },
+      "dacc_score": 8,
+      "dacc_flag": "partial",
+      "classification_notes": "IST's SL5 Task Force addresses a frontier d/acc priority: keeping powerful AI models out of the hands of bad actors. The defensive and differential scores are strong. The weaker scores on decentralization and democracy reflect the institutional nature of the work rather than a structural problem \u2014 standards and prototypes from this work are likely to benefit the broader ecosystem.",
+      "ambiguity_flags": [
+        "Whether prototype outputs will be open-sourced or remain proprietary to participating labs is unclear and significantly affects decentralization score.",
+        "IST also appears as a funder in this dataset \u2014 the existing investments.json entry treating IST as a funder of Shift Grants may be a data error and should be reviewed."
+      ],
+      "featured": true,
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "Shift Grants Round 001 - Development Grant",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-05-04T18:26:49.173035Z",
+      "total_raised_usd": null,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2025-06-12",
+      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
+      "lead_funder": "Shift Grants",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2025-06-12",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "lead_investors": [
+            "Shift Grants"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "shift-grants",
+          "co_funder_ids": [],
+          "grant_round_id": "shift-grants-r1",
+          "source_url": "https://www.shiftgrants.org/shiftgrants-round001",
+          "notes": "Development Grant \u2014 SL5 Task Force 2025 (AI model-weight security)"
+        }
+      ]
+    },
+    {
+      "id": "gainforest-earth-8f0b2d4e",
+      "name": "GainForest.Earth",
+      "type": "other",
+      "description": "AI-assisted governance system for emerging cities (DeepGov) combining community input, configurable AI representatives, and quadratic voting to support democratic decision-making in edge cities and charter cities.",
+      "website": "https://gainforest.earth",
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [],
+      "key_team": [],
+      "quadrant": "digital_coordination",
+      "sectors": [
+        "governance_tooling"
+      ],
+      "primitives": [
+        "quadratic_mechanisms"
+      ],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 2,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Good democratic governance protects communities from capture by concentrated interests, but the application to edge cities is indirect as a defensive measure.",
+        "decentralized_justification": "Combines AI representatives with community input \u2014 introduces AI intermediaries that could centralize influence if not carefully designed; quadratic voting element is decentralized.",
+        "democratic_justification": "Quadratic voting and community input are explicitly democratic mechanisms; designed to surface genuine community preferences over plutocratic outcomes.",
+        "differential_justification": "Better governance tools benefit coordinating democratic communities more than autocratic actors, but AI-assisted governance could also be captured or gamed.",
+        "total": 9
+      },
+      "dacc_score": 9,
+      "dacc_flag": "partial",
+      "classification_notes": "GainForest's DeepGov applies democratic coordination mechanisms (quadratic voting, community input) to governance of emerging cities \u2014 a high-leverage context where governance structures are still being established. Strong democratic score; the AI representative layer introduces some centralization risk that warrants scrutiny in implementation.",
+      "ambiguity_flags": [
+        "Configurable AI representatives could concentrate governance influence in whoever configures the AI \u2014 the democratic claim depends heavily on who controls AI configuration.",
+        "Edge city governance is a contested space; the d/acc benefit depends on whether the cities being governed are genuinely democratically constituted."
+      ],
+      "featured": true,
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "Shift Grants Round 001 - Development Grant",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-05-04T18:26:49.173035Z",
+      "total_raised_usd": null,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2025-06-12",
+      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
+      "lead_funder": "Shift Grants",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2025-06-12",
+          "amount_usd": null,
+          "amount_disclosed": false,
+          "lead_investors": [
+            "Shift Grants"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "shift-grants",
+          "co_funder_ids": [],
+          "grant_round_id": "shift-grants-r1",
+          "source_url": "https://www.shiftgrants.org/shiftgrants-round001",
+          "notes": "Development Grant \u2014 DeepGov for Edge Cities (AI governance + quadratic voting)"
+        }
+      ]
+    },
+    {
+      "id": "infinitezero-foundation-f3a2b1c0",
+      "name": "InfiniteZero Foundation",
+      "type": "other",
+      "description": "Open protocol for federated AI model training across personal devices without sharing raw data. Contributors earn stablecoin rewards; governance managed by DAO. Designed to democratize AI training while preserving user privacy.",
+      "website": null,
+      "github": null,
+      "twitter": null,
+      "founded_year": null,
+      "open_source": true,
+      "stage": "unknown",
+      "ecosystem": [],
+      "geographic_focus": [],
+      "founders": [
+        "Abraham Nash",
+        "Umer Majeed",
+        "Tudor Cebere"
+      ],
+      "key_team": [],
+      "quadrant": "digital_defense",
+      "sectors": [
+        "privacy_computation"
+      ],
+      "primitives": [],
+      "four_ds": {
+        "defensive": 2,
+        "decentralized": 3,
+        "democratic": 3,
+        "differential": 2,
+        "defensive_justification": "Privacy-preserving federated learning reduces AI data centralization risks and single points of failure in model training, but does not directly counter a specific threat.",
+        "decentralized_justification": "Fully distributed training across personal devices with DAO governance and no central data aggregator \u2014 the architecture is explicitly designed around decentralization as a core property.",
+        "democratic_justification": "Open participation with stablecoin contributor rewards and DAO governance lowers barriers to participating in AI development, enabling broad contributors rather than a small set of institutions.",
+        "differential_justification": "Federated learning improves privacy and resilience for ordinary users, but also enables model training that bypasses conventional oversight mechanisms \u2014 the differential advantage depends heavily on governance quality.",
+        "total": 10
+      },
+      "dacc_score": 10,
+      "dacc_flag": "strong",
+      "classification_notes": "InfiniteZero Foundation tackles the concentration of AI training data as a systemic risk \u2014 a d/acc-relevant problem. The federated approach with DAO governance and open-source protocol is structurally aligned with decentralized and democratic values. The defensive score is constrained by the dual-use nature of AI training infrastructure.",
+      "ambiguity_flags": [
+        "DAO governance of AI training infrastructure is novel and could introduce coordination failures or capture risks not present in traditional centralized governance.",
+        "Federated learning can enable AI training that circumvents regulatory oversight \u2014 the same property that makes it privacy-preserving also makes it harder to audit for safety."
+      ],
+      "featured": true,
+      "sources": [
+        "manual"
+      ],
+      "review_status": "analyst_reviewed",
+      "analyst_notes": "Shift Grants Round 002 - $40,000",
+      "first_seen": "2026-04-17",
+      "last_updated": "2026-05-04T18:26:49.173035Z",
+      "total_raised_usd": 40000,
+      "latest_round_type": "grant_closed",
+      "latest_round_date": "2026-01-08",
+      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
+      "lead_funder": "Shift Grants",
+      "rounds": [
+        {
+          "round_type": "grant_closed",
+          "date": "2026-01-08",
+          "amount_usd": 40000,
+          "amount_disclosed": true,
+          "lead_investors": [
+            "Shift Grants"
+          ],
+          "co_investors": [],
+          "lead_funder_id": "shift-grants",
+          "co_funder_ids": [],
+          "grant_round_id": "shift-grants-r2",
+          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
+          "notes": "Grant \u2014 Federated learning for decentralized AI"
+        }
+      ]
+    },
+    {
       "id": "retropgf-round-3-8076b187",
       "name": "RetroPGF Round 3",
       "type": "other",
@@ -41,6 +254,7 @@
         "Decentralization score is borderline 1/2 \u2014 the badgeholder model is more distributed than a traditional grants committee but less decentralized than open quadratic funding; Optimism's stated roadmap toward broader Citizen's House governance could improve this over time.",
         "The defensive score depends on what the funded projects actually build \u2014 the mechanism itself is neutral, but the stated categories (OP Stack, governance, developer ecosystem) skew toward defensive public goods."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -112,6 +326,7 @@
         "Meta-funding problem: the d/acc alignment of a fund depends on what it funds, not just its own structure",
         "No specific primitives (e.g., quadratic funding, community governance tokens) are described, making it hard to assess mechanism-level alignment"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -178,6 +393,7 @@
         "Scoring a grant program vs. the underlying protocol: the Filecoin protocol itself would score higher on decentralized and defensive, but the ProPGF mechanism is centrally curated.",
         "The 'retroactive public goods funding' framing suggests alignment with democratic funding primitives, but details on selection methodology (committee vs. community vote) are unclear from the description."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -248,6 +464,7 @@
         "The defensive score depends heavily on how attestations are used downstream \u2014 pure infrastructure scores lower than specific defensive applications built on it.",
         "Proof-of-personhood and Sybil resistance use cases (Gitcoin Passport) push this toward strong d/acc, but the general-purpose attestation primitive is more neutral."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -318,6 +535,7 @@
         "Decentralization inherits OP Stack's current centralization trade-offs (centralized sequencer, upgrade keys), though the protocol itself is permissionless.",
         "The distinction between EAS as a primitive vs. applications built on EAS matters significantly for scoring \u2014 the primitive alone is infrastructure-neutral."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -385,6 +603,7 @@
         "Governance structure of the federation is unclear \u2014 if a small consortium controls membership and standards, decentralized and democratic scores should be lower",
         "The line between privacy-enhancing attestation and KYC/AML gatekeeping infrastructure is a key borderline concern"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -452,6 +671,7 @@
         "Limited public information about Valthos's specific capabilities makes it hard to assess the precise offense/defense balance",
         "If Valthos published open-source detection tools or contributed to public biodefense commons, scores could shift significantly"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -528,6 +748,7 @@
         "Decentralization score could improve if Uviquity open-sources hardware designs or licenses broadly; current proprietary stance is the primary limiting factor.",
         "Democratic score depends heavily on eventual pricing and availability \u2014 solid-state could be cheaper than excimer lamps, or could remain premium; insufficient information to resolve."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -604,6 +825,7 @@
         "Mapping the vascular basis of consciousness is highly speculative and far from applied cognitive augmentation \u2014 the path from this research to practical benefit is long and uncertain.",
         "Neurotechnology research into consciousness has dual-use potential in surveillance and interrogation contexts if vascular dynamics can be monitored remotely."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -676,6 +898,7 @@
         "RF-based viral inactivation in living tissues requires careful validation \u2014 efficacy and safety of low-power RF against respiratory viruses in wearable format needs rigorous independent evidence.",
         "If the mechanism is effective, patent protection or trade secret claims could limit open-source ambitions despite stated intent."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -749,6 +972,7 @@
         "Sustainability beyond grant funding is uncertain \u2014 community health worker systems often require ongoing training and institutional support that may be difficult to maintain.",
         "Cryptographic security requirements may create usability challenges for community health workers with limited technical training."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -818,6 +1042,7 @@
       "dacc_flag": "strong",
       "classification_notes": "Affordable point-of-care NAAT diagnostics for biodefense surveillance is a strong d/acc use case \u2014 distributed detection capability that benefits civilian defenders. Proprietary model limits decentralization score.",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -887,6 +1112,7 @@
       "dacc_flag": "partial",
       "classification_notes": "Antibiotic resistance surveillance tooling is strongly aligned with d/acc defensive goals. Academic context improves likelihood of open publication, but centralized single-institution implementation limits decentralization and democracy scores.",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -956,6 +1182,7 @@
       "dacc_flag": "strong",
       "classification_notes": "Broad-spectrum pathogen detection combining VirCapSeq-VERT and BacCapSeq across wastewater, clinical, and blood screening is strong d/acc surveillance infrastructure. Ian Lipkin's lab has a track record of open publication and pandemic preparedness work.",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1025,6 +1252,7 @@
       "dacc_flag": "partial",
       "classification_notes": "Cholestosome-based zinc delivery as a broad-spectrum antiviral is a genuinely defensive biomedical innovation aligned with d/acc pandemic preparedness goals. Academic context improves prospects for open publication.",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1092,6 +1320,7 @@
         "The 'AI at no additional cost' framing could mean broader access (democratic upside) or could be marketing with no structural d/acc relevance",
         "RISC-V as a primitive is more d/acc-aligned than this specific proprietary implementation"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -1117,74 +1346,6 @@
           "grant_round_id": null,
           "source_url": "https://riscv.org/ecosystem-news/2024/12/ubitium-debuts-first-universal-risc-v-processor-to-enable-ai-at-no-additional-cost-as-it-raises-3-7m",
           "notes": ""
-        }
-      ]
-    },
-    {
-      "id": "institute-for-security-and-technology-3f8a1b2c",
-      "name": "Institute for Security and Technology",
-      "type": "other",
-      "description": "Non-profit research organization developing Security Level 5 (SL5) model-weight security prototypes for AI labs, including hardware and software fixes to protect AI model weights from theft or misuse.",
-      "website": "https://securityandtechnology.org",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": null,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_defense",
-      "sectors": [
-        "formal_verification"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 3,
-        "decentralized": 1,
-        "democratic": 1,
-        "differential": 3,
-        "defensive_justification": "Protecting AI model weights directly prevents catastrophic misuse of frontier AI \u2014 this is one of the most critical defensive infrastructure challenges of the current moment.",
-        "decentralized_justification": "A cross-disciplinary task force led by an established non-profit institution; governance is institutionally centralized, though outputs (prototypes, standards) may be publicly available.",
-        "democratic_justification": "Targeted at AI labs and security researchers rather than broad public participation; access is gated by institutional relationships.",
-        "differential_justification": "Hardware and software protections for model weights compound in favor of defenders \u2014 once deployed, they raise the cost of theft significantly without enabling new offensive capabilities.",
-        "total": 8
-      },
-      "dacc_score": 8,
-      "dacc_flag": "partial",
-      "classification_notes": "IST's SL5 Task Force addresses a frontier d/acc priority: keeping powerful AI models out of the hands of bad actors. The defensive and differential scores are strong. The weaker scores on decentralization and democracy reflect the institutional nature of the work rather than a structural problem \u2014 standards and prototypes from this work are likely to benefit the broader ecosystem.",
-      "ambiguity_flags": [
-        "Whether prototype outputs will be open-sourced or remain proprietary to participating labs is unclear and significantly affects decentralization score.",
-        "IST also appears as a funder in this dataset \u2014 the existing investments.json entry treating IST as a funder of Shift Grants may be a data error and should be reviewed."
-      ],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "analyst_reviewed",
-      "analyst_notes": "Shift Grants Round 001 - Development Grant",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": null,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2025-06-12",
-      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
-      "lead_funder": "Shift Grants",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2025-06-12",
-          "amount_usd": null,
-          "amount_disclosed": false,
-          "lead_investors": [
-            "Shift Grants"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "shift-grants",
-          "co_funder_ids": [],
-          "grant_round_id": "shift-grants-r1",
-          "source_url": "https://www.shiftgrants.org/shiftgrants-round001",
-          "notes": "Development Grant \u2014 SL5 Task Force 2025 (AI model-weight security)"
         }
       ]
     },
@@ -1225,6 +1386,7 @@
       "ambiguity_flags": [
         "Limited public information about IdentiKey makes it hard to assess maturity and production readiness of the dCypher implementation."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1294,6 +1456,7 @@
       "ambiguity_flags": [
         "Prediction markets can be manipulated by well-resourced actors \u2014 the differential advantage depends heavily on mechanism design and anti-manipulation features."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1361,6 +1524,7 @@
       "ambiguity_flags": [
         "Robonomics has an existing token/ecosystem \u2014 unclear how the Shift Grant work fits into the broader Robonomics roadmap and whether outputs will be contributed to the broader ROS ecosystem."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1430,6 +1594,7 @@
       "ambiguity_flags": [
         "Limited public information available; ongoing sustainability and adoption beyond the grant period is unknown."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1500,6 +1665,7 @@
         "Living neural AI systems are inherently dual-use \u2014 the same biocomputation platform could be used for cognitive repair or cognitive warfare applications.",
         "Regulatory pathway for neural tissue + silicon systems is highly uncertain, which may limit real-world impact."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1570,6 +1736,7 @@
         "Brain replacement applications raise profound ethical questions about identity, consent, and access that are not addressed by the current framing.",
         "At micro grant stage, it is unclear whether this will progress to deployable technology."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1597,76 +1764,6 @@
           "grant_round_id": "shift-grants-r1",
           "source_url": "https://www.shiftgrants.org/shiftgrants-round001",
           "notes": "Micro Grant \u2014 Inception Loop for Brain Grafts"
-        }
-      ]
-    },
-    {
-      "id": "gainforest-earth-8f0b2d4e",
-      "name": "GainForest.Earth",
-      "type": "other",
-      "description": "AI-assisted governance system for emerging cities (DeepGov) combining community input, configurable AI representatives, and quadratic voting to support democratic decision-making in edge cities and charter cities.",
-      "website": "https://gainforest.earth",
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": true,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [],
-      "key_team": [],
-      "quadrant": "digital_coordination",
-      "sectors": [
-        "governance_tooling"
-      ],
-      "primitives": [
-        "quadratic_mechanisms"
-      ],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 2,
-        "democratic": 3,
-        "differential": 2,
-        "defensive_justification": "Good democratic governance protects communities from capture by concentrated interests, but the application to edge cities is indirect as a defensive measure.",
-        "decentralized_justification": "Combines AI representatives with community input \u2014 introduces AI intermediaries that could centralize influence if not carefully designed; quadratic voting element is decentralized.",
-        "democratic_justification": "Quadratic voting and community input are explicitly democratic mechanisms; designed to surface genuine community preferences over plutocratic outcomes.",
-        "differential_justification": "Better governance tools benefit coordinating democratic communities more than autocratic actors, but AI-assisted governance could also be captured or gamed.",
-        "total": 9
-      },
-      "dacc_score": 9,
-      "dacc_flag": "partial",
-      "classification_notes": "GainForest's DeepGov applies democratic coordination mechanisms (quadratic voting, community input) to governance of emerging cities \u2014 a high-leverage context where governance structures are still being established. Strong democratic score; the AI representative layer introduces some centralization risk that warrants scrutiny in implementation.",
-      "ambiguity_flags": [
-        "Configurable AI representatives could concentrate governance influence in whoever configures the AI \u2014 the democratic claim depends heavily on who controls AI configuration.",
-        "Edge city governance is a contested space; the d/acc benefit depends on whether the cities being governed are genuinely democratically constituted."
-      ],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "analyst_reviewed",
-      "analyst_notes": "Shift Grants Round 001 - Development Grant",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": null,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2025-06-12",
-      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round001",
-      "lead_funder": "Shift Grants",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2025-06-12",
-          "amount_usd": null,
-          "amount_disclosed": false,
-          "lead_investors": [
-            "Shift Grants"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "shift-grants",
-          "co_funder_ids": [],
-          "grant_round_id": "shift-grants-r1",
-          "source_url": "https://www.shiftgrants.org/shiftgrants-round001",
-          "notes": "Development Grant \u2014 DeepGov for Edge Cities (AI governance + quadratic voting)"
         }
       ]
     },
@@ -1708,6 +1805,7 @@
         "Quantum computing is inherently dual-use: the same tools that enable quantum cryptography (defensive) also accelerate quantum cryptanalysis (offensive). The net effect depends on adoption patterns.",
         "Sector categorization as 'formal_verification' is approximate; quantum computing doesn't map cleanly to the current taxonomy."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1735,78 +1833,6 @@
           "grant_round_id": "shift-grants-r1",
           "source_url": "https://www.shiftgrants.org/shiftgrants-round001",
           "notes": "Micro Grant \u2014 unitaryDESIGN (open-source quantum computing ecosystem)"
-        }
-      ]
-    },
-    {
-      "id": "infinitezero-foundation-f3a2b1c0",
-      "name": "InfiniteZero Foundation",
-      "type": "other",
-      "description": "Open protocol for federated AI model training across personal devices without sharing raw data. Contributors earn stablecoin rewards; governance managed by DAO. Designed to democratize AI training while preserving user privacy.",
-      "website": null,
-      "github": null,
-      "twitter": null,
-      "founded_year": null,
-      "open_source": true,
-      "stage": "unknown",
-      "ecosystem": [],
-      "geographic_focus": [],
-      "founders": [
-        "Abraham Nash",
-        "Umer Majeed",
-        "Tudor Cebere"
-      ],
-      "key_team": [],
-      "quadrant": "digital_defense",
-      "sectors": [
-        "privacy_computation"
-      ],
-      "primitives": [],
-      "four_ds": {
-        "defensive": 2,
-        "decentralized": 3,
-        "democratic": 3,
-        "differential": 2,
-        "defensive_justification": "Privacy-preserving federated learning reduces AI data centralization risks and single points of failure in model training, but does not directly counter a specific threat.",
-        "decentralized_justification": "Fully distributed training across personal devices with DAO governance and no central data aggregator \u2014 the architecture is explicitly designed around decentralization as a core property.",
-        "democratic_justification": "Open participation with stablecoin contributor rewards and DAO governance lowers barriers to participating in AI development, enabling broad contributors rather than a small set of institutions.",
-        "differential_justification": "Federated learning improves privacy and resilience for ordinary users, but also enables model training that bypasses conventional oversight mechanisms \u2014 the differential advantage depends heavily on governance quality.",
-        "total": 10
-      },
-      "dacc_score": 10,
-      "dacc_flag": "strong",
-      "classification_notes": "InfiniteZero Foundation tackles the concentration of AI training data as a systemic risk \u2014 a d/acc-relevant problem. The federated approach with DAO governance and open-source protocol is structurally aligned with decentralized and democratic values. The defensive score is constrained by the dual-use nature of AI training infrastructure.",
-      "ambiguity_flags": [
-        "DAO governance of AI training infrastructure is novel and could introduce coordination failures or capture risks not present in traditional centralized governance.",
-        "Federated learning can enable AI training that circumvents regulatory oversight \u2014 the same property that makes it privacy-preserving also makes it harder to audit for safety."
-      ],
-      "sources": [
-        "manual"
-      ],
-      "review_status": "analyst_reviewed",
-      "analyst_notes": "Shift Grants Round 002 - $40,000",
-      "first_seen": "2026-04-17",
-      "last_updated": "2026-04-17",
-      "total_raised_usd": 40000,
-      "latest_round_type": "grant_closed",
-      "latest_round_date": "2026-01-08",
-      "latest_round_source": "https://www.shiftgrants.org/shiftgrants-round002",
-      "lead_funder": "Shift Grants",
-      "rounds": [
-        {
-          "round_type": "grant_closed",
-          "date": "2026-01-08",
-          "amount_usd": 40000,
-          "amount_disclosed": true,
-          "lead_investors": [
-            "Shift Grants"
-          ],
-          "co_investors": [],
-          "lead_funder_id": "shift-grants",
-          "co_funder_ids": [],
-          "grant_round_id": "shift-grants-r2",
-          "source_url": "https://www.shiftgrants.org/shiftgrants-round002",
-          "notes": "Grant \u2014 Federated learning for decentralized AI"
         }
       ]
     },
@@ -1851,6 +1877,7 @@
         "Cell-free protein synthesis is a powerful platform technology \u2014 the same capability that produces vaccines could potentially be used to produce other biological agents, though the nanoparticle vaccine application is clearly defensive.",
         "Efficacy and safety at the claimed cost and speed need independent validation before deployment at scale."
       ],
+      "featured": false,
       "sources": [
         "manual"
       ],
@@ -1925,6 +1952,7 @@
         "The relationship between EthStorage and QuarkChain introduces some ambiguity about governance and control of the resulting implementations.",
         "Sector categorization as 'Communication & Messaging' from keyword matching seems incorrect; this is clearly ZK/rollup infrastructure."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -1992,6 +2020,7 @@
         "No information on governance structure, token distribution, or decentralization plans",
         "The HackenProof collaboration is a standard industry practice, not a distinctive d/acc signal"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2061,6 +2090,7 @@
         "If Certora were to open-source its core verification engine or transition to community governance, decentralized and democratic scores would increase significantly.",
         "Ethereum Foundation grant suggests ecosystem alignment, but the company remains proprietary and centrally controlled."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2131,6 +2161,7 @@
         "Limited public information about governance structure, open-source status, and decentralization roadmap \u2014 scores on decentralized and democratic dimensions could improve significantly if the project opens up.",
         "The 'Proof of Proof' framing is novel and may have implications not fully captured here; deeper technical review could shift the differential score."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2198,6 +2229,7 @@
         "No information on governance model, validator architecture, or token distribution to assess decentralization",
         "The name 'Firewall' suggests defensive intent but the description doesn't support a defensive thesis beyond branding"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2265,6 +2297,7 @@
         "The description 'Solidity 2.0' is vague; specific capabilities (e.g., built-in security primitives, verifiable computation) could shift the defensive and differential scores",
         "Governance and open-source status unclear \u2014 if fully open-source with community governance, decentralized score could reach 3"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2334,6 +2367,7 @@
         "The primitive (formal verification) is strongly d/acc but the proprietary startup delivery model reduces alignment \u2014 distinguish between the technology and the business.",
         "If Veridise publishes open-source tools or publicly available verification reports, the democratic and decentralized scores could increase."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2424,6 +2458,7 @@
         "Need to verify whether the project is truly open-source or has proprietary dependencies that could reduce the decentralization score",
         "The differential score depends on the maturity of anti-jamming and encryption capabilities \u2014 without strong encryption, mesh traffic could be surveilled rather than just disrupted"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2490,6 +2525,7 @@
         "Dual-use concern: encrypted messaging can be used by bad actors to coordinate harm, though this is inherent to all privacy-preserving communication and the structural advantage remains with defenders.",
         "Sector match is approximate \u2014 OTRv4 is not strictly a ZK system but shares the cryptographic defense primitive; a dedicated 'encryption/privacy' sector would be more precise."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2555,6 +2591,7 @@
         "Anonymous communication is dual-use: it protects dissidents and journalists but also shields criminal coordination, making the defensive score debatable at 2 vs 3.",
         "The distinction between the primitive (anonymous communication) and this specific program (government-controlled R&D) is critical \u2014 the primitive would score much higher."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2622,6 +2659,7 @@
         "Unclear whether credential issuance is permissionless or requires partnership with TransCrypts",
         "Canadian regulatory context (digital identity frameworks) could push toward more centralized compliance requirements"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2706,6 +2744,7 @@
         "Token-denominated grants ($MPC) create dependency on a specific chain ecosystem rather than open standards",
         "The breadth of funded applications is unknown \u2014 some could be strongly d/acc, others neutral"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2777,6 +2816,7 @@
         "Governance structure details are not specified; if on-chain governance is more democratic than typical token-weighted voting, the democratic score could increase",
         "Dual-use concern: financial privacy is a genuine borderline case between defensive tool and enabler of illicit activity"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2876,6 +2916,7 @@
         "Dependence on centralized web2 payment rails (Venmo) creates a fragile coupling \u2014 if Venmo blocks or modifies confirmation emails, the system fails, which could push decentralized score to 1.",
         "Potential for use in sanctions evasion or money laundering could invite regulatory pressure, though the protocol itself is neutral infrastructure."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -2945,6 +2986,7 @@
         "zkML is an emerging primitive whose offense/defense balance for autonomous AI agents is not yet well-characterized",
         "Hardware requirements for running prover nodes may create centralization of proving power among well-resourced actors"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3015,6 +3057,7 @@
         "Limited public information on governance structure and operator control \u2014 decentralized score could be 1 if the team retains unilateral control over proof circuits and data source integrations.",
         "The specific data sources and use cases supported could affect defensive scoring if the platform enables verification of data that could be used offensively (e.g., doxxing-adjacent applications)."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3117,6 +3160,7 @@
         "Decentralization score depends heavily on current governance structure and sequencer/validator setup, which is not fully clear from the description alone",
         "Early-stage project \u2014 scores could shift as governance and operational decentralization mature or fail to materialize"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3199,6 +3243,7 @@
         "Not a technology project; purely a social/philanthropic grant program",
         "No d/acc-relevant primitives or sectors identified"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3262,6 +3307,7 @@
       "ambiguity_flags": [
         "Very limited public information available about the program's specific mechanisms and governance structure; scoring is based on what is described, which is a conventional endowment-funded grant program."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3331,6 +3377,7 @@
         "If evaluated as a portfolio of research outputs rather than as a program, scores could shift significantly depending on topic distribution",
         "Centralized selection by Ethereum Foundation is a structural issue but EF is broadly trusted in the ecosystem \u2014 the 'what if operator becomes adversarial' test still fails"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3410,6 +3457,7 @@
         "Insufficient detail on whether any funded projects use d/acc-relevant technologies or mechanisms",
         "The anti-polarization mission has thematic overlap with info-defense but the grant vehicle itself is not a technology or protocol"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3480,6 +3528,7 @@
         "Specific projects funded through the grants could individually score higher on d/acc dimensions, but the program itself is evaluated as a meta-funding mechanism",
         "Cyber DAO governance structure and token distribution details are not well-specified\u2014actual decentralization and democratic scores could shift with more information"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3545,6 +3594,7 @@
         "Unclear whether credit verification will use any trust-minimized or transparent technology (e.g., on-chain, open data)",
         "Government-aligned framing could mean either beneficial public-good orientation or centralized capture risk"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3612,6 +3662,7 @@
         "If Carbonfuture adopted on-chain verification, open-source methodology, or decentralized governance, scores could improve significantly",
         "No sector matched via keyword pre-screening, reinforcing that this sits outside core d/acc taxonomy"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3684,6 +3735,7 @@
         "If Cadasta used blockchain-based land registries or open-source tools for land documentation, the decentralized and differential scores could improve significantly.",
         "The score depends heavily on whether we evaluate the mission (land rights protection) or the implementation (centralized grant fund) \u2014 mission alone would score higher."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3751,6 +3803,7 @@
         "Meta-funding programs are inherently hard to score since their d/acc alignment is a function of what they fund rather than what they are",
         "Limited public information about selection criteria, governance structure, and transparency of fund allocation"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3837,6 +3890,7 @@
       "ambiguity_flags": [
         "Sector context keyword match appears to be a false positive \u2014 no actual relevance to Communication & Messaging or digital defense."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3912,6 +3966,7 @@
         "The defensive score depends heavily on what is built on top of 6551 \u2014 if primarily used for decentralized identity and governance, it could score higher; if primarily used for speculative NFT financialization, it would score lower.",
         "Tooling-level grants are hard to evaluate because d/acc alignment depends on downstream applications, not the infrastructure primitive itself."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -3978,6 +4033,7 @@
         "Real estate tokenization could theoretically improve access/democratization but current scoring reflects that no concrete democratic governance mechanisms are described",
         "Off-chain dependencies (property law, title registries, appraisals) create inherent centralization regardless of on-chain architecture"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4073,6 +4129,7 @@
         "Sector context keyword match to 'Decentralized Energy' appears to be a false positive \u2014 no energy relevance detected",
         "If the platform were open-source and built on a public chain with community governance over title verification standards, scores could improve significantly"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4146,6 +4203,7 @@
         "Project governance structure unclear \u2014 EU-funded consortium projects typically have top-down management rather than community governance",
         "Interoperability goals could enable more decentralized outcomes long-term but current design appears centrally orchestrated"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4215,6 +4273,7 @@
         "Defensive framing depends on interpreting grid resilience as defense; if viewed purely as energy efficiency, the defensive score could drop to 1",
         "No public information on governance structure or whether participants have meaningful control over optimization decisions"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4282,6 +4341,7 @@
         "Blockchain component's role (financing transparency vs. core decentralization) needs clarification \u2014 could be incidental blockchain usage rather than structural decentralization",
         "The 'emergency shelter' framing is strongly defensive but may be a secondary use case rather than the primary solar financing function"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4348,6 +4408,7 @@
         "Centralization of the company layer vs. physical decentralization of the solar assets creates a tension \u2014 if Daylight open-sourced its coordination layer or moved to community governance, scores would improve substantially.",
         "Unclear whether subscribers own the panels or Daylight retains ownership; ownership model significantly affects decentralization and democratic scores."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4420,6 +4481,7 @@
         "Energy resilience could be argued as defensive (reducing grid vulnerability to centralized attack), which might push defensive score to 2 \u2014 borderline call",
         "Degree of actual decentralization depends on protocol maturity and whether sequencer/governance is truly community-controlled"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4487,6 +4549,7 @@
         "Grid-awareness requirement implies dependence on centralized grid operator data and regulatory compliance, which could limit permissionless operation",
         "Defensive score depends on how much weight to give grid resilience as a 'defense' \u2014 it's real but indirect compared to core d/acc defense examples"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4551,6 +4614,7 @@
         "Could score higher on defensive/differential if specifically applied to resilient infrastructure (e.g., earthquake-resistant buildings, protective shelters) rather than general composite manufacturing",
         "Sector classification as 'Resilient Manufacturing' is generous \u2014 the research is about manufacturing capability generally, not resilience specifically"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4632,6 +4696,7 @@
         "If the elastic lattice structures were specifically designed for protective applications (e.g., body armor, blast mitigation, medical devices), the defensive score could increase, but no such application is specified.",
         "Resilient manufacturing as a sector is potentially relevant in a d/acc framing, but the proprietary vendor lock-in and narrow industrial scope make it a poor fit here."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4699,6 +4764,7 @@
         "Without more detail on pricing, openness of designs, and governance, the democratic and decentralized scores could shift; an open-source modular factory platform would score significantly higher.",
         "The dual-use nature of general manufacturing makes the defensive and differential scores inherently ambiguous \u2014 what is produced matters more than the production platform itself."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4777,6 +4843,7 @@
         "If Iagon's underlying technology involves decentralized storage (as some descriptions suggest), the decentralized score could potentially be higher, but the enterprise IP management use case re-centralizes control at the application layer.",
         "Resilient manufacturing is a d/acc-relevant sector, but this implementation is about proprietary IP protection rather than democratizing manufacturing resilience."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4860,6 +4927,7 @@
         "Dual-use manufacturing technology makes defensive scoring inherently ambiguous",
         "Could be reclassified as adjacent if open-sourced designs emerged for civilian resilience applications"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -4925,6 +4993,7 @@
         "If the program specifically focused on open-source chip design (RISC-V, OpenROAD) it would score higher on decentralized and differential",
         "Semiconductor supply chain resilience could be framed as national defense, but that's nation-state defense, not the individual/community defense d/acc emphasizes"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5003,6 +5072,7 @@
         "Program governance is centralized (EU Chips JU), though outputs are open-source \u2014 distinction between the program and the artifact matters",
         "Sector classification is uncertain: could be 'open_hardware' or 'supply_chain_resilience' depending on taxonomy granularity"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5070,6 +5140,7 @@
         "The 'AI longevity' framing is vague and could encompass biodefense-adjacent work or purely speculative digital immortality concepts",
         "Open-source status needs verification \u2014 the description says open-source but actual licensing, CLA, and governance structures are unknown"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5137,6 +5208,7 @@
         "Sector auto-detection suggested 'Decentralized Energy' which is clearly incorrect; biodefense_health is the appropriate sector.",
         "If clock.bio were to open-source its aging model or iPSC protocols, the assessment would change substantially."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5215,6 +5287,7 @@
         "Sector keyword match to 'Decentralized Energy' appears spurious \u2014 this is biodefense/health",
         "The specificity of the protocol (E\u2192C\u2192S\u2192R\u2192P) suggests a particular research group's framework rather than a broadly replicable open standard"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5283,6 +5356,7 @@
         "Proprietary vs. open-source: if the company open-sourced its adsorption technology or filter designs, scores on decentralized and democratic would rise significantly.",
         "Limited public information: the description is sparse, making it difficult to assess whether the technology has unique defensive properties beyond standard commercial air purifiers or whether the pilot plant signals intent toward broad affordable deployment."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5352,6 +5426,7 @@
         "IoT connectivity details unknown\u2014if the device operates fully locally without cloud dependency, the decentralized score could increase to 1-2.",
         "SBIR Phase I is very early stage; the technology may evolve in ways that change alignment."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5434,6 +5509,7 @@
         "Wellcome Leap's ARPA-style model may produce open platform technologies downstream, but current structure is centrally controlled",
         "The $60M scale suggests institutional-grade participation only, further limiting democratic access"
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5503,6 +5579,7 @@
       "ambiguity_flags": [
         "Proprietary implementation of an open-defense primitive \u2014 decentralization score could be argued as 1 if the company controls firmware updates, maintenance dependencies, or uses DRM to prevent third-party servicing; scored 2 assuming the hardware operates independently once deployed."
       ],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5556,6 +5633,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5615,6 +5693,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5668,6 +5747,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5727,6 +5807,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5786,6 +5867,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5837,6 +5919,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5890,6 +5973,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5943,6 +6027,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -5998,6 +6083,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -6053,6 +6139,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -6108,6 +6195,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
@@ -6161,6 +6249,7 @@
       "dacc_flag": "unclassified",
       "classification_notes": "",
       "ambiguity_flags": [],
+      "featured": false,
       "sources": [
         "web_search_keywords"
       ],
